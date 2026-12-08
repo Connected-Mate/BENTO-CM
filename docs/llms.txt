@@ -1,0 +1,59 @@
+# Connected Mate
+
+> Connected Mate: vibe coding training for designers, white-label AI services, AI keynotes, a tech podcast since 2018 and open-source apps.
+>
+> Connected Mate : formation vibe coding pour designers, services IA en marque blanche, keynotes IA, podcast tech depuis 2018 et apps open source.
+
+Official site: https://connectedmate.com — in French (https://connectedmate.com/fr) and in English (https://connectedmate.com/en). Every page below also exists as Markdown: its address without the final slash, followed by `.md` (https://connectedmate.com/en/keynotes.md); the full text of the site is at https://connectedmate.com/llms-full.txt.
+
+## Pages — English
+
+- [Connected Mate — Applied AI, in production.](https://connectedmate.com/en/): Connected Mate: vibe coding training for designers, white-label AI services, AI keynotes, a tech podcast since 2018 and open-source apps.
+- [Our apps.](https://connectedmate.com/en/apps/): Our Mac and iOS apps (voice dictation, dyslexia keyboard, note-taking) and our open-source tools for coding agents: MCP servers, Annotate Kit, SpecDrive.
+- [Vibe Designing: become a Vibe Designer](https://connectedmate.com/en/training/): A 4-day vibe coding course for designers: from spec to coded interface with AI agents. You ship a web SaaS and a mobile app, solo or as a team.
+- [White-label AI services](https://connectedmate.com/en/services/): Four turnkey white-label AI services under your brand: visual generation, a company GPT, conversational coaching, a design system as coded components.
+- [AI conferences and keynotes](https://connectedmate.com/en/keynotes/): Book an AI keynote speaker for your event: Alexandre Cormeraie and PPC give five interactive AI keynotes on work, agentic management and AI strategy.
+- [The Connected Mate podcast](https://connectedmate.com/en/podcast/): The Connected Mate tech and innovation podcast: 1,000+ episodes since 2018 on generative and agentic AI, entrepreneurship and the future of work.
+- [Who is behind Connected Mate](https://connectedmate.com/en/about/): Connected Mate SAS, in Paris: two co-founders, Alexandre Cormeraie and PPC, a training, services, talks, a podcast and apps that collect nothing.
+- [Let's talk](https://connectedmate.com/en/contact/): Contact Connected Mate about a training, a partnership, a talk or an AI project: WhatsApp first, e-mail second. Alexandre is the one who answers.
+
+## Apps — English
+
+- [Vitrine](https://connectedmate.com/en/apps/vitrine/): Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+- [Hex by Alex](https://connectedmate.com/en/apps/hex-by-alex/): My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+- [Vigie](https://connectedmate.com/en/apps/vigie/): Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+- [iMessage Connector](https://connectedmate.com/en/apps/imessage-connector/): Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+- [Builder Nutch](https://connectedmate.com/en/apps/builder-nutch/): Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+- [Balaye](https://connectedmate.com/en/apps/balaye/): Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+- [Annotate Kit](https://connectedmate.com/en/apps/annotate-kit/): Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+- [Better Dictate](https://connectedmate.com/en/apps/better-dictate/): Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+- [Dys Keyboard](https://connectedmate.com/en/apps/dys-keyboard/): The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+- [NoteTaker AI](https://connectedmate.com/en/apps/notetaker-ai/): Records, transcribes and analyses your conversations. 100% private.
+- [Pock](https://connectedmate.com/en/apps/pock/): Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+- [SpecDrive](https://connectedmate.com/en/apps/specdrive/): Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+## Pages — Français
+
+- [Connected Mate — L'IA appliquée, en production.](https://connectedmate.com/fr/): Connected Mate : formation vibe coding pour designers, services IA en marque blanche, keynotes IA, podcast tech depuis 2018 et apps open source.
+- [Nos apps.](https://connectedmate.com/fr/apps/): Nos apps Mac et iOS (dictée vocale, clavier dys, prise de notes) et nos outils open source pour agents de code : serveurs MCP, Annotate Kit, SpecDrive.
+- [Vibe Designing : devenez Vibe Designer](https://connectedmate.com/fr/formations/): Formation vibe coding pour designers, en 4 jours : de la spec à l'interface codée avec des agents IA. Un SaaS web et une app mobile livrés, seul ou en groupe.
+- [Des services IA en marque blanche](https://connectedmate.com/fr/services/): Services IA en marque blanche, clés en main : génération visuelle, GPT d'entreprise, coaching conversationnel et design system en composants codés.
+- [Conférences et keynotes IA](https://connectedmate.com/fr/keynotes/): Keynote IA et conférence IA pour vos événements : cinq conférences interactives par deux conférenciers et speakers IA, Alexandre Cormeraie et PPC.
+- [Le podcast Connected Mate](https://connectedmate.com/fr/podcast/): Le podcast tech et innovation Connected Mate : plus de 1 000 épisodes depuis 2018 sur l'IA générative et agentique, l'entrepreneuriat et le futur du travail.
+- [Qui est derrière Connected Mate](https://connectedmate.com/fr/a-propos/): Connected Mate SAS, à Paris : deux co-fondateurs, Alexandre Cormeraie et PPC. Formation, services, conférences, podcast et applications qui ne collectent rien.
+- [Parlons-en](https://connectedmate.com/fr/contact/): Contacter Connected Mate pour une formation, un partenariat, une conférence ou un projet IA : WhatsApp d'abord, e-mail ensuite. C'est Alexandre qui répond.
+
+## Applications — Français
+
+- [Vitrine](https://connectedmate.com/fr/apps/vitrine/): Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+- [Hex by Alex](https://connectedmate.com/fr/apps/hex-by-alex/): Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+- [Vigie](https://connectedmate.com/fr/apps/vigie/): Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+- [iMessage Connector](https://connectedmate.com/fr/apps/imessage-connector/): Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+- [Builder Nutch](https://connectedmate.com/fr/apps/builder-nutch/): Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+- [Balaye](https://connectedmate.com/fr/apps/balaye/): On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+- [Annotate Kit](https://connectedmate.com/fr/apps/annotate-kit/): On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+- [Better Dictate](https://connectedmate.com/fr/apps/better-dictate/): Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+- [Dys Keyboard](https://connectedmate.com/fr/apps/dys-keyboard/): Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+- [NoteTaker AI](https://connectedmate.com/fr/apps/notetaker-ai/): Enregistre, transcrit et analyse vos conversations. 100 % privé.
+- [Pock](https://connectedmate.com/fr/apps/pock/): Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+- [SpecDrive](https://connectedmate.com/fr/apps/specdrive/): Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.

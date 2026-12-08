@@ -1,0 +1,127 @@
+---
+title: "Connected Mate — L'IA appliquée, en production."
+url: https://connectedmate.com/fr/
+lang: fr
+---
+
+Connected Mate
+
+# L'IA en entreprise, vraiment en production.
+
+pas des slides, des livrables.
+
+Nous formons les équipes, nous construisons les outils, et nous racontons ce que l'IA change vraiment — sur scène et au micro, depuis 2018.
+
+Parce qu'une démonstration ne change rien : ce qui compte, c'est ce qui tourne le lundi matin.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
+
+Sommaire
+
+## Ce que nous faisons.
+
+commencez par là
+
+Formation
+
+### Vibe Designing : devenez Vibe Designer
+
+Quatre jours pour les designers qui veulent tenir le vibe coding en main : de la spec à l'interface codée, un SaaS web et une app mobile livrés, prêts à être branchés par un développeur.
+
+Services
+
+### Des services IA en marque blanche
+
+Quatre services IA clés en main, déployés sous votre marque : génération visuelle, assistant d'entreprise, coaching conversationnel, design system en composants codés.
+
+Keynotes IA
+
+### Conférences et keynotes IA
+
+Cinq conférences interactives sur l’IA, les métiers, le management agentique, la transmission des savoirs et la stratégie IA.
+
+Podcast
+
+### Le podcast Connected Mate
+
+Des conversations avec les esprits les plus brillants de la tech, de l'innovation et du business. Plus de 1 000 épisodes depuis 2018, en audio et en vidéo sur YouTube.
+
+[Et les apps que nous publions](https://connectedmate.com/fr/apps/)
+
+Formation Coding Mate · 01
+
+## Vibe Designing : devenez Vibe Designer
+
+Une formation de quatre jours pour les designers : vous apprenez à faire construire vos interfaces par des agents IA, et vous repartez avec un SaaS web et une app mobile réellement codés, prêts à être branchés par un développeur.
+
+[Parler de la formation](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20voudrais%20en%20savoir%20plus%20sur%20la%20formation%20Vibe%20Designing.) [Voir la formation](https://connectedmate.com/fr/formations/)
+
+### Pour qui
+
+Designers UI, UX, produit
+
+### Durée
+
+4 jours recommandés
+
+### Format
+
+Seul ou en groupe
+
+### Vous livrez
+
+Un SaaS web et une app iOS ou Android
+
+### Tarif
+
+Sur devis
+
+jour 1 modèles & outils
+
+jour 2 spec → SaaS
+
+jour 3 moodboard → code + mobile
+
+jour 4 itérer en prod + relais dev
+
+[Artifact 00.01: Quatre jours, quatre livrables.]
+
+Ils nous ont fait confiance
+
+Podcast
+
+## Les derniers épisodes.
+
+Des conversations avec les esprits les plus brillants de la tech, de l'innovation et du business. Plus de 1 000 épisodes depuis 2018, en audio et en vidéo sur YouTube.
+
+au micro depuis 2018.
+
+31 octobre 2026
+
+Présidentielle et IA : nos candidats sont-ils déjà largués ?
+
+Écouter
+
+24 octobre 2026 · 49 min
+
+Agents IA : moins de tâches, plus de management ?
+
+Écouter
+
+17 octobre 2026 · 4 min
+
+Les géants de l’IA : la chanson parodique de Connected Mate
+
+Écouter
+
+[Tous les épisodes](https://connectedmate.com/fr/podcast/)
+
+On en parle ?
+
+## Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.

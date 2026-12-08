@@ -1,0 +1,4901 @@
+# Connected Mate
+
+> Connected Mate: vibe coding training for designers, white-label AI services, AI keynotes, a tech podcast since 2018 and open-source apps.
+>
+> Connected Mate : formation vibe coding pour designers, services IA en marque blanche, keynotes IA, podcast tech depuis 2018 et apps open source.
+
+
+---
+
+Source: https://connectedmate.com/en/
+
+Connected Mate
+
+## AI in the enterprise, actually in production.
+
+not slides — shipped work.
+
+We train the teams, we build the tools, and we tell what AI really changes — on stage and on the microphone, since 2018.
+
+Because a demo changes nothing: what counts is what still runs on Monday morning.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
+
+Contents
+
+### What we do.
+
+start here
+
+Training
+
+#### Vibe Designing: become a Vibe Designer
+
+Four days for designers who want to take vibe coding in hand: from spec to coded interface, a web SaaS and a mobile app delivered, ready for a developer to plug in.
+
+Services
+
+#### White-label AI services
+
+Four turnkey AI services, deployed under your brand: visual generation, a company assistant, conversational coaching, a design system as coded components.
+
+AI keynotes
+
+#### AI conferences and keynotes
+
+Five interactive keynotes on AI, work, agentic management, knowledge transfer and AI strategy.
+
+Podcast
+
+#### The Connected Mate podcast
+
+Conversations with the brightest minds in tech, innovation and business. More than 1,000 episodes since 2018, in audio and on YouTube.
+
+[And the applications we publish](https://connectedmate.com/en/apps/)
+
+Coding Mate training · 01
+
+### Vibe Designing: become a Vibe Designer
+
+A four-day training for designers: you learn to have AI agents build your interfaces, and you leave with a web SaaS and a mobile app that are genuinely coded, ready for a developer to plug in.
+
+[Talk about the training](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20know%20more%20about%20the%20Vibe%20Designing%20training.) [See the training](https://connectedmate.com/en/training/)
+
+#### Who it is for
+
+UI, UX and product designers
+
+#### Length
+
+4 days recommended
+
+#### Format
+
+On your own or as a team
+
+#### You ship
+
+A web SaaS and an iOS or Android app
+
+#### Price
+
+On quotation
+
+day 1 models & tooling
+
+day 2 spec → SaaS
+
+day 3 moodboard → code + mobile
+
+day 4 iterate live + dev hand-off
+
+[Artifact 00.01: Four days, four deliverables.]
+
+They have booked us
+
+Podcast
+
+### The latest episodes.
+
+Conversations with the brightest minds in tech, innovation and business. More than 1,000 episodes since 2018, in audio and on YouTube.
+
+on the microphone since 2018.
+
+31 October 2026
+
+Présidentielle et IA : nos candidats sont-ils déjà largués ?
+
+Listen
+
+24 October 2026 · 49 min
+
+Agents IA : moins de tâches, plus de management ?
+
+Listen
+
+17 October 2026 · 4 min
+
+Les géants de l’IA : la chanson parodique de Connected Mate
+
+Listen
+
+[Every episode](https://connectedmate.com/en/podcast/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/
+
+Our apps
+
+## Our apps.
+
+What we build and run ourselves — the applications we ship, and the code we leave open.
+
+not a byte collected.
+
+### The applications
+
+[BalayeFreeSweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.macOSDetails](https://connectedmate.com/en/apps/balaye/) [Better DictateAvailableNative voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.macOSDetails](https://connectedmate.com/en/apps/better-dictate/) [Dys KeyboardFreeThe keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.iOSDetails](https://connectedmate.com/en/apps/dys-keyboard/) [NoteTaker AIAvailableRecords, transcribes and analyses your conversations. 100% private.iOS · Apple WatchDetails](https://connectedmate.com/en/apps/notetaker-ai/) [PockTestFlightYour net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.iOS · Apple WatchDetails](https://connectedmate.com/en/apps/pock/)
+
+### Open source
+
+[VitrineOpen sourceDrop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.WebDetails](https://connectedmate.com/en/apps/vitrine/) [Hex by AlexOpen sourceMy take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.macOSDetails](https://connectedmate.com/en/apps/hex-by-alex/) [VigieOpen sourceYour coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.MCP · Node.jsDetails](https://connectedmate.com/en/apps/vigie/) [iMessage ConnectorOpen sourceYour coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.MCP · macOSDetails](https://connectedmate.com/en/apps/imessage-connector/) [Builder NutchOpen sourceSeveral Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.macOSDetails](https://connectedmate.com/en/apps/builder-nutch/) [Annotate KitOpen sourcePoint at the pixel, and the agent gets the change. One idea, two products: the web and iOS.Web · iOSDetails](https://connectedmate.com/en/apps/annotate-kit/) [SpecDriveOpen sourceSpec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.MCP · macOSDetails](https://connectedmate.com/en/apps/specdrive/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/vitrine/
+
+Web · Open source
+
+## Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+[Visit the site](https://connected-mate.github.io/vitrine/en/) [View on GitHub](https://github.com/Connected-Mate/vitrine)
+
+### How it works
+
+#### The steps, in order
+
+- Drop a screenshot
+- Pick a scene
+- Export
+
+Vitrine starts from a plain screenshot and stages it for publishing. Drop it or paste it and it lands straight away in an animated scene — tilted on a dot grid, floating, as a banner, as a before / after pair, in a bento grid — and comes out at the exact size each network expects: X, Instagram, LinkedIn, Threads, Facebook, Bluesky, Mastodon, a YouTube thumbnail, a Product Hunt gallery, a GitHub social preview, the App Store, Google Play or a site's Open Graph image, 29 formats in all.
+
+For X, the visual splits into a carousel of 2, 3 or 4 images that read as one; for Instagram, into a panorama; for LinkedIn, into a document. You write the caption alongside, with X and LinkedIn character counts, and the preview shows the post as it will appear in the feed. Export as PNG or JPG, at normal or double size, and as a ZIP for several images at once.
+
+Everything is computed in the browser: no account, no upload, no cookie or tracker — the screenshot never leaves the computer. Vitrine can also be driven by an AI assistant: its tools are exposed through WebMCP and as JavaScript functions, a "For agents" button copies the prompt to paste into your assistant, and a dedicated guide documents it all. Free, under the MIT licence. The app's interface is in French.
+
+Built by Connected Mate, in Paris. Open source on GitHub.
+
+[View on GitHub](https://github.com/Connected-Mate/vitrine)
+
+### Our other apps
+
+macOS
+
+#### Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+MCP · Node.js
+
+#### Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+macOS
+
+#### Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+macOS
+
+#### Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+iOS · Apple Watch
+
+#### Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Our apps](https://connectedmate.com/en/apps/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/hex-by-alex/
+
+macOS · Open source
+
+## Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+[Visit the site](https://connected-mate.github.io/hex-by-alex/en/) [View on GitHub](https://github.com/Connected-Mate/hex-by-alex) [Download for Mac](https://github.com/Connected-Mate/hex-by-alex/releases/latest)
+
+### How it works
+
+#### The steps, in order
+
+- Hold ⌥
+- Speak
+- The text appears
+
+Hex by Alex is my take on [Hex](https://anoma.ly/hex), the open-source dictation app by Anomaly. Hold ⌥, speak, and the text lands in whatever app you're in. It is an unofficial, independent fork: Hex's code plus my additions. It is not affiliated with, sponsored by or endorsed by Anomaly. For the official app, on Mac, Windows or Linux, go to [anoma.ly/hex](https://anoma.ly/hex).
+
+I added what I was missing. Rewriting with three modes, Off, Normal and Prompt, chosen app by app: Normal drops the "um"s and repeats, fixes punctuation and lays the text out for where it lands, an email in Outlook or Mail, a short message in Messages, a dash list in Slack or Teams. Prompt mode, in Terminal, VS Code, Cursor, Claude or ChatGPT, turns a dictation into a clear brief for a coding agent, in English and French. 26 apps come preset, and you can change any of them. There is also a mic in the menu bar, one click to start dictating and another to stop, a box to drop an audio or video file on for a transcript, and a home window that opens on one big ⌥ key, with all the settings on one page.
+
+It all happens on the Mac. Transcription runs locally, with a speech model downloaded once on first launch. Rewriting is done by Apple Intelligence's on-device model and needs macOS 26; without Apple Intelligence, dictation works the same and the text is pasted as transcribed. Two of these ideas have since been picked up in official Hex by the Hex team, written from scratch, as Labs options on its development branch.
+
+Free and open source under the MIT licence, like Hex. It needs an Apple silicon Mac with macOS 15 or later; there is no Intel, Windows or Linux build. The app is signed and notarized by Apple, it installs next to the official Hex without touching its settings, and updates are done by hand, from GitHub Releases. Thanks to the Anomaly team: most of this app is their work.
+
+Built by Connected Mate, in Paris. Open source on GitHub.
+
+[View on GitHub](https://github.com/Connected-Mate/hex-by-alex)
+
+### Our other apps
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+MCP · Node.js
+
+#### Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+macOS
+
+#### Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+macOS
+
+#### Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+iOS · Apple Watch
+
+#### Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Our apps](https://connectedmate.com/en/apps/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/vigie/
+
+MCP · Node.js · Open source
+
+## Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+[Visit the site](https://connected-mate.github.io/vigie/en/) [View on GitHub](https://github.com/Connected-Mate/vigie)
+
+### How it works
+
+#### The steps, in order
+
+- Copy a prompt
+- The agent sets it up
+- It checks before it installs
+
+A vigie is the lookout who watches the forest from the tower and calls the fire in while it is still small. Vigie does that for the packages your project is built on: your coding agent gives it names and versions, it cross-checks four public vulnerability databases — OSV.dev, CISA KEV, EPSS and CERT-FR — plus deps.dev for early signals, and gives one answer sorted by urgency: what is wrong, how urgent it is, and which version to move to. The version it recommends is itself checked before it is recommended.
+
+Three ways in, one engine. Tools for the agent (MCP), to check exact package versions, a whole project, or technologies by keyword. A hook, because instructions can be forgotten and a hook cannot: before a command that installs or runs a package, the command is blocked when the package has a high-priority known vulnerability or is malicious, and the agent gets the report and the fix; after each install, the project is checked again. And a command line, vigie check, for you and for your CI.
+
+Setup is one prompt pasted into Claude Code, Codex, Cursor, Gemini CLI, Copilot or Windsurf, from your project folder: the agent sets Vigie up on top of it, without changing your code, then shows you the report for your own project. No account, no API key and no dependency: plain Node.js (18 and later), small enough to read before you trust it.
+
+It is plain about its limits. Only publicly disclosed vulnerabilities in published packages are covered: not flaws in your own code, not misconfiguration, not vulnerabilities nobody has reported yet. A clean verdict means "nothing known today", not "safe". When a database does not answer, Vigie names it and never says "all clear". What leaves your machine: package names and versions, never your code. Free, under the MIT license; tested on macOS with Node 22.
+
+Built by Connected Mate, in Paris. Open source on GitHub.
+
+[View on GitHub](https://github.com/Connected-Mate/vigie)
+
+### Our other apps
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+macOS
+
+#### Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+macOS
+
+#### Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+macOS
+
+#### Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+iOS · Apple Watch
+
+#### Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Our apps](https://connectedmate.com/en/apps/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/imessage-connector/
+
+MCP · macOS · Open source
+
+## iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+[Visit the site](https://connected-mate.github.io/imessage-connector/) [View on GitHub](https://github.com/Connected-Mate/imessage-connector)
+
+### How it works
+
+#### The steps, in order
+
+- Copy one prompt
+- Your agent sets it up
+- It texts you
+
+iMessage Connector links Claude Code, Codex or any MCP agent to Messages on your Mac. It tells you when a long job is done, takes instructions from your phone, and can sit in a group chat with your team, where a human can answer in the same thread.
+
+Setting it up is one copied prompt: your agent installs it, walks you through the macOS permissions, lets you choose, conversation by conversation, what it may do, then proves it works with a test message.
+
+The rules can only get tighter. Every layer of settings can take rights away, none can give them back, and a sealed policy needs a human at a real terminal to change. Agent messages start with 🤖, the first message to a conversation waits for your OK, and the decision log never stores the text of your messages.
+
+It is honest about its limits: no group management, no pinning, no replies in a thread, and reactions do not work on recent macOS. Free, MIT licensed, and it runs entirely on your Mac.
+
+Built by Connected Mate, in Paris. Open source on GitHub.
+
+[View on GitHub](https://github.com/Connected-Mate/imessage-connector)
+
+### Our other apps
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+macOS
+
+#### Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+MCP · Node.js
+
+#### Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+macOS
+
+#### Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+macOS
+
+#### Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+iOS · Apple Watch
+
+#### Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Our apps](https://connectedmate.com/en/apps/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/builder-nutch/
+
+macOS · Open source
+
+## Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+[Visit the site](https://connected-mate.github.io/builder-nutch/) [View on GitHub](https://github.com/Connected-Mate/builder-nutch) [Download for Mac](https://github.com/Connected-Mate/builder-nutch/releases/latest)
+
+### How it works
+
+#### The steps, in order
+
+- Connect your accounts
+- Pick by available quota
+- Share your AI Podium
+
+When you work across several coding-assistant subscriptions, the morning question is always the same: which account am I starting this session on? Builder Nutch holds the answer. It manages several Claude Code, Codex and Kimi Code accounts on one Mac: the ones already signed in are detected on their own, the others are added by signing in on the provider's official page. Every account gets a nickname and an emoji, so you always know which one you are looking at.
+
+You then pick an account in one click, or let the quota still available guide which one opens the next coding session. Sessions already running keep the account they started with. When an account is signed out or expired, rotation carries on: a signed-out account reads calmly ("Signed out since…"), with a single notice you can postpone, and a signed-out Mac is signed back in automatically with the account that has the most room left. A blocked account says when it comes back and why ("Back Wednesday at 05:00 · Weekly limit"), and a forecast shows, at your current pace, when an account will run out or how much will be left when it resets. All of it lives in a notch-style panel that folds itself away when you are not using it: right-click, choose "Move the bar…", and drag it wherever you like, even onto another screen. When Claude finishes a task or needs an answer, the notch opens for a few seconds with a soft sound. The app is very light (about 120 MB of memory, down from 4 GB), fully available in French, and keeps secrets out of its logs.
+
+The "AI Podium" turns recorded Claude Code and Codex activity into an image you can share: the token total for today, this week or this month, or for a single project, and the assistants ranked by recorded tokens. Account names and conversations stay private, and the local history counts from the first launch.
+
+Free and open source, on macOS 26 or later. The project is a fork of vinzdg/codenotch.
+
+Built by Connected Mate, in Paris. Open source on GitHub.
+
+[View on GitHub](https://github.com/Connected-Mate/builder-nutch)
+
+### Our other apps
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+macOS
+
+#### Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+MCP · Node.js
+
+#### Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+macOS
+
+#### Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+iOS · Apple Watch
+
+#### Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Our apps](https://connectedmate.com/en/apps/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/balaye/
+
+macOS · Free
+
+## Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+[Visit the site](https://connected-mate.github.io/balaye/en/) [View on GitHub](https://github.com/Connected-Mate/balaye) [Download for Mac](https://github.com/Connected-Mate/balaye/releases/latest/download/Balaye.dmg)
+
+### How it works
+
+#### The steps, in order
+
+- Pick a place
+- Sweep
+- Nothing is lost
+
+Tidying a Mac is one decision per file, which is exactly why nobody does it. Balaye asks for one at a time: one file, one card, its real preview. Swipe left and it goes to the Trash; swipe right and you keep it; swipe up and you will look at it later. Screenshots, forgotten downloads, big files, old archives — the pile comes down line by line.
+
+You give it whatever place you want: the picker, or a folder dropped onto the window. It leans on Spotlight, so the list appears straight away, and it recognises a screenshot by the mark macOS leaves on it, even after the file has been renamed. When there is a lot to get through, batch mode lays the files out in a grid and whole folders go at once.
+
+Nothing is ever deleted: everything goes to the Trash, and nothing leaves it without you. ⌘Z undoes the last file, ⇧⌘Z undoes the whole session. From the keyboard: ← Trash, → keep, ↑ later, space to preview, ⌘R to open in the Finder.
+
+No account, no server, no tracker — nothing leaves the Mac. macOS 14 or later. Free, with no subscription and no pro version. The app's own interface is in French for now.
+
+Built by Connected Mate, in Paris. Releases and issues on GitHub.
+
+[View on GitHub](https://github.com/Connected-Mate/balaye)
+
+### Our other apps
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+macOS
+
+#### Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+MCP · Node.js
+
+#### Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+macOS
+
+#### Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+iOS · Apple Watch
+
+#### Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Our apps](https://connectedmate.com/en/apps/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/annotate-kit/
+
+Web · iOS · Open source
+
+## Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+[Visit the site](https://connected-mate.github.io/annotate-kit/) [View on GitHub](https://github.com/Connected-Mate/annotate-kit)
+
+### How it works
+
+#### The steps, in order
+
+- Point at the element
+- Say what to change
+- The agent gets it all
+
+"Point at the pixel. Ship the change." Describing an interface fix in words costs more than the fix itself. Annotate Kit removes that step: you point at the element in the running application, you say what you want, and the message reaches the agent already written.
+
+One idea, two products. On the web it is a JavaScript package — npm install annotate-kit — that mounts an overlay on the running site: you annotate, you open a Figma-style inspector that changes the real CSS, you wireframe a component, and it all comes out as one agent-ready message. React, Vue, Svelte or plain HTML. That repository is private.
+
+On iOS it is a Swift package for SwiftUI, active in Debug builds only: tap the floating toolbar, tap an element, write your note. The agent receives the accessibility identity, the view chain, the nearby texts and a marked screenshot, live over MCP. That repository is public (annotate-kit-ios), with a runnable demo called Trailhead (annotate-kit-ios-demo).
+
+No model, no API key: Annotate Kit writes the prompt for whichever agent you already use — Claude Code, Codex, Cursor, OpenCode, Copilot, Windsurf. What the agent gets, every time: the element, the component, the file and the line.
+
+Built by Connected Mate, in Paris. Open source on GitHub.
+
+[View on GitHub](https://github.com/Connected-Mate/annotate-kit)
+
+### Our other apps
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+macOS
+
+#### Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+MCP · Node.js
+
+#### Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+macOS
+
+#### Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+macOS
+
+#### Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+iOS · Apple Watch
+
+#### Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Our apps](https://connectedmate.com/en/apps/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/better-dictate/
+
+macOS · Available
+
+## Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+[App page](https://apps.apple.com/app/id6759451794)
+
+### How it works
+
+#### The steps, in order
+
+- Press the shortcut
+- Speak
+- The text appears
+
+The Mac's dictation, rebuilt on Whisper running locally. No account, no server, no network latency.
+
+Press a shortcut, speak, and the text lands in whatever app you are already in — an email, a note, a search field. Your voice never leaves the Mac.
+
+### Our other apps
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+macOS
+
+#### Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+MCP · Node.js
+
+#### Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+macOS
+
+#### Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+macOS
+
+#### Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+iOS · Apple Watch
+
+#### Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Our apps](https://connectedmate.com/en/apps/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/dys-keyboard/
+
+iOS · Free
+
+## Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+[App page](https://apps.apple.com/app/id6765560844)
+
+### How it works
+
+#### The steps, in order
+
+- Turn it on in iOS
+- Colours guide the eye
+- Writing gets easier
+
+Built for dyslexia, dysorthographia and dyspraxia — and comfortable for everyone else, seniors first.
+
+Each family of letters has its own colour, the keys are wider, and the eye finds its place without effort. Nothing to configure: turn it on once in the iOS settings, and it is there in every app.
+
+### Our other apps
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+macOS
+
+#### Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+MCP · Node.js
+
+#### Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+macOS
+
+#### Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+macOS
+
+#### Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+iOS · Apple Watch
+
+#### Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Our apps](https://connectedmate.com/en/apps/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/notetaker-ai/
+
+iOS · Apple Watch · Available
+
+## NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+[App page](https://apps.apple.com/app/id6760299554)
+
+### How it works
+
+#### The steps, in order
+
+- Start recording
+- Speech becomes text
+- Summary and key points
+
+Recording, transcription and analysis of a conversation, done on the device. Nothing leaves it.
+
+Start recording from the iPhone or from the watch, and find the full transcript at the end, along with a summary and the things worth keeping.
+
+### Our other apps
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+macOS
+
+#### Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+MCP · Node.js
+
+#### Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+macOS
+
+#### Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+macOS
+
+#### Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+iOS · Apple Watch
+
+#### Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Our apps](https://connectedmate.com/en/apps/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/pock/
+
+iOS · Apple Watch · TestFlight
+
+## Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20know%20more%20about%20Pock.)
+
+### How it works
+
+#### The steps, in order
+
+- Enter what you own
+- Values keep updating
+- One private total
+
+Track what you own without handing it to anyone. In testing on TestFlight.
+
+You enter your accounts, your investments, your crypto and your property; the app turns them into a single running total, kept up to date, readable at a glance from the watch. Nothing leaves the device.
+
+### Our other apps
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+macOS
+
+#### Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+MCP · Node.js
+
+#### Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+macOS
+
+#### Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+macOS
+
+#### Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Our apps](https://connectedmate.com/en/apps/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/specdrive/
+
+MCP · macOS · Open source
+
+## SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Visit the site](https://connected-mate.github.io/specdrive-site/) [View on GitHub](https://github.com/Connected-Mate/specdrive) [Download for Mac](https://github.com/Connected-Mate/specdrive-site/releases/latest/download/SpecDrive-mac.dmg)
+
+### How it works
+
+#### The steps, in order
+
+- You talk it through
+- The board fills itself
+- Every step is proven
+
+SpecDrive sits beside the AI coding tool you already use — Claude Code, Cursor, Windsurf, Gemini, Codex. The AI still does the work; it simply can no longer call anything done without proving it.
+
+The rules live inside the tools rather than in the prompt, so nothing gets forgotten as the conversation fills up. You talk, and the board fills itself: what you want, the usage scenarios, the screen sketches, the plan, the risks.
+
+The build then runs step by step, in dependency order, and each step is checked before it turns green. A long unattended run can be stopped at any moment without losing anything: the board holds the progress, and a fresh session picks it up. One last read-through, by a fresh pair of eyes, before anything is called shipped. Free, open source, and everything stays on your Mac.
+
+Built by Connected Mate, in Paris. Open source on GitHub.
+
+[View on GitHub](https://github.com/Connected-Mate/specdrive)
+
+### Our other apps
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+macOS
+
+#### Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+MCP · Node.js
+
+#### Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+macOS
+
+#### Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+macOS
+
+#### Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+iOS · Apple Watch
+
+#### Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+[Our apps](https://connectedmate.com/en/apps/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/training/
+
+Coding Mate training · 01
+
+## Vibe Designing: become a Vibe Designer
+
+A four-day training for designers: you learn to have AI agents build your interfaces, and you leave with a web SaaS and a mobile app that are genuinely coded, ready for a developer to plug in.
+
+Everyone talks about vibe coding. Few really know how to hold it. This training exists for that: you no longer draw every screen, you run agents that do it for you, and you keep the direction. What you design is what ships.
+
+[Talk about the training](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20know%20more%20about%20the%20Vibe%20Designing%20training.) See the programme ↓
+
+#### Who it is for
+
+UI, UX and product designers
+
+#### Length
+
+4 days recommended
+
+#### Format
+
+On your own or as a team
+
+#### You ship
+
+A web SaaS and an iOS or Android app
+
+#### Price
+
+On quotation
+
+- The offer
+- Promise
+- Figma layer
+- Before day 1
+- Programme
+- Tools
+- What you take home
+- Tomorrow's job
+- Trainer
+- Questions
+
+### The vibe coding training, in plain words
+
+#### Who it is for
+
+UI, UX and product designers. The training is built for any workstation and any corporate environment, from the locked-down large group to the small studio.
+
+#### What you learn
+
+You stop drawing every screen: you write the spec, your agents build the coded interface, and you iterate on it without going back through Figma.
+
+#### What you leave with
+
+A coded web SaaS and a coded mobile app, built to be picked up by your developers. And the method for choosing your models and your tools, today and after the market's next turn.
+
+#### How it runs
+
+A thirty-minute scoping call, then four recommended days, on your own or as a team. Every day ends with something concrete.
+
+The promise
+
+### Designers, take the lead
+
+Vibe Designing is the first Coding Mate training, by Connected Mate: four days for designers. UI, UX, product. It is built for any workstation and any corporate environment, from the locked-down large group to the small studio.
+
+Designing with AI takes nothing away from your eye. It becomes your main lever: you decide, the agents execute, you correct. The time you save on production goes back into what makes a good product: states, transitions, detail.
+
+You will never again have to give up on animating that little button because "it would take too long".
+
+That little animated button. The one nobody ever built.
+
+In practice, you leave with four things.
+
+#### More creative
+
+Things that were out of reach become possible: a working prototype, a complex interaction, real data that moves.
+
+#### Faster
+
+An idea in the morning, a usable interface in the afternoon.
+
+#### Further into the detail
+
+Micro-interactions, animation, empty states, edge cases. Everything you skipped for lack of time.
+
+#### Usable by developers
+
+A cleanly coded design the developer connects to real data instead of rebuilding. Otherwise it is pointless.
+
+### The Figma layer no longer exists
+
+The world of "a request comes in, we make a Figma, there is feedback, then a developer picks it up and rebuilds it" is over. Yesterday, design got lost between two trades, and every detail cost an iteration. Tomorrow, the designer does everything, the developer connects.
+
+yesterday · 5 steps
+
+a request comes in
+
+Figma mockup
+
+back and forth
+
+a dev rebuilds
+
+prod, often different
+
+tomorrow · 3 steps
+
+a request comes in → you write the spec
+
+your agents build you iterate on it
+
+the dev connects: data, backend, prod
+
+[Artifact 01.01: Yesterday, five steps and two trades taking turns. Tomorrow, three steps and the designer builds.]
+
+You write the spec, your agents build the coded interface, you iterate on it without going back through Figma. The developer connects: real data, backend, security, release to production. They no longer interpret, they plug in.
+
+### Before day 1
+
+Thirty minutes, before day 1.
+
+A thirty-minute scoping call with me, before the training, so you arrive on day 1 with the right tools and a project that looks like you. That is where we check what your company allows, and choose the models and subscriptions that fit your context.
+
+- **Your AI subscriptions.** The subscriptions you need are provided for the training, under the terms agreed on the call.
+- **Your workstation and your environment.** Mac or PC, iPhone or Android, your company's security rules: we adapt the tooling to your reality.
+- **Your moodboard.** The interfaces you love, the front ends you spotted on social networks, your references. They become raw material from day 3.
+- **Your goals.** The product you want to build during the training, the format, solo or as a team, and the pace.
+
+The programme
+
+### Four days, four deliverables.
+
+From the spec to a coded design that is ready for production. Every day ends with something concrete. Four days are recommended; content, pace and length adjust to your objectives.
+
+day 1 models & tools
+
+day 2 spec → SaaS
+
+day 3 moodboard → code + mobile
+
+day 4 iterate in prod + dev hand-off
+
+one deliverable a day
+
+[Artifact 01.02: Four days, four deliverables]
+
+Day 1
+
+#### Understand and equip yourself
+
+A full pass over the models on the market, without the jargon, against a single criterion: which one is best for what you do. Gemini, Kimi, ChatGPT, Claude — why one rather than another, and when a Chinese model beats an American one.
+
+- The state of the models on the day of the session, with their real strengths and limits.
+- All the tooling: assistants, coding agents, interface generators.
+- Equipping yourself in any ecosystem — locked-down corporate, SME, freelance — and installing your stack on your own machine.
+
+By the end: you know how to choose your models and your tools, and your machine is ready.
+
+Day 2
+
+#### Specify and orchestrate
+
+You stop designing and start running agents that design for you. We begin with a wireframe, turn it into a specification with Spec Drive, then put agents to work at scale. And we watch what happens when the prompting is bad, then when it is good.
+
+- From wireframe to spec: describing a UX that works, not just screens.
+- Running several agents in parallel, splitting the work, checking what comes back.
+- Comparing, on the same brief, a vague spec against a sharpened one.
+
+By the end: a working web SaaS generated from your own specs, and a method for directing agents.
+
+Day 3
+
+#### Create and bring it to life
+
+Your references become real interfaces. We test, model by model, how to get from a screenshot, then from a Figma file, to something coded — and you learn to direct the result down to the micro-interactions.
+
+- Screenshot-to-code and Figma-to-code: what each model reproduces faithfully, and how to correct it.
+- Your moodboard as art direction: type, colour, movement.
+- Generating an iOS or Android app, depending on your machine, and going into the detail: transitions, states, that animated button.
+
+By the end: a mobile app coded in your style, and a web interface refined down to the detail.
+
+Day 4
+
+#### Iterate in production and connect
+
+A Figma laid over tools that are live: you annotate the running interface, the agent applies the change. With Annotate Kit you point at an element of your working web or iOS interface, describe the change, and get a precise instruction for your agent. Then we make sure everything you built can be picked up by developers.
+
+- Iterating without Figma: annotate, correct and validate straight in production.
+- Design system, reusable components, states and accessibility.
+- What the developer connects: real data, backend, security, tests.
+
+By the end: a coded design ready to be connected and shipped, with the developer hand-off clearly documented.
+
+The content changes with every session because the subject moves too fast. What is taught in a given month is what runs in production that month.
+
+The big principles, though, stay.
+
+### The Coding Mate tools
+
+Two in-house tools, built by Coding Mate, used in production, at the heart of the training.
+
+Day 2
+
+#### Spec Drive
+
+Say what you want. Watch it get built right.
+
+Your idea becomes specifications, scenarios and verifiable steps. Your agents — Claude Code, Cursor, Codex, Gemini — work inside a frame, and every task is proven before it counts as done. A Mac application, free and open source, everything stays local.
+
+[Spec Drive](https://connected-mate.github.io/specdrive-site/)
+
+Day 4
+
+#### Annotate Kit
+
+Point at the pixel. Ship the change.
+
+A Figma laid over your running product. You point at an element, restyle it live, annotate it, and get a precise instruction for your agent, naming the component and the line of code. For the web and for iOS.
+
+[Annotate Kit](https://connected-mate.github.io/annotate-kit/)
+
+### What you take away
+
+#### Choosing your AI models
+
+Which one to use, for what, and why. And how to choose again once the market has moved.
+
+#### Choosing your tools
+
+A stack that works inside your company, with its constraints, that you install yourself.
+
+#### Designing with agents
+
+From spec to interface, from moodboard to code, from annotation to correction.
+
+#### Shipping coded designs, production-ready
+
+A web SaaS and a mobile app your developers can actually use.
+
+### Tomorrow's job
+
+The subject moves too fast to promise a fixed method. But the broad movements are clear. Tomorrow, a digital product is carried by a PO and a tech lead, or by a trio of PO, designer and tech lead. The PO carries the product, prioritizes, decides. The tech lead connects the data, the backend, the security, and signs off the release. Between the two, the Vibe Designer specifies, directs the agents, builds the interface and iterates in production. They save the PO time, and the tech lead plugs the whole thing into the real world.
+
+The designer will have to move toward a PO designer role, or a tech designer role. That is exactly what this training prepares you for: staying indispensable in an organization that is getting leaner.
+
+#### The PO
+
+Owns the product, prioritises, decides.
+
+#### The Vibe Designer
+
+Specifies, directs the agents, builds the interface and iterates in production. Buys the PO time.
+
+#### The tech lead
+
+Connects the data, the backend and the security, and signs off the release.
+
+### The trainer
+
+My name is Alexandre Cormeraie. I am Head of AI & Innovation at TGV Europe, and co-founder of Connected Mate. I apply AI every day to development and tech-lead work, on real products, in production. The training is not a digest of things I have read: it is my practice, passed on.
+
+I walk with you through your choices, your hesitations and your iterations, with one goal: that you are autonomous after the session. On request, I can introduce you to companies and startups that already work this way.
+
+[LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
+
+Coding agents
+
+Cursor en action
+
+### Frequently asked questions
+
+#### Do I need to know how to code?
+
+No. Your design practice is the starting point. Your technical level is assessed on the preparatory call so the path, the tools and the project can be adapted. The goal is to understand what you are building and to work with agents and developers, not to write code by hand.
+
+#### Are all four days compulsory?
+
+Four days are recommended, to cover every subject and leave real room for practice. The training is customisable: content, pace and length adapt to your objectives. The terms are set out in the quotation.
+
+#### On my own or as a group?
+
+Both. One-to-one for a bespoke path, or as a group for a design team, a product team or a company. Format, location and terms are agreed together on the framing call.
+
+#### What tools and subscriptions do I need?
+
+They are chosen with me before the training, according to your machine, your company's rules and what is available to you. The AI subscriptions required are provided for the training, on the terms agreed on the call.
+
+#### Will my application be ready to publish?
+
+You leave with a coded web SaaS and a coded mobile app, built to be picked up by developers. Shipping remains a technical step: real data, backend, security, tests. That is exactly what day 4 prepares, so your developer connects instead of rebuilding.
+
+#### Can we meet companies or startups?
+
+Yes, on request. Depending on your objective and on availability, I can arrange meetings with companies or startups already working this way.
+
+#### What does it cost, and how do I book?
+
+The training is offered on quotation. Message me on WhatsApp, or by e-mail: a first conversation pins down your needs, the format and the calendar, then you receive a personalised proposal.
+
+Partnership
+
+### Offer this training to your own clients
+
+Training body, agency, consultancy: if you work with designers or with companies, Vibe Designing can join your catalogue. Let us talk about your audience, the format and the terms of a partnership.
+
+[Talk partnership](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20would%20like%20to%20offer%20the%20Vibe%20Designing%20training%20to%20my%20own%20clients.%20Could%20we%20talk%20about%20a%20partnership%3F)
+
+Planning an event? [Our AI keynotes](https://connectedmate.com/en/keynotes/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20know%20more%20about%20the%20Vibe%20Designing%20training.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate%20%E2%80%94%20Vibe%20Designing%20training)
+
+answered within 24 h.
+
+A question?
+
+[Talk about the training](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20know%20more%20about%20the%20Vibe%20Designing%20training.)
+
+
+---
+
+Source: https://connectedmate.com/en/services/
+
+Services · 02
+
+## White-label AI services
+
+No development from scratch, no tinkering. Our tools, your branding: four services deployed under your brand, for your teams or your clients, with a one-time integration fee and predictable maintenance.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20talk%20about%20your%20white-label%20AI%20services.)
+
+#### Services
+
+4, under your brand
+
+#### Model
+
+One-time integration fee + flat monthly fee
+
+#### Rollout
+
+2 to 6 weeks depending on the service
+
+#### Audience
+
+SMEs, mid-caps, large accounts
+
+### Under your brand
+
+The principle is simple. At Connected Mate, we have built tools that run, we dress them in your colors, we connect them to your data, and they become your product. No "powered by" diluting your brand: you keep the relationship with your users, internal or external.
+
+The business model is just as readable. A one-time integration fee, then a flat monthly maintenance fee: model updates, monitoring, support, evolutions. You no longer have to deal with it, and the total cost stays far below custom development.
+
+These services are for SMEs, mid-caps and large accounts that want to industrialize AI, for communication, marketing, HR and innovation departments, for training providers, and for any organization that wants to stay sovereign over its data.
+
+### Creative Studio
+
+A custom image-generation workshop, plugged into the best models of the moment and calibrated to your visual identity. Your teams produce as many visuals as they need, within your brand guidelines, without spending days on it.
+
+- **Selected models.** The generation tools closest to your art direction.
+- **Controlled cost.** Negotiated rates, efficient models, no waste.
+- **Unlimited volume.** As many visuals as you need.
+- **Guidelines respected.** Style, colors, typography: everything is calibrated.
+
+### Your company GPT
+
+An assistant that finally answers the real needs of your people. No endless prompts, no blank-page syndrome. A simple tool, connected to your internal procedures and your data, that brings AI to everyone, not only to your power users.
+
+- **Connected to your procedures.** Augmented search over your documentation, your processes, your intranet.
+- **Zero complex prompting.** Guided interface, contexts preconfigured by role.
+- **For every level.** From the intern to the executive committee, with no prior training.
+- **Fast setup.** SSO, European hosting, one-time integration fee and monthly maintenance.
+
+### Alto
+
+Alto is an AI-driven conversational coaching service. Your users talk with an agent that helps them clarify, structure and reach their goals, personal or professional. It deploys under your brand, whether you are a training provider, an HR consultancy, a support network or a school.
+
+Your name, your guidelines, your tone. Alto becomes your product.
+
+- **Conversational coaching.** A natural dialogue about goals, blockers, action plans.
+- **Personal or professional goals.** Career, leadership, well-being, learning, performance.
+- **Tracking and progress.** Session history, milestones, contextual resumption.
+- **Web and mobile.** SSO and GDPR compliance included.
+
+### Your Design System as coded components
+
+Do you use Claude Code, Cursor or Codex? Stop the "Figma designer, export, integration" ping-pong. We migrate your entire design system directly into code components, React, SwiftUI, Vue. From then on, your teams create their interfaces on the fly, staying one hundred percent on brand. It is vibe creation applied to your guidelines.
+
+vibe creation applied to your guidelines
+
+- **Full audit.** Inventory of your Figma components, tokens, variants.
+- **Migration to code.** Components delivered ready for Claude Code, Cursor, Codex.
+- **Vibe designing.** Your teams create interfaces on the fly, on brand.
+- **Time-to-market divided.** No more design and development back-and-forth, no more rework.
+
+### How we work
+
+Four steps, two to six weeks depending on the service.
+
+#### Scoping
+
+A one-hour workshop, free of charge, to understand your needs, your branding, your GDPR, IT and integration constraints. We qualify the scope and price it.
+
+#### Branding and integration
+
+We dress the tool in your colors, connect your data sources, configure access. Delivery of a staging environment.
+
+#### Launch
+
+Release to production, training of internal champions, communication kit. Your teams adopt it within days.
+
+#### Maintenance
+
+Flat monthly fee: model updates, monitoring, support, evolutions, delivered to you by our R&D.
+
+Planning an event? [Our AI keynotes](https://connectedmate.com/en/keynotes/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20talk%20about%20your%20white-label%20AI%20services.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate%20%E2%80%94%20White-label%20AI%20services)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/keynotes/
+
+Keynotes · 03
+
+## AI conferences and keynotes
+
+We speak at conferences, trade shows and corporate events. Two complementary voices: one builds with AI in production, the other guides organizations through change. Here are five interactive keynotes, adapted to your audience and context.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20am%20looking%20for%20a%20speaker%20for%20a%20conference.)
+
+### AI keynotes, from people who build with it every day.
+
+Nothing more. That is the whole idea.
+
+AI is not a subject like any other: it changes every few months. To talk about it well, you need your hands in it. That is what we offer at Connected Mate, Alexandre Cormeraie and PPC (Pierre-Philippe Cormeraie): two people who build with AI for companies, and who take the time to come and talk to you about it.
+
+01
+
+#### AI changes every few months
+
+Four years ago, ChatGPT could not tell you the weather. Two years ago, it still struggled. Without daily practice, you soon describe an AI that no longer exists.
+
+02
+
+#### Hands in it, every day
+
+We build with AI for companies, day in, day out. On stage, we talk about what we do, not what we have read.
+
+03
+
+#### We break the usual formats
+
+No recited lecture. An AI keynote happens with the room: we show, we try, we talk. That is why we step outside the usual formats.
+
+### Who speaks
+
+Two speakers, two angles.
+
+#### Alexandre Cormeraie
+
+**Alexandre Cormeraie**, co-founder of Connected Mate, is Head of AI & Innovation at TGV Europe, SNCF Voyageurs. There he led the first voice-based TGV booking with OpenAI, the first speech-to-speech AI for agent support, the first railway app on Apple Vision Pro, and he won the Spark Spin Off prize at the France Corporate Innovation Awards 2026. He has been a faculty speaker at CEDEP since 2023, and speaks at INSEAD in executive programmes, notably for Nexus Automotive International. On stage, he talks about what he does: AI applied to real products, in production, privacy-first apps, entrepreneurship, and what happens to digital jobs when non-technical people start creating software. His conviction fits in one line: technology in the service of people, accessible and respectful of privacy.
+
+[LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
+
+VivaTech
+
+SNCF Groupe
+
+GO Summit 2026
+
+Shanghai 2026
+
+#### Pierre-Philippe Cormeraie
+
+**PPC**, Pierre-Philippe Cormeraie, co-founder, is editor-in-chief of the newsletter « #UpToDate », followed by more than 5,000 decision-makers. Author of « Réinventez votre entreprise à l'ère de l'IA », published in 2025 with a foreword by Serge Papin, he is also a recognized speaker. He addresses digital leadership, innovation and technological disruption, in France and internationally, for executives and managers. He also hosts events as master of ceremonies.
+
+[LinkedIn](https://www.linkedin.com/in/bonjourppc/)
+
+IMD Lyon 2026
+
+### Our themes
+
+Five themes, which we adapt to your audience and your format. They overlap: a talk often blends two of them.
+
+01
+
+#### Artificial intelligence
+
+AI in the service of people. Concrete applications of generative AI, shown rather than described, what it really changes in teams and products, and the questions of ethics and responsible AI that come with it. Depending on the audience, we go all the way down to vibe creation: non-technical people creating software without seeing a line of code, and the organization that requires.
+
+02
+
+#### Digital transformation
+
+Guiding organizations through their digital shift: digital culture, change management, and what it takes for a transformation to hold beyond the plan.
+
+03
+
+#### Innovation and entrepreneurship
+
+From idea to product. The startup ecosystem, lean and agile methods, and what separates an innovation that ships from one that stays on the slides.
+
+04
+
+#### Privacy and tech for good
+
+Apps that respect privacy, ethical tech, and GDPR seen as an opportunity rather than a constraint. We build apps ourselves that collect nothing; we speak about it from practice.
+
+05
+
+#### The future of work
+
+Hybrid work, AI and productivity, new ways of collaborating, and what happens to jobs when agents join the team.
+
+### Five keynote examples
+
+Here are five examples of talks. Each can be adapted to your audience, context and event format.
+
+#### Don’t hand your brain over to AI
+
+Human intelligence · Critical thinking · Decision-making
+
+The promise
+
+Become more capable with AI instead of dependent on it.
+
+#### The starting point
+
+AI saves us time. What do we do with that time? Are we outsourcing our ability to think?
+
+#### The interactive experience
+
+The audience tackles the same situation with and without AI, then identifies its biases, reflexes and intellectual trade-offs.
+
+#### What the audience takes away
+
+Learn to put your intelligence to work where it creates the most value.
+
+#### Best suited to
+
+All audiences, company conventions and executives.
+
+#### If AI does your tasks, what is your job?
+
+Employability · Skills · The changing nature of work
+
+The promise
+
+Take charge of your professional future before someone else redraws it.
+
+#### The starting point
+
+A job is more than a succession of tasks. Yet that is often how we define it.
+
+#### The interactive experience
+
+Each participant breaks down their job and identifies what they can delegate, what they need to master and where their real value lies.
+
+#### What the audience takes away
+
+Leave with a personal map of their reimagined job.
+
+#### Best suited to
+
+HR leaders, managers, employees and professional organizations.
+
+#### What if AI gave you work tomorrow?
+
+Agentic AI · Cowork · New management
+
+The promise
+
+Learn to lead teams where people and AI agents work together.
+
+#### The starting point
+
+Yesterday, we gave machines instructions. Tomorrow, they will ask us to arbitrate, decide and approve. Are we ready?
+
+#### The interactive experience
+
+Put the audience in charge of a hybrid team with AI agents, decisions to make, errors to handle and responsibilities to own.
+
+#### What the audience takes away
+
+Understand the new rules of delegation and management in the agentic era.
+
+#### Best suited to
+
+Executive committees, leaders, managers and leadership seminars.
+
+#### Does your company get less intelligent when someone leaves?
+
+Knowledge transfer · Human capital · Collective intelligence
+
+The promise
+
+Turn individual experience into lasting collective intelligence.
+
+#### The starting point
+
+Companies store documents. But can they preserve the intelligence, intuition and experience of the people who create them?
+
+#### The interactive experience
+
+Bring out knowledge held by one participant and show how AI can help make it transferable and useful.
+
+#### What the audience takes away
+
+Rethink skills transfer, company memory and relationships between generations.
+
+#### Best suited to
+
+HR leaders, executives, learning teams and companies facing retirements.
+
+#### Make, buy or partner: which AI strategy?
+
+Make or buy · Power users · Sovereignty
+
+By Alexandre Cormeraie
+
+The promise
+
+Gain sovereignty and independence, save on SaaS licence costs, and above all unlock the power: every business line creates its own agents, from one common platform.
+
+#### The starting point
+
+Make, buy or partner? Behind the question sits another: how do you grow your teams’ AI skills and create your power users?
+
+#### The interactive experience
+
+Technical guidance tailored to your vision, from the person who built SNCF’s first internal vibe-coding software by bringing services back in-house and creating power users.
+
+#### What the audience takes away
+
+Understand what you can build yourselves, and choose: make, buy or partner.
+
+#### Best suited to
+
+Executive committees, CIOs, business-line heads, innovation and transformation leads.
+
+Coding agents
+
+Cursor en action
+
+ExeconAI & FOST
+
+### Formats
+
+A keynote on stage, a session in an executive programme, a tailored session for your teams, or hosting an event. Every talk is prepared with you: your audience, your context, the length, the level of technicality. An executive, a product team and a school cohort do not expect the same thing, and we do not serve them the same talk.
+
+To invite us, one message is enough: the date, the venue, the audience, the theme you are interested in. We come back to you with a proposal.
+
+They have booked us
+
+Faculty speaker at CEDEP since 2023.
+
+Shall we talk?
+
+### Invite Alexandre or PPC to your next event.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20am%20looking%20for%20a%20speaker%20for%20a%20conference.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate%20%E2%80%94%20Conference%20%2F%20keynote)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/podcast/
+
+Podcast · 04
+
+## The Connected Mate podcast
+
+Connected Mate started here, in 2018: a live broadcast from the street, with a simple smartphone and listeners interacting in real time. More than 1,000 episodes later, the format has changed, but its purpose has not.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20am%20writing%20about%20the%20Connected%20Mate%20podcast.)
+
+### A tech and innovation podcast
+
+The Connected Mate podcast is a series of conversations with the brightest minds in tech, innovation and business. Not a news format, not a weekly digest: one person, one subject, as long as it takes to get to the bottom of it.
+
+The podcast exists in audio, and in video on YouTube. It is where Connected Mate began, before the training, the services and the apps, and it remains the thread that ties everything else together: much of what we say on stage was a conversation at the microphone first.
+
+The podcast explores how generative and agentic AI are transforming business models, alongside innovation, entrepreneurship, digital transformation, privacy and the future of work. These are the same themes as our talks, but approached from the other side: here, the guests do the talking.
+
+### Where to listen
+
+[Spotify](https://open.spotify.com/show/0HE6b6ZfN3zeU4QikK7XFd) [Apple Podcasts](https://podcasts.apple.com/fr/podcast/connected-mate/id1439013021) [Deezer](https://www.deezer.com/show/377322) [YouTube](https://www.youtube.com/@ConnectedMate) [Every episode](https://smartlink.ausha.co/connectedmate)
+
+The podcast is available on every platform.
+
+Subscribe on the platform of your choice to receive new episodes. The Ausha page gathers the entire catalogue, if you are looking for a specific episode or want to start again from the beginning.
+
+If you like the podcast, you will probably like its extensions: PPC's weekly newsletter « #UpToDate », devoted to generative AI, and his book « Réinventez votre entreprise à l'ère de l'IA ». And if you prefer it live, our talks pick up the same threads in front of an audience.
+
+Episodes
+
+### The latest episodes.
+
+31 October 2026
+
+Présidentielle et IA : nos candidats sont-ils déjà largués ?
+
+Listen
+
+24 October 2026 · 49 min
+
+Agents IA : moins de tâches, plus de management ?
+
+Listen
+
+17 October 2026 · 4 min
+
+Les géants de l’IA : la chanson parodique de Connected Mate
+
+Listen
+
+10 October 2026 · 48 min
+
+240 milliards de tokens pour construire une vraie usine IA
+
+Listen
+
+3 October 2026 · 35 min
+
+Le procès de l’IA : utile, mais à quel prix ?
+
+Listen
+
+26 September 2026 · 14 min
+
+L’Etat a écrit le mode d’emploi de l’IA. Déjà dépassé ?
+
+Listen
+
+19 September 2026 · 24 min
+
+L’IA vous oblige à monter d’un cran
+
+Listen
+
+12 September 2026 · 18 min
+
+GPT-6 Astra va remplacer votre job ?
+
+Listen
+
+5 September 2026 · 22 min
+
+Mon IA peut-elle me remplacer ?
+
+Listen
+
+29 August 2026 · 12 min
+
+Intelligence Marketing Day : de l’usage à la valeur IA avec Mick Levy
+
+Listen
+
+22 August 2026 · 8 min
+
+Intelligence Marketing Day : le prix fait partie du produit
+
+Listen
+
+15 August 2026 · 10 min
+
+Quand une IA parle de votre marque, comprend-elle réellement ce que vous faites ?
+
+Listen
+
+[The whole catalogue on Ausha](https://smartlink.ausha.co/connectedmate)
+
+We also speak on stage. [Our AI keynotes](https://connectedmate.com/en/keynotes/)
+
+### Our guests
+
+We invite people from tech, innovation and business who have something to tell: a product they built, a transformation they led, a conviction they tested in the field. The rest is a conversation, not a promotional interview: no pitch, no questions sent in advance to be recited.
+
+Want to suggest a guest, or put yourself forward? Write to us on WhatsApp or by e-mail, with the subject and two lines about the person. The block at the bottom of this page is there for that.
+
+One message is enough. We answer directly.
+
+Shall we talk?
+
+### Got a story to tell at the microphone?
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20am%20writing%20about%20the%20Connected%20Mate%20podcast.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate%20%E2%80%94%20Connected%20Mate%20podcast)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/about/
+
+About · 05
+
+## Who is behind Connected Mate
+
+Connected Mate is an independent company based in Paris. Two people carry it: one builds with AI in production, the other guides organizations through their transformation. Everything we do flows from those two practices.
+
+### The company
+
+Connected Mate was born in 2018 with the podcast. The company, Connected Mate SAS, is an independent, bootstrapped SAS based in Paris. It was founded by Alexandre Cormeraie and PPC (Pierre-Philippe Cormeraie).
+
+Four activities, each feeding the others.
+
+And, alongside, apps: NoteTaker AI, Pock, Better Dictate, Dys Keyboard. Native to Apple, built through vibe creation, and all resting on the same principle.
+
+These activities are not four separate trades. The training passes on what Alexandre practices in production. The services deploy at your place the tools we use ourselves. The talks recount what we have seen work, and the podcast goes looking for the people doing it elsewhere.
+
+What we do
+
+### Four activities, one practice.
+
+#### Training
+
+Vibe Designing, four days for designers to take vibe coding in hand.
+
+#### Services
+
+Four AI services deployed white-label, under your brand.
+
+#### Talks
+
+Keynotes and sessions on AI, digital transformation, innovation, privacy and the future of work.
+
+#### The podcast
+
+More than 1,000 episodes of conversations with the brightest minds in tech, innovation and business.
+
+The founders
+
+### Two people, one company.
+
+#### Alexandre Cormeraie
+
+Responsable IA & Innovation, TGV Europe (SNCF Voyageurs)
+
+Head of AI & Innovation at TGV Europe, SNCF Voyageurs. He leads the AI and innovation strategy there: the first voice-based TGV booking with OpenAI in 2023, the first speech-to-speech AI for agent support, the first railway app on Apple Vision Pro. Winner of the Spark Spin Off prize at the France Corporate Innovation Awards 2026.
+
+Faculty speaker at CEDEP since 2023, speaker at INSEAD in executive programmes. He trains designers in Vibe Designing, and builds the Connected Mate apps through vibe creation. Volunteer firefighter in Fontainebleau since 2018.
+
+Coding agents
+
+VivaTech
+
+ExeconAI & FOST
+
+[His AI keynotes](https://connectedmate.com/en/keynotes/)
+
+[LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
+
+#### Pierre-Philippe Cormeraie
+
+Rédacteur en chef, #UpToDate
+
+PPC, Pierre-Philippe Cormeraie, co-founder, is a recognized speaker on transforming business models in the age of AI and technological disruption. He speaks to C-level executives and managers looking to seize technological opportunities rather than be overtaken by them. He also hosts B2B events as master of ceremonies, with an interactive style.
+
+He is also the author of « Réinventez votre entreprise à l'ère de l'IA », published in 2025 with a foreword by Serge Papin, and editor-in-chief of the newsletter « #UpToDate », followed by more than 5,000 decision-makers.
+
+IMD Lyon 2026
+
+[His AI keynotes](https://connectedmate.com/en/keynotes/)
+
+[LinkedIn](https://www.linkedin.com/in/bonjourppc/) [#UpToDate](https://bonjourppc.substack.com)
+
+### Privacy first
+
+Privacy is not an option, it is the architecture. Our apps collect no data and send nothing to a third-party server: all the computation runs on the user's device. Apple Silicon, Apple Intelligence, Whisper running locally: the new generation of AI runs on the device, and we are betting entirely on it.
+
+It is also what makes us credible when we talk about it on stage or deploy a service at your place: we build tools that augment people without collecting their data, and we build them for ourselves first.
+
+Made in France, no fundraising.
+
+Four principles guide every decision.
+
+#### Privacy first
+
+No data sent to a third-party server.
+
+#### On-device
+
+All the computation runs on the user's device.
+
+#### Bootstrapped
+
+Financial and editorial independence.
+
+#### Made in France
+
+An SAS based in Paris.
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20know%20more%20about%20Connected%20Mate.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate%20%E2%80%94%20Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/contact/
+
+Contact · 06
+
+## Let's talk
+
+Everything starts with a conversation. The fastest way is WhatsApp: the message is already written, you only add your context, and Alexandre is the one who answers, directly. E-mail remains an option, for detailed requests, quotes to formalize or partnerships.
+
+Your subject
+
+### Tell us what brings you here.
+
+[Training](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20know%20more%20about%20the%20Vibe%20Designing%20training.) [Partnership](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20offer%20the%20Vibe%20Designing%20training%20to%20my%20own%20clients.) [Talk](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20am%20looking%20for%20a%20speaker%20for%20a%20conference.) [Other](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.)
+
+The message that goes out« Hello Alexandre, I am coming from connectedmate.com. I would like to know more about the Vibe Designing training. »
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20know%20more%20about%20the%20Vibe%20Designing%20training.)
+
+Write to us
+
+### Direct contact.
+
+#### Our WhatsApp
+
+[@alexandre.cormeraie](https://wa.me/alexandre.cormeraie)
+
+#### E-mail
+
+[alex.connectedmate@gmail.com](mailto:alex.connectedmate@gmail.com)
+
+### In two lines
+
+Tell us in two lines who you are, what you want to do and by when. Your level, your ambitions, your team's constraints: that is what we build a useful answer from, not a form.
+
+People write to us mostly for three reasons: to take the Vibe Designing training, to offer it to their clients as a partner, or to invite us for a talk or a project. If your request fits none of those boxes, write anyway.
+
+Link not opening? Search for @alexandre.cormeraie in WhatsApp.
+
+
+---
+
+Source: https://connectedmate.com/fr/
+
+Connected Mate
+
+## L'IA en entreprise, vraiment en production.
+
+pas des slides, des livrables.
+
+Nous formons les équipes, nous construisons les outils, et nous racontons ce que l'IA change vraiment — sur scène et au micro, depuis 2018.
+
+Parce qu'une démonstration ne change rien : ce qui compte, c'est ce qui tourne le lundi matin.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
+
+Sommaire
+
+### Ce que nous faisons.
+
+commencez par là
+
+Formation
+
+#### Vibe Designing : devenez Vibe Designer
+
+Quatre jours pour les designers qui veulent tenir le vibe coding en main : de la spec à l'interface codée, un SaaS web et une app mobile livrés, prêts à être branchés par un développeur.
+
+Services
+
+#### Des services IA en marque blanche
+
+Quatre services IA clés en main, déployés sous votre marque : génération visuelle, assistant d'entreprise, coaching conversationnel, design system en composants codés.
+
+Keynotes IA
+
+#### Conférences et keynotes IA
+
+Cinq conférences interactives sur l’IA, les métiers, le management agentique, la transmission des savoirs et la stratégie IA.
+
+Podcast
+
+#### Le podcast Connected Mate
+
+Des conversations avec les esprits les plus brillants de la tech, de l'innovation et du business. Plus de 1 000 épisodes depuis 2018, en audio et en vidéo sur YouTube.
+
+[Et les apps que nous publions](https://connectedmate.com/fr/apps/)
+
+Formation Coding Mate · 01
+
+### Vibe Designing : devenez Vibe Designer
+
+Une formation de quatre jours pour les designers : vous apprenez à faire construire vos interfaces par des agents IA, et vous repartez avec un SaaS web et une app mobile réellement codés, prêts à être branchés par un développeur.
+
+[Parler de la formation](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20voudrais%20en%20savoir%20plus%20sur%20la%20formation%20Vibe%20Designing.) [Voir la formation](https://connectedmate.com/fr/formations/)
+
+#### Pour qui
+
+Designers UI, UX, produit
+
+#### Durée
+
+4 jours recommandés
+
+#### Format
+
+Seul ou en groupe
+
+#### Vous livrez
+
+Un SaaS web et une app iOS ou Android
+
+#### Tarif
+
+Sur devis
+
+jour 1 modèles & outils
+
+jour 2 spec → SaaS
+
+jour 3 moodboard → code + mobile
+
+jour 4 itérer en prod + relais dev
+
+[Artifact 00.01: Quatre jours, quatre livrables.]
+
+Ils nous ont fait confiance
+
+Podcast
+
+### Les derniers épisodes.
+
+Des conversations avec les esprits les plus brillants de la tech, de l'innovation et du business. Plus de 1 000 épisodes depuis 2018, en audio et en vidéo sur YouTube.
+
+au micro depuis 2018.
+
+31 octobre 2026
+
+Présidentielle et IA : nos candidats sont-ils déjà largués ?
+
+Écouter
+
+24 octobre 2026 · 49 min
+
+Agents IA : moins de tâches, plus de management ?
+
+Écouter
+
+17 octobre 2026 · 4 min
+
+Les géants de l’IA : la chanson parodique de Connected Mate
+
+Écouter
+
+[Tous les épisodes](https://connectedmate.com/fr/podcast/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/
+
+Nos apps
+
+## Nos apps.
+
+Ce que nous fabriquons et faisons tourner nous-mêmes — les applications que nous publions, et le code que nous laissons ouvert.
+
+toutes sans un octet collecté.
+
+### Les applications
+
+[BalayeGratuitOn balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.macOSDétails](https://connectedmate.com/fr/apps/balaye/) [Better DictateDisponibleDictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.macOSDétails](https://connectedmate.com/fr/apps/better-dictate/) [Dys KeyboardGratuitLe clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.iOSDétails](https://connectedmate.com/fr/apps/dys-keyboard/) [NoteTaker AIDisponibleEnregistre, transcrit et analyse vos conversations. 100 % privé.iOS · Apple WatchDétails](https://connectedmate.com/fr/apps/notetaker-ai/) [PockTestFlightVotre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.iOS · Apple WatchDétails](https://connectedmate.com/fr/apps/pock/)
+
+### Open source
+
+[VitrineOpen sourceUne capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.WebDétails](https://connectedmate.com/fr/apps/vitrine/) [Hex by AlexOpen sourceMa version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.macOSDétails](https://connectedmate.com/fr/apps/hex-by-alex/) [VigieOpen sourceVotre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.MCP · Node.jsDétails](https://connectedmate.com/fr/apps/vigie/) [iMessage ConnectorOpen sourceVotre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.MCP · macOSDétails](https://connectedmate.com/fr/apps/imessage-connector/) [Builder NutchOpen sourcePlusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.macOSDétails](https://connectedmate.com/fr/apps/builder-nutch/) [Annotate KitOpen sourceOn pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.Web · iOSDétails](https://connectedmate.com/fr/apps/annotate-kit/) [SpecDriveOpen sourceLe développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.MCP · macOSDétails](https://connectedmate.com/fr/apps/specdrive/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/vitrine/
+
+Web · Open source
+
+## Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+[Visiter le site](https://connected-mate.github.io/vitrine/) [Voir sur GitHub](https://github.com/Connected-Mate/vitrine)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- On dépose sa capture
+- On choisit une scène
+- On exporte
+
+Vitrine part d'une simple capture d'écran et la met en scène pour la publier. On la dépose ou on la colle : l'image est aussitôt posée dans un décor animé — inclinée sur une grille de points, flottante, en bannière, en duo avant / après, en bento — et sort à la taille exacte de chaque réseau : X, Instagram, LinkedIn, Threads, Facebook, Bluesky, Mastodon, une miniature YouTube, une galerie Product Hunt, un aperçu GitHub, l'App Store, Google Play ou l'Open Graph d'un site, soit 29 formats.
+
+Pour X, le visuel se découpe en carrousel de 2, 3 ou 4 images qui se lisent d'un seul tenant; pour Instagram, en panorama; pour LinkedIn, en document. Une légende s'écrit à côté, avec le compte de caractères de X et de LinkedIn, et l'aperçu montre le post tel qu'il apparaîtra dans le fil. L'export se fait en PNG ou en JPG, en taille normale ou doublée, et en ZIP pour plusieurs images d'un coup.
+
+Tout se calcule dans le navigateur : pas de compte, pas d'envoi, pas de cookie ni de traceur — la capture ne quitte jamais l'ordinateur. Vitrine se laisse aussi piloter par un assistant IA : ses outils sont exposés en WebMCP et en fonctions JavaScript, un bouton « Pour les agents » copie le prompt à coller dans son assistant, et un guide dédié décrit le tout. Gratuit, sous licence MIT. L'interface de l'application est en français.
+
+Conçu par Connected Mate, à Paris. Open source sur GitHub.
+
+[Voir sur GitHub](https://github.com/Connected-Mate/vitrine)
+
+### Nos autres apps
+
+macOS
+
+#### Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+MCP · Node.js
+
+#### Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+macOS
+
+#### Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+macOS
+
+#### Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+iOS · Apple Watch
+
+#### Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/hex-by-alex/
+
+macOS · Open source
+
+## Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+[Visiter le site](https://connected-mate.github.io/hex-by-alex/) [Voir sur GitHub](https://github.com/Connected-Mate/hex-by-alex) [Télécharger pour Mac](https://github.com/Connected-Mate/hex-by-alex/releases/latest)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- On maintient ⌥
+- On parle
+- Le texte s'écrit
+
+Hex by Alex, c'est ma version de [Hex](https://anoma.ly/hex), l'app de dictée open source d'Anomaly. On maintient ⌥, on parle, et le texte s'écrit dans l'app où l'on se trouve. C'est un fork non officiel et indépendant : le code de Hex, plus mes ajouts. Il n'est ni affilié à Anomaly, ni soutenu ou approuvé par Anomaly. Pour l'application officielle, sur Mac, Windows ou Linux, c'est sur [anoma.ly/hex](https://anoma.ly/hex).
+
+J'y ai ajouté ce qui me manquait. Une réécriture à trois modes, Désactivé, Normal et Prompt, choisie app par app : Normal enlève les « euh » et les répétitions, remet la ponctuation et met en forme selon l'endroit, un e-mail dans Outlook ou Mail, un message court dans Messages, une liste à tirets dans Slack ou Teams. Le mode Prompt, dans Terminal, VS Code, Cursor, Claude ou ChatGPT, fait de la dictée une consigne claire pour un agent de code, en français et en anglais. 26 apps sont déjà réglées, et on change ce qu'on veut. Il y a aussi un micro dans la barre des menus, un clic pour démarrer la dictée et un autre pour l'arrêter, une boîte où déposer un fichier audio ou vidéo à transcrire, et un accueil qui s'ouvre sur une grande touche ⌥, avec les réglages sur une seule page.
+
+Tout se passe sur le Mac. La transcription tourne en local, avec un modèle vocal téléchargé une fois au premier lancement. La réécriture est faite par le modèle local d'Apple Intelligence et demande macOS 26; sans Apple Intelligence, la dictée marche pareil et le texte est collé tel que transcrit. Deux de ces idées ont depuis été reprises dans le Hex officiel par l'équipe de Hex, réécrites de zéro, dans les options Labs de sa branche de développement.
+
+Gratuit et open source, sous licence MIT, comme Hex. Il faut un Mac Apple silicon avec macOS 15 ou plus récent; pas de version Intel, Windows ou Linux. L'app est signée et notarisée par Apple, elle s'installe à côté du Hex officiel sans toucher à ses réglages, et ses mises à jour se font à la main, depuis GitHub Releases. Merci à l'équipe d'Anomaly : l'essentiel de cette app, c'est leur travail.
+
+Conçu par Connected Mate, à Paris. Open source sur GitHub.
+
+[Voir sur GitHub](https://github.com/Connected-Mate/hex-by-alex)
+
+### Nos autres apps
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+MCP · Node.js
+
+#### Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+macOS
+
+#### Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+macOS
+
+#### Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+iOS · Apple Watch
+
+#### Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/vigie/
+
+MCP · Node.js · Open source
+
+## Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+[Visiter le site](https://connected-mate.github.io/vigie/) [Voir sur GitHub](https://github.com/Connected-Mate/vigie)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- On copie un prompt
+- L'agent installe
+- Il vérifie avant d'installer
+
+Une vigie, c'est le guetteur qui surveille la forêt depuis sa tour et signale le départ de feu tant qu'il est petit. Vigie fait la même chose pour les briques sur lesquelles votre projet est construit : votre agent de code lui donne les noms et les versions, elle recoupe quatre bases publiques de failles — OSV.dev, CISA KEV, EPSS et le CERT-FR — plus deps.dev pour les signaux précoces, et rend une seule réponse classée par urgence : ce qui ne va pas, à quel point c'est pressé, et vers quelle version passer. La version conseillée est elle-même vérifiée avant d'être conseillée.
+
+Trois usages, un seul moteur. Des outils pour l'agent (MCP), pour vérifier des versions précises, un projet entier ou des technologies par mot-clé. Un crochet, parce qu'une consigne s'oublie et pas un crochet : avant une commande qui installe ou lance une brique, la commande est bloquée si la brique a une faille connue de priorité haute ou si elle est malveillante, et l'agent reçoit le rapport et la correction; après chaque installation, le projet est revérifié. Et une commande, vigie check, pour vous et pour votre intégration continue.
+
+L'installation tient en un prompt copié dans Claude Code, Codex, Cursor, Gemini CLI, Copilot ou Windsurf, depuis le dossier de votre projet : l'agent installe Vigie par-dessus, sans toucher à votre code, puis vous montre le rapport de votre propre projet. Sans compte, sans clé, et sans aucune dépendance : du Node.js simple (18 et plus), assez petit pour être lu avant de lui faire confiance.
+
+Elle dit franchement ses limites. Seules les failles publiques des briques publiées sont couvertes : pas les erreurs de votre propre code, pas les mauvais réglages, pas les failles encore inconnues. « Rien de connu aujourd'hui » ne veut pas dire « sûr ». Quand une base ne répond pas, Vigie la nomme et ne conclut jamais « tout va bien ». Ce qui sort de votre machine : les noms et les versions des briques, jamais votre code. Gratuit, sous licence MIT; testé sur macOS avec Node 22.
+
+Conçu par Connected Mate, à Paris. Open source sur GitHub.
+
+[Voir sur GitHub](https://github.com/Connected-Mate/vigie)
+
+### Nos autres apps
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+macOS
+
+#### Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+macOS
+
+#### Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+macOS
+
+#### Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+iOS · Apple Watch
+
+#### Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/imessage-connector/
+
+MCP · macOS · Open source
+
+## iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+[Visiter le site](https://connected-mate.github.io/imessage-connector/fr/) [Voir sur GitHub](https://github.com/Connected-Mate/imessage-connector)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- On copie un prompt
+- L'agent installe
+- Il vous écrit
+
+iMessage Connector relie Claude Code, Codex ou n'importe quel agent MCP à Messages sur votre Mac. Il vous prévient quand un long travail est terminé, reçoit vos consignes depuis votre téléphone, et peut rejoindre une conversation de groupe avec votre équipe, où un humain répond dans le même fil.
+
+L'installation tient en un prompt copié : votre agent installe tout, vous guide pour les autorisations de macOS, vous laisse choisir, conversation par conversation, ce qu'il a le droit de faire, puis prouve que tout marche avec un message de test.
+
+Les règles ne peuvent que se resserrer. Chaque couche de réglages peut retirer des droits, aucune ne peut en rendre, et une politique scellée ne se modifie que par un humain devant un vrai terminal. Les messages de l'agent commencent par 🤖, le premier message vers une conversation attend votre accord, et le journal des décisions n'enregistre jamais le texte de vos messages.
+
+Il dit franchement ce qu'il ne sait pas faire : pas de gestion des groupes, pas d'épinglage, pas de réponse dans un fil, et les réactions ne fonctionnent pas sur les macOS récents. Gratuit, sous licence MIT, et tout tourne sur votre Mac.
+
+Conçu par Connected Mate, à Paris. Open source sur GitHub.
+
+[Voir sur GitHub](https://github.com/Connected-Mate/imessage-connector)
+
+### Nos autres apps
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+macOS
+
+#### Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+MCP · Node.js
+
+#### Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+macOS
+
+#### Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+macOS
+
+#### Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+iOS · Apple Watch
+
+#### Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/builder-nutch/
+
+macOS · Open source
+
+## Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+[Visiter le site](https://connected-mate.github.io/builder-nutch/) [Voir sur GitHub](https://github.com/Connected-Mate/builder-nutch) [Télécharger pour Mac](https://github.com/Connected-Mate/builder-nutch/releases/latest)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- On relie ses comptes
+- On choisit selon le quota
+- On partage son AI Podium
+
+Quand on travaille avec plusieurs abonnements d'assistants de code, la question du matin est toujours la même : sur quel compte je lance cette session ? Builder Nutch tient la réponse. Il gère plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac : ceux qui sont déjà connectés sont détectés tout seuls, les autres s'ajoutent en se connectant sur la page officielle du fournisseur. Chaque compte reçoit un surnom et un emoji, pour qu'on sache lequel on regarde.
+
+On choisit ensuite un compte en un clic, ou on se laisse guider par le quota encore disponible avant d'ouvrir la prochaine session de code. Les sessions déjà en cours gardent le compte avec lequel elles ont commencé. Quand un compte est déconnecté ou expiré, la rotation continue : un compte déconnecté s'affiche calmement (« Déconnecté depuis… »), avec une seule alerte que l'on peut remettre à plus tard, et un Mac déconnecté est reconnecté automatiquement avec le compte qui a le plus de marge. Un compte bloqué dit quand il revient et pourquoi (« De retour mercredi à 05:00 · Limite hebdomadaire »), et une prévision indique, au rythme actuel, quand un compte sera épuisé ou ce qu'il en restera à la fin. Tout ça vit dans un panneau façon encoche, qui se replie tout seul quand on ne s'en sert pas : un clic droit, « Déplacer la barre… », et on la glisse où l'on veut, même sur un autre écran. Quand Claude termine une tâche ou attend une réponse, l'encoche s'ouvre quelques secondes avec un petit son. L'application est très légère (environ 120 Mo de mémoire, contre 4 Go auparavant), entièrement en français, et ses journaux ne contiennent aucun secret.
+
+L'« AI Podium » transforme l'activité enregistrée de Claude Code et de Codex en une image à partager : le total de jetons du jour, de la semaine ou du mois, ou celui d'un seul projet, et le classement des assistants selon les jetons enregistrés. Les noms de comptes et les conversations restent privés, et l'historique local compte à partir du premier lancement.
+
+Gratuit et open source, sur macOS 26 ou plus récent. Le projet est un fork de vinzdg/codenotch.
+
+Conçu par Connected Mate, à Paris. Open source sur GitHub.
+
+[Voir sur GitHub](https://github.com/Connected-Mate/builder-nutch)
+
+### Nos autres apps
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+macOS
+
+#### Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+MCP · Node.js
+
+#### Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+macOS
+
+#### Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+iOS · Apple Watch
+
+#### Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/balaye/
+
+macOS · Gratuit
+
+## Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+[Visiter le site](https://connected-mate.github.io/balaye/) [Voir sur GitHub](https://github.com/Connected-Mate/balaye) [Télécharger pour Mac](https://github.com/Connected-Mate/balaye/releases/latest/download/Balaye.dmg)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- On choisit un endroit
+- On balaye
+- Rien n'est perdu
+
+Ranger son Mac, c'est une décision par fichier, et c'est pour ça que personne ne le fait. Balaye ne demande qu'une chose à la fois : un fichier, une carte, son vrai aperçu. On glisse à gauche, il part à la corbeille; à droite, on le garde; vers le haut, on verra plus tard. Les captures d'écran, les téléchargements oubliés, les gros fichiers, les vieilles archives : le tas fond ligne à ligne.
+
+On lui donne l'endroit qu'on veut — le sélecteur, ou un dossier déposé sur la fenêtre. Il s'appuie sur Spotlight, donc la liste arrive tout de suite, et il reconnaît une capture d'écran à la marque que macOS y laisse, même si le fichier a été renommé depuis. Quand il y a beaucoup à faire, le mode lot affiche une grille et on traite des dossiers entiers d'un coup.
+
+Rien n'est jamais supprimé : tout passe par la corbeille, et rien n'en sort sans vous. ⌘Z annule le dernier fichier, ⇧⌘Z annule toute la session. Au clavier : ← corbeille, → on garde, ↑ plus tard, espace pour l'aperçu, ⌘R pour ouvrir dans le Finder.
+
+Pas de compte, pas de serveur, pas de traceur — rien ne quitte le Mac. macOS 14 ou plus récent. Gratuit, sans abonnement et sans version pro. L'application est en français pour le moment.
+
+Conçu par Connected Mate, à Paris. Versions et suivi sur GitHub.
+
+[Voir sur GitHub](https://github.com/Connected-Mate/balaye)
+
+### Nos autres apps
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+macOS
+
+#### Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+MCP · Node.js
+
+#### Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+macOS
+
+#### Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+iOS · Apple Watch
+
+#### Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/annotate-kit/
+
+Web · iOS · Open source
+
+## Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+[Visiter le site](https://connected-mate.github.io/annotate-kit/) [Voir sur GitHub](https://github.com/Connected-Mate/annotate-kit)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- On pointe l'élément
+- On dit quoi changer
+- L'agent reçoit tout
+
+« Point at the pixel. Ship the change. » Décrire une correction d'interface avec des mots coûte plus cher que la correction elle-même. Annotate Kit supprime cette étape : on montre l'élément dans l'application qui tourne, on dit ce qu'on veut, et le message part vers l'agent, déjà écrit.
+
+Une idée, deux produits. Sur le web, c'est un paquet JavaScript — npm install annotate-kit — qui pose un calque sur le site en cours d'exécution : on annote, on ouvre un inspecteur façon Figma qui modifie le vrai CSS, on esquisse le fil de fer d'un composant, et tout ça ressort en un seul message prêt pour l'agent. React, Vue, Svelte ou HTML simple. Le dépôt de cette partie est privé.
+
+Sur iOS, c'est un paquet Swift pour SwiftUI, actif en builds Debug uniquement : on touche la barre d'outils flottante, on touche un élément, on écrit sa note. L'agent reçoit l'identité d'accessibilité, la chaîne des vues, les textes voisins et une capture d'écran annotée, en direct via MCP. Ce dépôt-là est public (annotate-kit-ios), avec une démo exécutable, « Trailhead » (annotate-kit-ios-demo).
+
+Pas de modèle, pas de clé d'API : Annotate Kit écrit le prompt pour l'agent que vous utilisez déjà — Claude Code, Codex, Cursor, OpenCode, Copilot, Windsurf. Ce que l'agent reçoit, à chaque fois : l'élément, le composant, le fichier et la ligne.
+
+Conçu par Connected Mate, à Paris. Open source sur GitHub.
+
+[Voir sur GitHub](https://github.com/Connected-Mate/annotate-kit)
+
+### Nos autres apps
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+macOS
+
+#### Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+MCP · Node.js
+
+#### Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+macOS
+
+#### Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+macOS
+
+#### Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+iOS · Apple Watch
+
+#### Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/better-dictate/
+
+macOS · Disponible
+
+## Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+[Page de l'app](https://apps.apple.com/app/id6759451794)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- Un raccourci
+- On parle
+- Le texte s'écrit
+
+La dictée du Mac, refaite avec Whisper qui tourne en local. Pas de compte, pas de serveur, pas de latence réseau.
+
+On appuie sur un raccourci, on parle, et le texte s'écrit dans l'application où l'on se trouve — un mail, une note, un champ de recherche. La voix ne quitte jamais le Mac.
+
+### Nos autres apps
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+macOS
+
+#### Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+MCP · Node.js
+
+#### Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+macOS
+
+#### Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+macOS
+
+#### Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+iOS · Apple Watch
+
+#### Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/dys-keyboard/
+
+iOS · Gratuit
+
+## Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+[Page de l'app](https://apps.apple.com/app/id6765560844)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- On l'active dans iOS
+- Les couleurs guident l'œil
+- On écrit plus tranquille
+
+Pensé pour la dyslexie, la dysorthographie et la dyspraxie — et confortable pour tout le monde, à commencer par les seniors.
+
+Chaque famille de lettres a sa couleur, les touches sont plus larges, et l'œil retrouve sa place sans effort. Rien à régler : on l'active une fois dans les réglages d'iOS, et il est là dans toutes les applications.
+
+### Nos autres apps
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+macOS
+
+#### Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+MCP · Node.js
+
+#### Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+macOS
+
+#### Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+macOS
+
+#### Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+iOS · Apple Watch
+
+#### Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/notetaker-ai/
+
+iOS · Apple Watch · Disponible
+
+## NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+[Page de l'app](https://apps.apple.com/app/id6760299554)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- On lance l'enregistrement
+- La parole devient texte
+- Résumé et points clés
+
+L'enregistrement, la transcription et l'analyse d'une conversation, faits sur l'appareil. Rien ne part ailleurs.
+
+On lance l'enregistrement depuis l'iPhone ou depuis la montre, et on retrouve à la fin le texte complet, un résumé, et ce qu'il faut en retenir.
+
+### Nos autres apps
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+macOS
+
+#### Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+MCP · Node.js
+
+#### Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+macOS
+
+#### Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+macOS
+
+#### Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+iOS · Apple Watch
+
+#### Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/pock/
+
+iOS · Apple Watch · TestFlight
+
+## Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20voudrais%20en%20savoir%20plus%20sur%20Pock.)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- On saisit ses comptes
+- Les valeurs se mettent à jour
+- Un seul total, privé
+
+Suivre ce qu'on possède sans le confier à personne. En test sur TestFlight.
+
+On saisit ses comptes, ses placements, ses cryptos et ses biens; l'app en fait un seul total, tenu à jour, qu'on lit d'un coup d'œil depuis la montre. Rien ne quitte l'appareil.
+
+### Nos autres apps
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+macOS
+
+#### Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+MCP · Node.js
+
+#### Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+macOS
+
+#### Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+macOS
+
+#### Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/specdrive/
+
+MCP · macOS · Open source
+
+## SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Visiter le site](https://connected-mate.github.io/specdrive-site/fr/) [Voir sur GitHub](https://github.com/Connected-Mate/specdrive) [Télécharger pour Mac](https://github.com/Connected-Mate/specdrive-site/releases/latest/download/SpecDrive-mac.dmg)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- On raconte
+- Le tableau se remplit
+- Chaque étape est prouvée
+
+SpecDrive se place à côté de l'outil de code par IA que vous utilisez déjà — Claude Code, Cursor, Windsurf, Gemini, Codex. L'IA fait le travail comme avant; elle n'a simplement plus le droit de dire « c'est fait » sans le prouver.
+
+Les règles ne vivent pas dans le prompt mais dans les outils eux-mêmes, donc rien ne s'oublie quand la conversation s'allonge. Vous parlez, et le tableau se remplit tout seul : ce que vous voulez, les cas d'usage, les croquis d'écrans, le plan, les risques.
+
+La construction avance ensuite pas à pas, dans l'ordre, et chaque étape est vérifiée avant de passer au vert. On peut tout arrêter en cours de route sans rien perdre : le tableau garde l'avancement, une nouvelle session reprend là où on en était. Une dernière relecture, par un regard neuf, avant de dire que c'est livré. Gratuit, ouvert, et tout reste sur votre Mac.
+
+Conçu par Connected Mate, à Paris. Open source sur GitHub.
+
+[Voir sur GitHub](https://github.com/Connected-Mate/specdrive)
+
+### Nos autres apps
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+macOS
+
+#### Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+MCP · Node.js
+
+#### Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+macOS
+
+#### Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+macOS
+
+#### Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+iOS · Apple Watch
+
+#### Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/formations/
+
+Formation Coding Mate · 01
+
+## Vibe Designing : devenez Vibe Designer
+
+Une formation de quatre jours pour les designers : vous apprenez à faire construire vos interfaces par des agents IA, et vous repartez avec un SaaS web et une app mobile réellement codés, prêts à être branchés par un développeur.
+
+Le vibe coding, tout le monde en parle. Peu savent vraiment le tenir en main. Cette formation est faite pour ça : vous ne dessinez plus chaque écran, vous lancez des agents qui le font pour vous, et vous gardez la direction. Ce que vous designez est ce qui est livré.
+
+[Parler de la formation](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20voudrais%20en%20savoir%20plus%20sur%20la%20formation%20Vibe%20Designing.) Voir le programme ↓
+
+#### Pour qui
+
+Designers UI, UX, produit
+
+#### Durée
+
+4 jours recommandés
+
+#### Format
+
+Seul ou en groupe
+
+#### Vous livrez
+
+Un SaaS web et une app iOS ou Android
+
+#### Tarif
+
+Sur devis
+
+- L'offre
+- Promesse
+- Figma
+- Avant le jour 1
+- Programme
+- Outils
+- Ce que vous emportez
+- Métier de demain
+- Formateur
+- Questions
+
+### La formation vibe coding, en clair
+
+#### Pour qui
+
+Les designers UI, UX et produit. La formation est conçue pour n'importe quel poste de travail et n'importe quel écosystème d'entreprise, du grand groupe verrouillé à la petite structure.
+
+#### Ce que vous apprenez
+
+Vous ne dessinez plus chaque écran : vous écrivez la spec, vos agents construisent l'interface codée, et vous itérez dessus sans repasser par Figma.
+
+#### Ce que vous repartez avec
+
+Un SaaS web et une app mobile codés, conçus pour être repris par vos développeurs. Et la méthode pour choisir vos modèles et vos outils, aujourd'hui comme après le prochain virage du marché.
+
+#### Comment ça se passe
+
+Un appel de cadrage de trente minutes, puis quatre jours recommandés, seul ou en groupe. Chaque jour se termine par un livrable concret.
+
+La promesse
+
+### Designers, prenez la main
+
+Vibe Designing est la première formation Coding Mate, par Connected Mate : quatre jours pour les designers. UI, UX, produit. Elle est conçue pour n'importe quel poste de travail et n'importe quel écosystème d'entreprise, du grand groupe verrouillé à la petite structure.
+
+Designer avec l'IA ne retire rien à votre regard. Il devient votre principal levier : vous décidez, les agents exécutent, vous corrigez. Le temps gagné sur la production, vous le réinvestissez dans ce qui fait un bon produit : les états, les transitions, le détail.
+
+Vous n'aurez plus jamais à renoncer à animer ce petit bouton parce que « ça prendrait trop de temps ».
+
+Ce petit bouton animé. Celui qu'on n'a jamais fait.
+
+Concrètement, vous repartez avec quatre choses.
+
+#### Plus créatif
+
+Des choses qui vous étaient inaccessibles deviennent possibles : un prototype fonctionnel, une interaction complexe, une vraie donnée qui bouge.
+
+#### Plus rapide
+
+Une idée le matin, une interface utilisable l'après-midi.
+
+#### Plus loin dans le détail
+
+Micro-interactions, animations, états vides, cas limites. Tout ce que vous ne faisiez pas faute de temps.
+
+#### Utilisable par les développeurs
+
+Un design codé proprement, que le développeur connecte aux vraies données au lieu de le refaire. Sinon, ça ne sert à rien.
+
+### La couche Figma n'existe plus
+
+Le monde « on a une demande, on fait un Figma, il y a des retours, puis un développeur reprend et refait » est terminé. Hier, le design se perdait entre deux métiers, et chaque détail coûtait une itération. Demain, le designer fait tout, le développeur connecte.
+
+hier · 5 étapes
+
+une demande arrive
+
+maquette Figma
+
+allers- retours
+
+un dev refait
+
+prod, souvent différente
+
+demain · 3 étapes
+
+une demande arrive → vous écrivez la spec
+
+vos agents construisent vous itérez dessus
+
+le dev connecte : données, backend, prod
+
+[Artifact 01.01: Hier, cinq étapes et deux métiers qui se relaient. Demain, trois étapes et le designer construit.]
+
+Vous écrivez la spec, vos agents construisent l'interface codée, vous itérez dessus sans repasser par Figma. Le développeur connecte : données réelles, backend, sécurité, mise en production. Il n'interprète plus, il branche.
+
+### Avant le jour 1
+
+Trente minutes, avant le jour 1.
+
+Un appel de cadrage de trente minutes avec moi, avant la formation, pour arriver le jour 1 avec les bons outils et un projet qui vous ressemble. C'est là qu'on vérifie ce que votre entreprise autorise, et qu'on choisit les modèles et abonnements adaptés à votre contexte.
+
+- **Vos abonnements IA.** Les abonnements nécessaires vous sont fournis pour la formation, selon les modalités convenues lors de l'appel.
+- **Votre poste et votre écosystème.** Mac ou PC, iPhone ou Android, règles de sécurité de votre entreprise : on adapte l'outillage à votre réalité.
+- **Votre moodboard.** Les interfaces que vous aimez, les fronts repérés sur les réseaux, vos références. Elles servent de matière dès le jour 3.
+- **Vos objectifs.** Le produit que vous voulez construire pendant la formation, le format, seul ou en équipe, et le rythme.
+
+Le programme
+
+### Quatre jours, quatre livrables.
+
+De la spec au design codé prêt pour la production. Chaque jour se termine par un livrable concret. Quatre jours sont recommandés; contenu, rythme et durée s'ajustent à vos objectifs.
+
+jour 1 modèles & outils
+
+jour 2 spec → SaaS
+
+jour 3 moodboard → code + mobile
+
+jour 4 itérer en prod + relais dev
+
+un livrable par jour
+
+[Artifact 01.02: Quatre jours, quatre livrables]
+
+Jour 1
+
+#### Comprendre et s'outiller
+
+Une repasse complète sur les modèles du marché, sans jargon, avec un seul critère : lequel est le meilleur pour votre usage. Gemini, Kimi, ChatGPT, Claude : pourquoi l'un plutôt que l'autre, et quand un modèle chinois surpasse un américain.
+
+- Le panorama des modèles au jour de la session, forces et limites réelles.
+- Tous les outils : assistants, agents de code, générateurs d'interface.
+- S'outiller pour n'importe quel écosystème, corporate verrouillé, PME, freelance, et installer votre stack sur votre propre poste.
+
+À la fin : vous savez choisir vos modèles et vos outils, et votre poste est prêt.
+
+Jour 2
+
+#### Spécifier et orchestrer
+
+Vous ne designez plus, vous lancez des agents qui designent pour vous. On part d'un wireframe, on le transforme en spécification avec Spec Drive, puis on fait travailler les agents en masse. Et on observe ce qui se passe quand c'est mal prompté, puis quand c'est bien prompté.
+
+- Du wireframe à la spec : décrire une UX qui fonctionne, pas seulement des écrans.
+- Lancer plusieurs agents en parallèle, répartir le travail, vérifier ce qui est livré.
+- Comparer, sur le même besoin, des specs floues et des specs affinées.
+
+À la fin : un SaaS web fonctionnel, généré à partir de vos specs, et une méthode pour diriger des agents.
+
+Jour 3
+
+#### Créer et donner vie
+
+Vos références deviennent des interfaces réelles. On teste, modèle par modèle, comment passer d'une capture d'écran, puis d'un fichier Figma, à quelque chose de codé, et vous apprenez à diriger le rendu jusqu'aux micro-interactions.
+
+- Screenshot-to-code et Figma-to-code : ce que chaque modèle reproduit fidèlement, et comment le corriger.
+- Votre moodboard comme direction artistique : typographie, couleurs, mouvement.
+- Générer un applicatif mobile iOS ou Android, selon votre poste, et aller dans le détail : transitions, états, ce bouton animé.
+
+À la fin : une application mobile codée dans votre style, et une interface web affinée jusqu'au détail.
+
+Jour 4
+
+#### Itérer en production et connecter
+
+Un Figma posé sur des outils en production : vous annotez l'interface qui tourne, l'agent applique. Avec Annotate Kit, vous pointez un élément de votre interface web ou iOS en fonctionnement, décrivez le changement, et obtenez une consigne précise pour votre agent. Puis on s'assure que tout ce que vous avez construit est reprenable par les développeurs.
+
+- Itérer sans Figma : annoter, corriger, valider directement en production.
+- Design system, composants réutilisables, états et accessibilité.
+- Ce que le développeur connecte : données réelles, backend, sécurité, tests.
+
+À la fin : un design codé prêt à être connecté et mis en production, avec le relais développeur clairement documenté.
+
+Le contenu évolue à chaque session parce que le sujet avance trop vite. Ce qui est enseigné un mois donné est ce qui tourne en production ce mois-là.
+
+Les grands principes, eux, restent.
+
+### Les outils Coding Mate
+
+Deux outils maison, développés par Coding Mate, utilisés en production, au cœur de la formation.
+
+Jour 2
+
+#### Spec Drive
+
+Say what you want. Watch it get built right.
+
+Votre idée devient des spécifications, des scénarios et des étapes vérifiables. Vos agents, Claude Code, Cursor, Codex, Gemini, travaillent dans un cadre, et chaque tâche est prouvée avant d'être considérée comme finie. Application Mac, gratuite et open source, tout reste en local.
+
+[Spec Drive](https://connected-mate.github.io/specdrive-site/)
+
+Jour 4
+
+#### Annotate Kit
+
+Point at the pixel. Ship the change.
+
+Un Figma posé sur votre produit en fonctionnement. Vous pointez un élément, vous le restylez en direct, vous annotez, et vous obtenez une consigne précise pour votre agent, avec le composant et la ligne de code concernés. Pour le web et pour iOS.
+
+[Annotate Kit](https://connected-mate.github.io/annotate-kit/)
+
+### Ce que vous emportez
+
+#### Choisir vos modèles d'IA
+
+Lequel utiliser, pour quoi, et pourquoi. Et savoir re-choisir quand le marché aura bougé.
+
+#### Choisir vos outils
+
+Une stack qui fonctionne dans votre entreprise, avec ses contraintes, que vous installez vous-même.
+
+#### Designer avec des agents
+
+De la spec à l'interface, du moodboard au code, de l'annotation à la correction.
+
+#### Livrer des designs codés, prêts pour la prod
+
+Un SaaS web et une app mobile, utilisables par vos développeurs.
+
+### Le métier de demain
+
+Le sujet avance trop vite pour promettre une méthode figée. Mais les grands mouvements, eux, sont clairs. Demain, un produit numérique est porté par un PO et un tech lead, ou par un trio PO, designer, tech lead. Le PO porte le produit, priorise, décide. Le tech lead connecte les données, le backend, la sécurité, et valide la mise en production. Entre les deux, le Vibe Designer spécifie, dirige les agents, construit l'interface et itère en production. Il fait gagner du temps au PO, et le tech lead branche le tout au réel.
+
+Le designer va devoir migrer vers un rôle de PO designer, ou de tech designer. C'est exactement ce que cette formation prépare : rester indispensable dans une organisation qui se resserre.
+
+#### Le PO
+
+Il porte le produit, priorise, décide.
+
+#### Le Vibe Designer
+
+Il spécifie, dirige les agents, construit l'interface et itère en production. Il fait gagner du temps au PO.
+
+#### Le tech lead
+
+Il connecte les données, le backend, la sécurité, et valide la mise en production.
+
+### Le formateur
+
+Je m'appelle Alexandre Cormeraie. Je suis Responsable IA & Innovation chez TGV Europe, et co-fondateur de Connected Mate. J'applique l'IA au quotidien sur des sujets de développement et de tech lead, sur des produits réels, en production. La formation n'est pas une synthèse de lectures : c'est ma pratique, transmise.
+
+Je vous accompagne dans vos choix, vos hésitations et vos itérations, avec un objectif : que vous soyez autonome après la session. Sur demande, je peux vous faire rencontrer des entreprises et des startups qui travaillent déjà de cette façon.
+
+[LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
+
+Coding agents
+
+Cursor en action
+
+### Questions fréquentes
+
+#### Faut-il déjà savoir coder ?
+
+Non. Votre pratique du design est le point de départ. Votre niveau technique est évalué lors de l'appel préalable pour adapter le parcours, les outils et le projet. L'objectif est de comprendre ce que vous construisez et de savoir travailler avec des agents et des développeurs, pas d'écrire du code à la main.
+
+#### Les quatre jours sont-ils obligatoires ?
+
+Quatre jours sont recommandés pour reprendre tous les sujets et laisser une vraie place à la pratique. La formation est personnalisable : contenu, rythme et durée s'adaptent à vos objectifs. Les modalités sont précisées dans le devis.
+
+#### Seul ou en groupe ?
+
+Les deux. En individuel pour un parcours sur mesure, ou en groupe pour une équipe design, une équipe produit ou une entreprise. Le format, le lieu et les modalités sont définis ensemble lors de l'appel de cadrage.
+
+#### Quels outils et abonnements prévoir ?
+
+Ils sont choisis avec moi avant la formation, selon votre poste de travail, les règles de votre entreprise et les outils disponibles. Les abonnements IA nécessaires vous sont fournis pour la formation, selon les modalités convenues lors de l'appel.
+
+#### Mon application sera-t-elle prête à être publiée ?
+
+Vous repartez avec un SaaS web et une app mobile codés, conçus pour être repris par des développeurs. La mise en production reste une étape technique : vraies données, backend, sécurité, tests. C'est précisément ce que le jour 4 prépare, pour que votre développeur connecte au lieu de refaire.
+
+#### Peut-on rencontrer des entreprises ou des startups ?
+
+Oui, sur demande. Selon votre objectif et les disponibilités, je peux organiser des rencontres avec des entreprises ou des startups qui travaillent déjà de cette façon.
+
+#### Quel est le tarif, et comment réserver ?
+
+La formation est proposée sur devis. Écrivez-moi sur WhatsApp, ou par e-mail : un premier échange précise vos besoins, le format et le calendrier, puis vous recevez une proposition personnalisée.
+
+Partenariat
+
+### Proposer cette formation à vos clients
+
+Organisme de formation, agence, cabinet : si vous accompagnez des designers ou des entreprises, Vibe Designing peut entrer dans votre offre. Échangeons sur votre public, le format d'intervention et les conditions de partenariat.
+
+[Parler partenariat](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20souhaite%20proposer%20la%20formation%20Vibe%20Designing%20%C3%A0%20mes%20clients.%20Pouvons-nous%20%C3%A9changer%20sur%20un%20partenariat%20%3F)
+
+Vous préparez un événement ? [Nos keynotes IA](https://connectedmate.com/fr/keynotes/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20voudrais%20en%20savoir%20plus%20sur%20la%20formation%20Vibe%20Designing.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate%20%E2%80%94%20Formation%20Vibe%20Designing)
+
+réponse sous 24 h.
+
+Une question ?
+
+[Parler de la formation](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20voudrais%20en%20savoir%20plus%20sur%20la%20formation%20Vibe%20Designing.)
+
+
+---
+
+Source: https://connectedmate.com/fr/services/
+
+Services · 02
+
+## Des services IA en marque blanche
+
+Pas de développement de zéro, pas de bricolage. Nos outils, votre branding : quatre services déployés sous votre marque, pour vos équipes ou vos clients, avec des frais d'intégration uniques et une maintenance prévisible.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20voudrais%20parler%20de%20vos%20services%20IA%20en%20marque%20blanche.)
+
+#### Services
+
+4, sous votre marque
+
+#### Modèle
+
+Frais d'intégration uniques + forfait mensuel
+
+#### Mise en place
+
+2 à 6 semaines selon le service
+
+#### Public
+
+PME, ETI, grands comptes
+
+### Sous votre marque
+
+Le principe est simple. Chez Connected Mate, nous avons construit des outils qui tournent, nous les habillons à vos couleurs, nous les connectons à vos données, et ils deviennent votre produit. Pas de « powered by » qui dilue votre marque : vous gardez la relation avec vos utilisateurs, internes ou clients.
+
+Le modèle économique est tout aussi lisible. Des frais d'intégration uniques, puis un forfait mensuel de maintenance : mises à jour des modèles, monitoring, support, évolutions. Vous n'avez plus à vous en occuper, et le coût total reste très en dessous d'un développement sur mesure.
+
+Ces services s'adressent aux PME, ETI et grands comptes qui veulent industrialiser l'IA, aux directions communication, marketing, RH et innovation, aux organismes de formation, et à toute organisation qui veut rester souveraine sur ses données.
+
+### Studio Créatif
+
+Un atelier de génération d'images sur mesure, branché sur les meilleurs modèles du moment et calibré sur votre identité visuelle. Vos équipes produisent autant de visuels que nécessaire, dans votre charte, sans y passer des journées.
+
+- **Modèles sélectionnés.** Les outils de génération les plus proches de votre direction artistique.
+- **Coût maîtrisé.** Tarifs négociés, modèles efficients, pas de gâchis.
+- **Volume illimité.** Autant de visuels que nécessaire.
+- **Charte respectée.** Style, couleurs, typographie : tout est calibré.
+
+### Votre GPT d'entreprise
+
+Un assistant qui répond enfin aux besoins réels de vos collaborateurs. Pas de prompt à rallonge, pas de syndrome de la page blanche. Un outil simple, connecté à vos procédures internes et à vos données, qui amène l'IA à tout le monde, pas seulement à vos power users.
+
+- **Connecté à vos procédures.** Recherche augmentée sur votre documentation, vos process, votre intranet.
+- **Zéro prompt complexe.** Interface guidée, contextes préconfigurés par métier.
+- **Pour tous les niveaux.** Du stagiaire au comex, sans formation préalable.
+- **Mise en place rapide.** SSO, hébergement européen, frais d'intégration uniques et maintenance mensuelle.
+
+### Alto
+
+Alto est un service de coaching conversationnel piloté par IA. Vos utilisateurs échangent avec un agent qui les aide à clarifier, structurer et atteindre leurs objectifs, personnels ou professionnels. Il se déploie sous votre marque, que vous soyez un organisme de formation, un cabinet RH, un réseau d'accompagnement ou une école.
+
+Votre nom, votre charte, votre ton. Alto devient votre produit.
+
+- **Coaching conversationnel.** Un dialogue naturel sur les objectifs, les blocages, les plans d'action.
+- **Objectifs perso ou pro.** Carrière, leadership, bien-être, apprentissage, performance.
+- **Suivi et progression.** Historique des sessions, jalons, reprise contextuelle.
+- **Web et mobile.** SSO et conformité RGPD compris.
+
+### Votre Design System en composants codés
+
+Vous utilisez Claude Code, Cursor ou Codex ? Arrêtez le ping-pong « designer Figma, export, intégration ». Nous migrons votre design system entier directement en composants code, React, SwiftUI, Vue. Ensuite, vos équipes créent leurs interfaces à la volée, en restant à cent pour cent dans la marque. C'est la vibe création appliquée à votre charte.
+
+la vibe création appliquée à votre charte
+
+- **Audit complet.** Inventaire de vos composants Figma, tokens, variantes.
+- **Migration en code.** Composants livrés prêts pour Claude Code, Cursor, Codex.
+- **Vibe designing.** Vos équipes créent des interfaces à la volée, dans la marque.
+- **Time-to-market divisé.** Plus d'allers-retours design et développement, plus de rework.
+
+### Comment on travaille
+
+Quatre étapes, de deux à six semaines selon le service.
+
+#### Cadrage
+
+Un atelier d'une heure, offert, pour comprendre vos besoins, votre branding, vos contraintes RGPD, SI et intégration. On qualifie le périmètre et on chiffre.
+
+#### Branding et intégration
+
+On habille l'outil à vos couleurs, on connecte vos sources de données, on configure les accès. Livraison d'un environnement de recette.
+
+#### Lancement
+
+Mise en production, formation des champions internes, kit de communication. Vos équipes l'adoptent en quelques jours.
+
+#### Maintenance
+
+Forfait mensuel : mises à jour des modèles, monitoring, support, évolutions, livrées chez vous par notre R&D.
+
+Vous préparez un événement ? [Nos keynotes IA](https://connectedmate.com/fr/keynotes/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20voudrais%20parler%20de%20vos%20services%20IA%20en%20marque%20blanche.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate%20%E2%80%94%20Services%20IA%20en%20marque%20blanche)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/keynotes/
+
+Keynotes · 03
+
+## Conférences et keynotes IA
+
+Nous intervenons régulièrement lors de conférences, de salons et d'événements d'entreprise. Deux voix complémentaires : celle qui construit avec l'IA en production, et celle qui accompagne les organisations dans leur transformation. Voici cinq exemples de conférences interactives, à adapter à votre public et à votre contexte.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20cherche%20un%20intervenant%20pour%20une%20conf%C3%A9rence.)
+
+### Une keynote IA, par des gens qui en font tous les jours.
+
+Rien de plus. C’est toute l’idée.
+
+L'IA n'est pas un sujet comme les autres : elle change en quelques mois. Pour en parler juste, il faut avoir les mains dedans. C'est ce que nous proposons chez Connected Mate, Alexandre Cormeraie et PPC (Pierre-Philippe Cormeraie) : deux personnes qui construisent avec l'IA pour des entreprises, et qui prennent le temps de venir vous en parler.
+
+01
+
+#### L’IA change en quelques mois
+
+Il y a quatre ans, ChatGPT ne savait pas vous donner la météo. Il y a deux ans, il peinait encore. Sans pratique quotidienne, on raconte vite une IA qui n’existe plus.
+
+02
+
+#### Les mains dedans, tous les jours
+
+Nous construisons avec l’IA pour des entreprises, au quotidien. Sur scène, nous parlons de ce que nous faisons, pas de ce que nous avons lu.
+
+03
+
+#### On casse les formats
+
+Pas de cours récité. Une conférence IA se vit avec la salle : on montre, on essaie, on échange. C’est pour cela que nous sortons des formats habituels.
+
+### Qui parle
+
+Deux speakers, deux angles.
+
+#### Alexandre Cormeraie
+
+**Alexandre Cormeraie**, co-fondateur de Connected Mate, est Responsable IA & Innovation chez TGV Europe, SNCF Voyageurs. Il y a mené la première réservation TGV à la voix avec OpenAI, la première IA speech-to-speech de support agent, la première application ferroviaire sur Apple Vision Pro, et il est lauréat du prix Spark Spin Off aux France Corporate Innovation Awards 2026. Il intervient depuis 2023 au CEDEP comme faculty speaker, et à l'INSEAD auprès de programmes exécutifs, notamment pour Nexus Automotive International. Sur scène, il parle de ce qu'il fait : l'IA appliquée à des produits réels, en production, les applications privacy-first, l'entrepreneuriat, et ce que deviennent les métiers du numérique quand des profils non techniques se mettent à créer du logiciel. Sa conviction tient en une ligne : une technologie au service de l'humain, accessible et respectueuse de la vie privée.
+
+[LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
+
+VivaTech
+
+SNCF Groupe
+
+GO Summit 2026
+
+Shanghai 2026
+
+#### Pierre-Philippe Cormeraie
+
+**PPC**, Pierre-Philippe Cormeraie, co-fondateur, est le rédacteur en chef de la newsletter « #UpToDate », suivie par plus de 5 000 décideurs. Auteur de « Réinventez votre entreprise à l'ère de l'IA », paru en 2025 avec une préface de Serge Papin, il est aussi conférencier reconnu. Il intervient sur le leadership digital, l'innovation et la disruption technologique, en France et à l'international, pour des dirigeants et des managers. Il anime aussi des événements comme maître de cérémonie.
+
+[LinkedIn](https://www.linkedin.com/in/bonjourppc/)
+
+IMD Lyon 2026
+
+### Nos thèmes
+
+Cinq thèmes, que nous adaptons à votre public et à votre format. Ils se recoupent : une intervention en mêle souvent deux.
+
+01
+
+#### Intelligence artificielle
+
+L'IA au service de l'humain. Des applications concrètes de l'IA générative, montrées plutôt que décrites, ce qu'elle change réellement dans les équipes et les produits, et les questions d'éthique et d'IA responsable qui viennent avec. Selon le public, on descend jusqu'à la vibe création : des profils non techniques qui créent du logiciel sans voir une ligne de code, et l'organisation que ça demande.
+
+02
+
+#### Transformation digitale
+
+Accompagner les organisations dans leur mutation numérique : culture digitale, conduite du changement, et ce qu'il faut pour que la transformation tienne au-delà du plan.
+
+03
+
+#### Innovation et entrepreneuriat
+
+De l'idée au produit. L'écosystème startup, les méthodes lean et agile, et ce qui distingue une innovation qui sort de celle qui reste sur les slides.
+
+04
+
+#### Privacy et tech for good
+
+Des applications respectueuses de la vie privée, une tech éthique, et le RGPD vu comme une opportunité plutôt qu'une contrainte. Nous construisons nous-mêmes des applications qui ne collectent rien; nous en parlons depuis la pratique.
+
+05
+
+#### Futur du travail
+
+Travail hybride, IA et productivité, nouveaux modes de collaboration, et ce que deviennent les métiers quand les agents entrent dans l'équipe.
+
+### Cinq exemples de conférences
+
+Voici cinq exemples de conférences. Chacune peut être adaptée au public, au contexte et au format de votre événement.
+
+#### N’abandonnez pas votre cerveau à l’IA
+
+Intelligence humaine · Esprit critique · Prise de décision
+
+La promesse
+
+Devenir plus intelligent avec l’IA, plutôt que devenir dépendant d’elle.
+
+#### Le point de départ
+
+L’IA nous fait gagner du temps. Mais que faisons-nous de ce temps gagné ? Et si nous étions en train de sous-traiter notre capacité à réfléchir ?
+
+#### L’expérience interactive
+
+Confronter le public à une même situation avec et sans IA, puis repérer les biais, les automatismes et les renoncements intellectuels.
+
+#### Ce que le public emporte
+
+Apprendre à réinvestir son intelligence là où elle crée le plus de valeur.
+
+#### Public privilégié
+
+Tous publics, conventions d’entreprise, dirigeants.
+
+#### Si l’IA fait vos tâches, quel est votre métier ?
+
+Employabilité · Compétences · Transformation des métiers
+
+La promesse
+
+Reprendre la main sur son avenir professionnel avant que d’autres ne le redessinent.
+
+#### Le point de départ
+
+Un métier ne se résume pas à une succession de tâches. Pourtant, c’est souvent ainsi que nous le définissons.
+
+#### L’expérience interactive
+
+Chaque participant déconstruit son métier et repère ce qu’il peut déléguer, ce qu’il doit maîtriser et ce qui fait sa véritable valeur ajoutée.
+
+#### Ce que le public emporte
+
+Repartir avec une cartographie personnelle de son métier réinventé.
+
+#### Public privilégié
+
+DRH, managers, collaborateurs, organisations professionnelles.
+
+#### Et si demain, c’était l’IA qui vous donnait du travail ?
+
+IA agentique · Cowork · Nouveau management
+
+La promesse
+
+Apprendre à piloter des équipes où humains et agents IA travaillent ensemble.
+
+#### Le point de départ
+
+Hier, nous donnions des instructions aux machines. Demain, elles nous solliciteront pour arbitrer, décider et valider. Sommes-nous prêts ?
+
+#### L’expérience interactive
+
+Placer le public aux commandes d’une équipe hybride avec des agents IA, des décisions à prendre, des erreurs à gérer et des responsabilités à assumer.
+
+#### Ce que le public emporte
+
+Comprendre les nouvelles règles de la délégation et du management à l’ère agentique.
+
+#### Public privilégié
+
+COMEX, dirigeants, managers, séminaires de leadership.
+
+#### Votre entreprise devient-elle plus bête quand quelqu’un part ?
+
+Transmission · Capital humain · Intelligence collective
+
+La promesse
+
+Transformer l’expérience individuelle en intelligence collective durable.
+
+#### Le point de départ
+
+Les entreprises stockent des documents. Mais savent-elles conserver l’intelligence, les intuitions et l’expérience de ceux qui les produisent ?
+
+#### L’expérience interactive
+
+Faire émerger un savoir invisible détenu par un participant et montrer comment l’IA peut aider à le rendre transmissible et exploitable.
+
+#### Ce que le public emporte
+
+Repenser la transmission des compétences, la mémoire de l’entreprise et les relations intergénérationnelles.
+
+#### Public privilégié
+
+DRH, dirigeants, responsables formation, entreprises confrontées aux départs à la retraite.
+
+#### Faire, acheter ou s’associer : quelle stratégie IA ?
+
+Make or buy · Power users · Souveraineté
+
+Par Alexandre Cormeraie
+
+La promesse
+
+Gagner en souveraineté et en indépendance, économiser sur les licences SaaS, et surtout libérer la puissance : chaque métier crée ses propres agents, depuis une plateforme commune.
+
+#### Le point de départ
+
+Faire, acheter ou s’associer ? Derrière la question, une autre : comment faire monter vos équipes en compétence sur l’IA et créer vos power users ?
+
+#### L’expérience interactive
+
+Un guidage technique adapté à votre vision, par celui qui a construit le premier logiciel de vibe coding interne de la SNCF, en réinternalisant et en créant des power users.
+
+#### Ce que le public emporte
+
+Comprendre ce que vous pouvez construire vous-mêmes, et choisir : faire, acheter ou s’associer.
+
+#### Public privilégié
+
+COMEX, DSI, directions métiers, responsables innovation et transformation.
+
+Coding agents
+
+Cursor en action
+
+ExeconAI & FOST
+
+### Formats
+
+Une keynote sur scène, une intervention dans un programme exécutif, une session sur mesure pour vos équipes, ou l'animation d'un événement. Chaque intervention est préparée avec vous : votre public, votre contexte, la durée, le niveau de technicité. Un dirigeant, une équipe produit et une promotion d'école n'attendent pas la même chose, et nous ne leur servons pas la même conférence.
+
+Pour nous inviter, un message suffit : la date, le lieu, le public, le thème qui vous intéresse. Nous revenons vers vous avec une proposition.
+
+Ils nous ont fait confiance
+
+Faculty speaker au CEDEP depuis 2023.
+
+On en parle ?
+
+### Invitez Alexandre ou PPC à votre prochain événement.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20cherche%20un%20intervenant%20pour%20une%20conf%C3%A9rence.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate%20%E2%80%94%20Conf%C3%A9rence%20%2F%20keynote)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/podcast/
+
+Podcast · 04
+
+## Le podcast Connected Mate
+
+Connected Mate a commencé par là, en 2018 : une diffusion en direct dans la rue, avec un simple smartphone et les interactions des auditeurs en temps réel. Plus de 1 000 épisodes plus tard, la forme a changé, mais pas la raison d'être.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20vous%20%C3%A9cris%20au%20sujet%20du%20podcast%20Connected%20Mate.)
+
+### Un podcast tech et innovation
+
+Le podcast Connected Mate, ce sont des conversations avec les esprits les plus brillants de la tech, de l'innovation et du business. Pas un format d'actualité, pas un résumé de la semaine : une personne, un sujet, le temps qu'il faut pour aller au fond.
+
+Le podcast existe en audio, et en vidéo sur YouTube. C'est par lui que Connected Mate a commencé, avant la formation, les services et les applications, et il reste le fil qui relie tout le reste : beaucoup de ce que nous racontons en conférence a d'abord été une conversation au micro.
+
+Le podcast aborde la transformation des modèles à l'ère des IA génératives et agentiques, ainsi que l'innovation, l'entrepreneuriat, la transformation digitale, la privacy et le futur du travail. Les mêmes thèmes que nos conférences, mais dans l'autre sens : là, ce sont les invités qui parlent.
+
+### Où écouter
+
+[Spotify](https://open.spotify.com/show/0HE6b6ZfN3zeU4QikK7XFd) [Apple Podcasts](https://podcasts.apple.com/fr/podcast/connected-mate/id1439013021) [Deezer](https://www.deezer.com/show/377322) [YouTube](https://www.youtube.com/@ConnectedMate) [Tous les épisodes](https://smartlink.ausha.co/connectedmate)
+
+Le podcast est disponible sur toutes les plateformes.
+
+Abonnez-vous sur la plateforme de votre choix pour recevoir les nouveaux épisodes. La page Ausha regroupe l'intégralité du catalogue, si vous cherchez un épisode précis ou si vous voulez reprendre depuis le début.
+
+Si vous aimez le podcast, vous aimerez sans doute ses prolongements : la newsletter hebdomadaire « #UpToDate » de PPC, consacrée aux IA génératives, et son livre « Réinventez votre entreprise à l'ère de l'IA ». Et si vous préférez le direct, nos conférences reprennent les mêmes fils devant un public.
+
+Épisodes
+
+### Les derniers épisodes.
+
+31 octobre 2026
+
+Présidentielle et IA : nos candidats sont-ils déjà largués ?
+
+Écouter
+
+24 octobre 2026 · 49 min
+
+Agents IA : moins de tâches, plus de management ?
+
+Écouter
+
+17 octobre 2026 · 4 min
+
+Les géants de l’IA : la chanson parodique de Connected Mate
+
+Écouter
+
+10 octobre 2026 · 48 min
+
+240 milliards de tokens pour construire une vraie usine IA
+
+Écouter
+
+3 octobre 2026 · 35 min
+
+Le procès de l’IA : utile, mais à quel prix ?
+
+Écouter
+
+26 septembre 2026 · 14 min
+
+L’Etat a écrit le mode d’emploi de l’IA. Déjà dépassé ?
+
+Écouter
+
+19 septembre 2026 · 24 min
+
+L’IA vous oblige à monter d’un cran
+
+Écouter
+
+12 septembre 2026 · 18 min
+
+GPT-6 Astra va remplacer votre job ?
+
+Écouter
+
+5 septembre 2026 · 22 min
+
+Mon IA peut-elle me remplacer ?
+
+Écouter
+
+29 août 2026 · 12 min
+
+Intelligence Marketing Day : de l’usage à la valeur IA avec Mick Levy
+
+Écouter
+
+22 août 2026 · 8 min
+
+Intelligence Marketing Day : le prix fait partie du produit
+
+Écouter
+
+15 août 2026 · 10 min
+
+Quand une IA parle de votre marque, comprend-elle réellement ce que vous faites ?
+
+Écouter
+
+[Tout le catalogue sur Ausha](https://smartlink.ausha.co/connectedmate)
+
+Nous parlons aussi sur scène. [Nos keynotes IA](https://connectedmate.com/fr/keynotes/)
+
+### Nos invités
+
+Nous invitons des gens de la tech, de l'innovation et du business qui ont quelque chose à raconter : un produit qu'ils ont construit, une transformation qu'ils ont menée, une conviction qu'ils ont éprouvée sur le terrain. Le reste est une conversation, pas une interview promotionnelle : pas de pitch, pas de questions envoyées à l'avance pour être récitées.
+
+Vous voulez proposer un invité, ou vous proposer vous-même ? Écrivez-nous sur WhatsApp ou par e-mail, avec le sujet et deux lignes sur la personne. Le bloc en bas de cette page est fait pour ça.
+
+Un message suffit. On répond directement.
+
+On en parle ?
+
+### Une histoire à raconter au micro ?
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20vous%20%C3%A9cris%20au%20sujet%20du%20podcast%20Connected%20Mate.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate%20%E2%80%94%20Podcast%20Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/a-propos/
+
+À propos · 05
+
+## Qui est derrière Connected Mate
+
+Connected Mate est une société indépendante, installée à Paris. Deux personnes la portent : l'un construit avec l'IA en production, l'autre accompagne les organisations dans leur transformation. Tout ce que nous faisons découle de ces deux pratiques.
+
+### La société
+
+Connected Mate est né en 2018 avec le podcast. La société, Connected Mate SAS, est une SAS indépendante, bootstrappée, installée à Paris. Elle est fondée par Alexandre Cormeraie et PPC (Pierre-Philippe Cormeraie).
+
+Quatre activités, qui se nourrissent les unes les autres.
+
+Et, à côté, des applications : NoteTaker AI, Pock, Better Dictate, Dys Keyboard. Natives Apple, développées en vibe création, et toutes construites sur le même principe.
+
+Ces activités ne sont pas quatre métiers séparés. La formation transmet ce qu'Alexandre pratique en production. Les services déploient chez vous les outils que nous utilisons nous-mêmes. Les conférences racontent ce que nous avons vu marcher, et le podcast va chercher celles et ceux qui le font ailleurs.
+
+Ce que nous faisons
+
+### Quatre activités, une pratique.
+
+#### La formation
+
+Vibe Designing, quatre jours pour que les designers tiennent le vibe coding en main.
+
+#### Les services
+
+Quatre services IA déployés en marque blanche, sous votre marque.
+
+#### Les conférences
+
+Keynotes et interventions sur l'IA, la transformation digitale, l'innovation, la privacy et le futur du travail.
+
+#### Le podcast
+
+Plus de 1 000 épisodes de conversations avec les esprits les plus brillants de la tech, de l'innovation et du business.
+
+Les fondateurs
+
+### Deux personnes, une société.
+
+#### Alexandre Cormeraie
+
+Responsable IA & Innovation, TGV Europe (SNCF Voyageurs)
+
+Responsable IA & Innovation chez TGV Europe, SNCF Voyageurs. Il y pilote la stratégie IA et innovation : première réservation TGV à la voix avec OpenAI en 2023, première IA speech-to-speech de support agent, première application ferroviaire sur Apple Vision Pro. Lauréat du prix Spark Spin Off aux France Corporate Innovation Awards 2026.
+
+Faculty speaker au CEDEP depuis 2023, intervenant à l'INSEAD auprès de programmes exécutifs. Il forme les designers au Vibe Designing, et développe les applications Connected Mate en vibe création. Sapeur-pompier volontaire à Fontainebleau depuis 2018.
+
+Coding agents
+
+VivaTech
+
+ExeconAI & FOST
+
+[Ses keynotes IA](https://connectedmate.com/fr/keynotes/)
+
+[LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
+
+#### Pierre-Philippe Cormeraie
+
+Rédacteur en chef, #UpToDate
+
+PPC, Pierre-Philippe Cormeraie, co-fondateur, est un conférencier reconnu sur la transformation des modèles à l'ère de l'IA et la disruption technologique. Il intervient auprès des C-level et des managers qui cherchent à saisir les opportunités technologiques plutôt que les subir. Il anime aussi des événements B2B comme maître de cérémonie, avec un savoir-faire interactif.
+
+Il est aussi l'auteur de « Réinventez votre entreprise à l'ère de l'IA », paru en 2025 avec une préface de Serge Papin, et le rédacteur en chef de la newsletter « #UpToDate », suivie par plus de 5 000 décideurs.
+
+IMD Lyon 2026
+
+[Ses keynotes IA](https://connectedmate.com/fr/keynotes/)
+
+[LinkedIn](https://www.linkedin.com/in/bonjourppc/) [#UpToDate](https://bonjourppc.substack.com)
+
+### Privacy first
+
+La privacy n'est pas une option, c'est l'architecture. Nos applications ne collectent aucune donnée et n'envoient rien à un serveur tiers : tout le calcul tourne sur l'appareil de l'utilisateur. Apple Silicon, Apple Intelligence, Whisper en local : la nouvelle génération d'IA tourne sur l'appareil, et nous misons entièrement dessus.
+
+C'est aussi ce qui nous rend crédibles quand nous en parlons en conférence ou quand nous déployons un service chez vous : nous construisons des outils qui augmentent les humains sans collecter leurs données, et nous le faisons d'abord pour nous-mêmes.
+
+Made in France, sans levée de fonds.
+
+Quatre principes guident chaque décision.
+
+#### Privacy first
+
+Aucune donnée envoyée à un serveur tiers.
+
+#### On-device
+
+Tout le calcul tourne sur l'appareil de l'utilisateur.
+
+#### Bootstrapped
+
+Indépendance financière et éditoriale.
+
+#### Made in France
+
+Une SAS basée à Paris.
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20J'aimerais%20en%20savoir%20plus%20sur%20Connected%20Mate.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate%20%E2%80%94%20Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/contact/
+
+Contact · 06
+
+## Parlons-en
+
+Tout commence par un échange. Le plus rapide, c'est WhatsApp : le message est déjà pré-écrit, il ne reste qu'à ajouter votre contexte, et c'est Alexandre qui répond, directement. L'e-mail reste possible, pour les demandes détaillées, les devis à formaliser ou les partenariats.
+
+Votre sujet
+
+### Choisissez ce qui vous amène.
+
+[Formation](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20voudrais%20en%20savoir%20plus%20sur%20la%20formation%20Vibe%20Designing.) [Partenariat](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20souhaiterais%20proposer%20la%20formation%20Vibe%20Designing%20%C3%A0%20mes%20clients.) [Conférence](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20cherche%20un%20intervenant%20pour%20une%20conf%C3%A9rence.) [Autre](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.)
+
+Le message qui part« Bonjour Alexandre, je viens de connectedmate.com. Je voudrais en savoir plus sur la formation Vibe Designing. »
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20voudrais%20en%20savoir%20plus%20sur%20la%20formation%20Vibe%20Designing.)
+
+Nous écrire
+
+### Le contact direct.
+
+#### Notre WhatsApp
+
+[@alexandre.cormeraie](https://wa.me/alexandre.cormeraie)
+
+#### E-mail
+
+[alex.connectedmate@gmail.com](mailto:alex.connectedmate@gmail.com)
+
+### En deux lignes
+
+Dites-nous en deux lignes qui vous êtes, ce que vous voulez faire et dans quel délai. Votre niveau, vos envies, les contraintes de votre équipe : c'est avec ça qu'on construit une réponse utile, pas avec un formulaire.
+
+On nous écrit surtout pour trois raisons : suivre la formation Vibe Designing, la proposer à ses clients en partenariat, ou nous inviter pour une conférence ou un projet. Si votre demande ne rentre dans aucune de ces cases, écrivez quand même.
+
+Le lien ne s'ouvre pas ? Cherchez @alexandre.cormeraie dans WhatsApp.
