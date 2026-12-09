@@ -96,21 +96,21 @@ Conversations with the brightest minds in tech, innovation and business. More th
 
 on the microphone since 2018.
 
-31 October 2026
+5 December 2026 · 22 min
 
-Présidentielle et IA : nos candidats sont-ils déjà largués ?
-
-Listen
-
-24 October 2026 · 49 min
-
-Agents IA : moins de tâches, plus de management ?
+Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
 
 Listen
 
-17 October 2026 · 4 min
+28 November 2026 · 27 min
 
-Les géants de l’IA : la chanson parodique de Connected Mate
+World models : l'IA ouvre les yeux
+
+Listen
+
+21 November 2026 · 52 min
+
+Budget IA : où mettre l'argent pour créer vraiment de la valeur ?
 
 Listen
 

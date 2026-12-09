@@ -34,7 +34,37 @@ Episodes
 
 ## The latest episodes.
 
-31 October 2026
+5 December 2026 · 22 min
+
+Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
+
+Listen
+
+28 November 2026 · 27 min
+
+World models : l'IA ouvre les yeux
+
+Listen
+
+21 November 2026 · 52 min
+
+Budget IA : où mettre l'argent pour créer vraiment de la valeur ?
+
+Listen
+
+14 November 2026 · 11 min
+
+IA agentique : l’agent exécute, l’humain assume. Et après ?
+
+Listen
+
+7 November 2026 · 40 min
+
+L’IA a déjà tué les médias ?
+
+Listen
+
+31 October 2026 · 1h 00
 
 Présidentielle et IA : nos candidats sont-ils déjà largués ?
 
@@ -73,36 +103,6 @@ Listen
 19 September 2026 · 24 min
 
 L’IA vous oblige à monter d’un cran
-
-Listen
-
-12 September 2026 · 18 min
-
-GPT-6 Astra va remplacer votre job ?
-
-Listen
-
-5 September 2026 · 22 min
-
-Mon IA peut-elle me remplacer ?
-
-Listen
-
-29 August 2026 · 12 min
-
-Intelligence Marketing Day : de l’usage à la valeur IA avec Mick Levy
-
-Listen
-
-22 August 2026 · 8 min
-
-Intelligence Marketing Day : le prix fait partie du produit
-
-Listen
-
-15 August 2026 · 10 min
-
-Quand une IA parle de votre marque, comprend-elle réellement ce que vous faites ?
 
 Listen
 
