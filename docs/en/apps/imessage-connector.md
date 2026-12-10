@@ -34,6 +34,12 @@ Built by Connected Mate, in Paris. Open source on GitHub.
 
 ## Our other apps
 
+macOS · Windows · Linux
+
+### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
+
 Web
 
 ### Vitrine

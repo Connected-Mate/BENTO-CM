@@ -26,6 +26,12 @@ On appuie sur un raccourci, on parle, et le texte s'écrit dans l'application o�
 
 ## Nos autres apps
 
+macOS · Windows · Linux
+
+### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
+
 Web
 
 ### Vitrine

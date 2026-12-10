@@ -26,6 +26,12 @@ You enter your accounts, your investments, your crypto and your property; the ap
 
 ## Our other apps
 
+macOS · Windows · Linux
+
+### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
+
 Web
 
 ### Vitrine

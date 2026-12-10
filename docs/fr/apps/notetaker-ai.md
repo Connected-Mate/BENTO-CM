@@ -26,6 +26,12 @@ On lance l'enregistrement depuis l'iPhone ou depuis la montre, et on retrouve à
 
 ## Nos autres apps
 
+macOS · Windows · Linux
+
+### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
+
 Web
 
 ### Vitrine

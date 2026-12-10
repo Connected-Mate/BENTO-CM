@@ -26,6 +26,12 @@ On saisit ses comptes, ses placements, ses cryptos et ses biens; l'app en fait u
 
 ## Nos autres apps
 
+macOS · Windows · Linux
+
+### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
+
 Web
 
 ### Vitrine

@@ -20,7 +20,7 @@
 <image:image>
 <image:loc>https://connectedmate.com/events/ppc-lyon-scene.jpg</image:loc>
 </image:image>
-<lastmod>2026-12-08T00:00:00.000Z</lastmod>
+<lastmod>2026-12-09T00:00:00.000Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
@@ -29,7 +29,16 @@
 <xhtml:link rel="alternate" hreflang="fr" href="https://connectedmate.com/fr/apps/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://connectedmate.com/en/apps/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://connectedmate.com/fr/apps/" />
-<lastmod>2026-12-03T00:00:00.000Z</lastmod>
+<lastmod>2026-12-09T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://connectedmate.com/fr/apps/gptimage-studio/</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://connectedmate.com/fr/apps/gptimage-studio/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://connectedmate.com/en/apps/gptimage-studio/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://connectedmate.com/fr/apps/gptimage-studio/" />
+<lastmod>2026-12-09T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -287,7 +296,7 @@
 <image:image>
 <image:loc>https://connectedmate.com/events/ppc-lyon-scene.jpg</image:loc>
 </image:image>
-<lastmod>2026-12-08T00:00:00.000Z</lastmod>
+<lastmod>2026-12-09T00:00:00.000Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
@@ -296,7 +305,16 @@
 <xhtml:link rel="alternate" hreflang="fr" href="https://connectedmate.com/fr/apps/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://connectedmate.com/en/apps/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://connectedmate.com/fr/apps/" />
-<lastmod>2026-12-03T00:00:00.000Z</lastmod>
+<lastmod>2026-12-09T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://connectedmate.com/en/apps/gptimage-studio/</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://connectedmate.com/fr/apps/gptimage-studio/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://connectedmate.com/en/apps/gptimage-studio/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://connectedmate.com/fr/apps/gptimage-studio/" />
+<lastmod>2026-12-09T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>

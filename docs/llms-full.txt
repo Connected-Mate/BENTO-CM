@@ -101,21 +101,21 @@ Conversations with the brightest minds in tech, innovation and business. More th
 
 on the microphone since 2018.
 
-5 December 2026 · 22 min
+31 October 2026
 
-Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
-
-Listen
-
-28 November 2026 · 27 min
-
-World models : l'IA ouvre les yeux
+Présidentielle et IA : nos candidats sont-ils déjà largués ?
 
 Listen
 
-21 November 2026 · 52 min
+24 October 2026 · 49 min
 
-Budget IA : où mettre l'argent pour créer vraiment de la valeur ?
+Agents IA : moins de tâches, plus de management ?
+
+Listen
+
+17 October 2026 · 4 min
+
+Les géants de l’IA : la chanson parodique de Connected Mate
 
 Listen
 
@@ -150,7 +150,124 @@ not a byte collected.
 
 ### Open source
 
-[VitrineOpen sourceDrop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.WebDetails](https://connectedmate.com/en/apps/vitrine/) [Hex by AlexOpen sourceMy take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.macOSDetails](https://connectedmate.com/en/apps/hex-by-alex/) [VigieOpen sourceYour coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.MCP · Node.jsDetails](https://connectedmate.com/en/apps/vigie/) [iMessage ConnectorOpen sourceYour coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.MCP · macOSDetails](https://connectedmate.com/en/apps/imessage-connector/) [Builder NutchOpen sourceSeveral Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.macOSDetails](https://connectedmate.com/en/apps/builder-nutch/) [Annotate KitOpen sourcePoint at the pixel, and the agent gets the change. One idea, two products: the web and iOS.Web · iOSDetails](https://connectedmate.com/en/apps/annotate-kit/) [SpecDriveOpen sourceSpec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.MCP · macOSDetails](https://connectedmate.com/en/apps/specdrive/)
+[GPT Image StudioOpen sourceAn image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.macOS · Windows · LinuxDetails](https://connectedmate.com/en/apps/gptimage-studio/) [VitrineOpen sourceDrop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.WebDetails](https://connectedmate.com/en/apps/vitrine/) [Hex by AlexOpen sourceMy take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.macOSDetails](https://connectedmate.com/en/apps/hex-by-alex/) [VigieOpen sourceYour coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.MCP · Node.jsDetails](https://connectedmate.com/en/apps/vigie/) [iMessage ConnectorOpen sourceYour coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.MCP · macOSDetails](https://connectedmate.com/en/apps/imessage-connector/) [Builder NutchOpen sourceSeveral Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.macOSDetails](https://connectedmate.com/en/apps/builder-nutch/) [Annotate KitOpen sourcePoint at the pixel, and the agent gets the change. One idea, two products: the web and iOS.Web · iOSDetails](https://connectedmate.com/en/apps/annotate-kit/) [SpecDriveOpen sourceSpec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.MCP · macOSDetails](https://connectedmate.com/en/apps/specdrive/)
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com%20and%20would%20like%20to%20talk.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+answered within 24 h.
+
+
+---
+
+Source: https://connectedmate.com/en/apps/gptimage-studio/
+
+macOS · Windows · Linux · Open source
+
+## GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
+
+[Visit the site](https://connected-mate.github.io/gptimage-studio/en/) [View on GitHub](https://github.com/Connected-Mate/gptimage-studio)
+
+### How it works
+
+#### The steps, in order
+
+- Paste the prompt into your coding agent
+- Write, or drop in references
+- GPT Image draws, the gallery keeps it
+
+GPT Image Studio is a local image studio: a prompt bar, a gallery with search and favourites, and up to six reference images you drag in from Finder or the gallery to edit, combine or riff on. A whiteboard lets you lay images on a canvas, link them to a prompt bubble, generate, then chain the edits. Every image keeps its prompt and its references: one click puts them back in the bar to build on it, and ready-made edits (upscale, keep everything but one detail, new style, new background, new pose, product shot, variations) apply to a reference image.
+
+Pictures are drawn by GPT Image through the person's ChatGPT subscription, via Codex on their own machine: no API key, no graphics card. Favourites download as a single.zip, a sticker sheet comes out as a print-ready PDF, and if the app stops mid-run, the image comes back on its own.
+
+The studio is built from HEISS UI by Leander de Buhr, itself based on J-AI Studio by Jasper, both under the MIT licence. It works on its own, or with gptimage: the studio then shows the images Claude Code made, and Claude Code can reuse the ones made in the studio. Unofficial, not affiliated with OpenAI; free, under the MIT licence. The app's interface is in English.
+
+Built by Connected Mate, in Paris. Open source on GitHub.
+
+[View on GitHub](https://github.com/Connected-Mate/gptimage-studio)
+
+### Our other apps
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+macOS
+
+#### Hex by Alex
+
+My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
+
+MCP · Node.js
+
+#### Vigie
+
+Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
+
+macOS
+
+#### Builder Nutch
+
+Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
+
+macOS
+
+#### Balaye
+
+Sweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+iOS · Apple Watch
+
+#### Pock
+
+Your net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+[Our apps](https://connectedmate.com/en/apps/)
 
 Shall we talk?
 
@@ -194,6 +311,12 @@ Built by Connected Mate, in Paris. Open source on GitHub.
 [View on GitHub](https://github.com/Connected-Mate/vitrine)
 
 ### Our other apps
+
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
 
 macOS
 
@@ -308,6 +431,12 @@ Built by Connected Mate, in Paris. Open source on GitHub.
 
 ### Our other apps
 
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
+
 Web
 
 #### Vitrine
@@ -420,6 +549,12 @@ Built by Connected Mate, in Paris. Open source on GitHub.
 [View on GitHub](https://github.com/Connected-Mate/vigie)
 
 ### Our other apps
+
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
 
 Web
 
@@ -534,6 +669,12 @@ Built by Connected Mate, in Paris. Open source on GitHub.
 
 ### Our other apps
 
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
+
 Web
 
 #### Vitrine
@@ -646,6 +787,12 @@ Built by Connected Mate, in Paris. Open source on GitHub.
 [View on GitHub](https://github.com/Connected-Mate/builder-nutch)
 
 ### Our other apps
+
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
 
 Web
 
@@ -760,6 +907,12 @@ Built by Connected Mate, in Paris. Releases and issues on GitHub.
 
 ### Our other apps
 
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
+
 Web
 
 #### Vitrine
@@ -873,6 +1026,12 @@ Built by Connected Mate, in Paris. Open source on GitHub.
 
 ### Our other apps
 
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
+
 Web
 
 #### Vitrine
@@ -977,6 +1136,12 @@ The Mac's dictation, rebuilt on Whisper running locally. No account, no server, 
 Press a shortcut, speak, and the text lands in whatever app you are already in — an email, a note, a search field. Your voice never leaves the Mac.
 
 ### Our other apps
+
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
 
 Web
 
@@ -1083,6 +1248,12 @@ Each family of letters has its own colour, the keys are wider, and the eye finds
 
 ### Our other apps
 
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
+
 Web
 
 #### Vitrine
@@ -1188,6 +1359,12 @@ Start recording from the iPhone or from the watch, and find the full transcript 
 
 ### Our other apps
 
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
+
 Web
 
 #### Vitrine
@@ -1292,6 +1469,12 @@ Track what you own without handing it to anyone. In testing on TestFlight.
 You enter your accounts, your investments, your crypto and your property; the app turns them into a single running total, kept up to date, readable at a glance from the watch. Nothing leaves the device.
 
 ### Our other apps
+
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
 
 Web
 
@@ -1403,6 +1586,12 @@ Built by Connected Mate, in Paris. Open source on GitHub.
 [View on GitHub](https://github.com/Connected-Mate/specdrive)
 
 ### Our other apps
+
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
 
 Web
 
@@ -2204,37 +2393,7 @@ Episodes
 
 ### The latest episodes.
 
-5 December 2026 · 22 min
-
-Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
-
-Listen
-
-28 November 2026 · 27 min
-
-World models : l'IA ouvre les yeux
-
-Listen
-
-21 November 2026 · 52 min
-
-Budget IA : où mettre l'argent pour créer vraiment de la valeur ?
-
-Listen
-
-14 November 2026 · 11 min
-
-IA agentique : l’agent exécute, l’humain assume. Et après ?
-
-Listen
-
-7 November 2026 · 40 min
-
-L’IA a déjà tué les médias ?
-
-Listen
-
-31 October 2026 · 1h 00
+31 October 2026
 
 Présidentielle et IA : nos candidats sont-ils déjà largués ?
 
@@ -2273,6 +2432,36 @@ Listen
 19 September 2026 · 24 min
 
 L’IA vous oblige à monter d’un cran
+
+Listen
+
+12 September 2026 · 18 min
+
+GPT-6 Astra va remplacer votre job ?
+
+Listen
+
+5 September 2026 · 22 min
+
+Mon IA peut-elle me remplacer ?
+
+Listen
+
+29 August 2026 · 12 min
+
+Intelligence Marketing Day : de l’usage à la valeur IA avec Mick Levy
+
+Listen
+
+22 August 2026 · 8 min
+
+Intelligence Marketing Day : le prix fait partie du produit
+
+Listen
+
+15 August 2026 · 10 min
+
+Quand une IA parle de votre marque, comprend-elle réellement ce que vous faites ?
 
 Listen
 
@@ -2549,21 +2738,21 @@ Des conversations avec les esprits les plus brillants de la tech, de l'innovatio
 
 au micro depuis 2018.
 
-5 décembre 2026 · 22 min
+31 octobre 2026
 
-Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
-
-Écouter
-
-28 novembre 2026 · 27 min
-
-World models : l'IA ouvre les yeux
+Présidentielle et IA : nos candidats sont-ils déjà largués ?
 
 Écouter
 
-21 novembre 2026 · 52 min
+24 octobre 2026 · 49 min
 
-Budget IA : où mettre l'argent pour créer vraiment de la valeur ?
+Agents IA : moins de tâches, plus de management ?
+
+Écouter
+
+17 octobre 2026 · 4 min
+
+Les géants de l’IA : la chanson parodique de Connected Mate
 
 Écouter
 
@@ -2598,7 +2787,124 @@ toutes sans un octet collecté.
 
 ### Open source
 
-[VitrineOpen sourceUne capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.WebDétails](https://connectedmate.com/fr/apps/vitrine/) [Hex by AlexOpen sourceMa version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.macOSDétails](https://connectedmate.com/fr/apps/hex-by-alex/) [VigieOpen sourceVotre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.MCP · Node.jsDétails](https://connectedmate.com/fr/apps/vigie/) [iMessage ConnectorOpen sourceVotre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.MCP · macOSDétails](https://connectedmate.com/fr/apps/imessage-connector/) [Builder NutchOpen sourcePlusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.macOSDétails](https://connectedmate.com/fr/apps/builder-nutch/) [Annotate KitOpen sourceOn pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.Web · iOSDétails](https://connectedmate.com/fr/apps/annotate-kit/) [SpecDriveOpen sourceLe développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.MCP · macOSDétails](https://connectedmate.com/fr/apps/specdrive/)
+[GPT Image StudioOpen sourceUn studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.macOS · Windows · LinuxDétails](https://connectedmate.com/fr/apps/gptimage-studio/) [VitrineOpen sourceUne capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.WebDétails](https://connectedmate.com/fr/apps/vitrine/) [Hex by AlexOpen sourceMa version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.macOSDétails](https://connectedmate.com/fr/apps/hex-by-alex/) [VigieOpen sourceVotre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.MCP · Node.jsDétails](https://connectedmate.com/fr/apps/vigie/) [iMessage ConnectorOpen sourceVotre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.MCP · macOSDétails](https://connectedmate.com/fr/apps/imessage-connector/) [Builder NutchOpen sourcePlusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.macOSDétails](https://connectedmate.com/fr/apps/builder-nutch/) [Annotate KitOpen sourceOn pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.Web · iOSDétails](https://connectedmate.com/fr/apps/annotate-kit/) [SpecDriveOpen sourceLe développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.MCP · macOSDétails](https://connectedmate.com/fr/apps/specdrive/)
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com%20et%20j'aimerais%20%C3%A9changer%20avec%20vous.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate)
+
+réponse sous 24 h.
+
+
+---
+
+Source: https://connectedmate.com/fr/apps/gptimage-studio/
+
+macOS · Windows · Linux · Open source
+
+## GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
+
+[Visiter le site](https://connected-mate.github.io/gptimage-studio/) [Voir sur GitHub](https://github.com/Connected-Mate/gptimage-studio)
+
+### Comment ça marche
+
+#### Les étapes, dans l'ordre
+
+- On colle le prompt dans son agent de code
+- On écrit ou on glisse des références
+- GPT Image dessine, la galerie range
+
+GPT Image Studio est un studio d'images local : une barre de saisie, une galerie avec recherche et favoris, et jusqu'à six images de référence à glisser depuis le Finder ou la galerie pour retoucher, combiner ou s'inspirer. Un tableau blanc permet de poser ses images sur une toile, de les relier à une bulle de texte, de générer, puis d'enchaîner les retouches. Chaque image garde son prompt et ses références : un clic les remet dans la barre pour repartir d'elle, et des retouches toutes prêtes (agrandir, tout garder sauf un détail, nouveau style, nouveau fond, nouvelle pose, photo produit, variantes) s'appliquent à une image de référence.
+
+Les images sont dessinées par GPT Image via l'abonnement ChatGPT de la personne, à travers Codex installé sur sa machine : pas de clé d'API, pas de carte graphique. Les favoris se récupèrent en un seul.zip, une planche d'autocollants sort en PDF prêt à imprimer, et si l'appli s'arrête en pleine génération, l'image revient toute seule.
+
+Le studio est construit à partir de HEISS UI de Leander de Buhr, lui-même basé sur J-AI Studio de Jasper, tous deux sous licence MIT. Il fonctionne seul, ou avec gptimage : le studio affiche alors les images faites par Claude Code, et Claude Code peut réutiliser celles faites dans le studio. Outil non officiel, sans lien avec OpenAI; gratuit, sous licence MIT. L'interface de l'application est en anglais.
+
+Conçu par Connected Mate, à Paris. Open source sur GitHub.
+
+[Voir sur GitHub](https://github.com/Connected-Mate/gptimage-studio)
+
+### Nos autres apps
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+macOS
+
+#### Hex by Alex
+
+Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
+
+MCP · Node.js
+
+#### Vigie
+
+Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.
+
+MCP · macOS
+
+#### iMessage Connector
+
+Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
+
+macOS
+
+#### Builder Nutch
+
+Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
+
+macOS
+
+#### Balaye
+
+On balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+iOS · Apple Watch
+
+#### Pock
+
+Votre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+[Nos apps](https://connectedmate.com/fr/apps/)
 
 On en parle ?
 
@@ -2642,6 +2948,12 @@ Conçu par Connected Mate, à Paris. Open source sur GitHub.
 [Voir sur GitHub](https://github.com/Connected-Mate/vitrine)
 
 ### Nos autres apps
+
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
 
 macOS
 
@@ -2756,6 +3068,12 @@ Conçu par Connected Mate, à Paris. Open source sur GitHub.
 
 ### Nos autres apps
 
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
+
 Web
 
 #### Vitrine
@@ -2868,6 +3186,12 @@ Conçu par Connected Mate, à Paris. Open source sur GitHub.
 [Voir sur GitHub](https://github.com/Connected-Mate/vigie)
 
 ### Nos autres apps
+
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
 
 Web
 
@@ -2982,6 +3306,12 @@ Conçu par Connected Mate, à Paris. Open source sur GitHub.
 
 ### Nos autres apps
 
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
+
 Web
 
 #### Vitrine
@@ -3094,6 +3424,12 @@ Conçu par Connected Mate, à Paris. Open source sur GitHub.
 [Voir sur GitHub](https://github.com/Connected-Mate/builder-nutch)
 
 ### Nos autres apps
+
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
 
 Web
 
@@ -3208,6 +3544,12 @@ Conçu par Connected Mate, à Paris. Versions et suivi sur GitHub.
 
 ### Nos autres apps
 
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
+
 Web
 
 #### Vitrine
@@ -3321,6 +3663,12 @@ Conçu par Connected Mate, à Paris. Open source sur GitHub.
 
 ### Nos autres apps
 
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
+
 Web
 
 #### Vitrine
@@ -3425,6 +3773,12 @@ La dictée du Mac, refaite avec Whisper qui tourne en local. Pas de compte, pas 
 On appuie sur un raccourci, on parle, et le texte s'écrit dans l'application où l'on se trouve — un mail, une note, un champ de recherche. La voix ne quitte jamais le Mac.
 
 ### Nos autres apps
+
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
 
 Web
 
@@ -3531,6 +3885,12 @@ Chaque famille de lettres a sa couleur, les touches sont plus larges, et l'œil 
 
 ### Nos autres apps
 
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
+
 Web
 
 #### Vitrine
@@ -3636,6 +3996,12 @@ On lance l'enregistrement depuis l'iPhone ou depuis la montre, et on retrouve à
 
 ### Nos autres apps
 
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
+
 Web
 
 #### Vitrine
@@ -3740,6 +4106,12 @@ Suivre ce qu'on possède sans le confier à personne. En test sur TestFlight.
 On saisit ses comptes, ses placements, ses cryptos et ses biens; l'app en fait un seul total, tenu à jour, qu'on lit d'un coup d'œil depuis la montre. Rien ne quitte l'appareil.
 
 ### Nos autres apps
+
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
 
 Web
 
@@ -3851,6 +4223,12 @@ Conçu par Connected Mate, à Paris. Open source sur GitHub.
 [Voir sur GitHub](https://github.com/Connected-Mate/specdrive)
 
 ### Nos autres apps
+
+macOS · Windows · Linux
+
+#### GPT Image Studio
+
+Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
 
 Web
 
@@ -4652,37 +5030,7 @@ Si vous aimez le podcast, vous aimerez sans doute ses prolongements : la newslet
 
 ### Les derniers épisodes.
 
-5 décembre 2026 · 22 min
-
-Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
-
-Écouter
-
-28 novembre 2026 · 27 min
-
-World models : l'IA ouvre les yeux
-
-Écouter
-
-21 novembre 2026 · 52 min
-
-Budget IA : où mettre l'argent pour créer vraiment de la valeur ?
-
-Écouter
-
-14 novembre 2026 · 11 min
-
-IA agentique : l’agent exécute, l’humain assume. Et après ?
-
-Écouter
-
-7 novembre 2026 · 40 min
-
-L’IA a déjà tué les médias ?
-
-Écouter
-
-31 octobre 2026 · 1 h 00
+31 octobre 2026
 
 Présidentielle et IA : nos candidats sont-ils déjà largués ?
 
@@ -4721,6 +5069,36 @@ L’Etat a écrit le mode d’emploi de l’IA. Déjà dépassé ?
 19 septembre 2026 · 24 min
 
 L’IA vous oblige à monter d’un cran
+
+Écouter
+
+12 septembre 2026 · 18 min
+
+GPT-6 Astra va remplacer votre job ?
+
+Écouter
+
+5 septembre 2026 · 22 min
+
+Mon IA peut-elle me remplacer ?
+
+Écouter
+
+29 août 2026 · 12 min
+
+Intelligence Marketing Day : de l’usage à la valeur IA avec Mick Levy
+
+Écouter
+
+22 août 2026 · 8 min
+
+Intelligence Marketing Day : le prix fait partie du produit
+
+Écouter
+
+15 août 2026 · 10 min
+
+Quand une IA parle de votre marque, comprend-elle réellement ce que vous faites ?
 
 Écouter
 

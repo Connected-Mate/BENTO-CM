@@ -26,6 +26,12 @@ Press a shortcut, speak, and the text lands in whatever app you are already in �
 
 ## Our other apps
 
+macOS · Windows · Linux
+
+### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
+
 Web
 
 ### Vitrine

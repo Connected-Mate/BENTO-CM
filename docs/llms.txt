@@ -19,6 +19,7 @@ Official site: https://connectedmate.com — in French (https://connectedmate.co
 
 ## Apps — English
 
+- [GPT Image Studio](https://connectedmate.com/en/apps/gptimage-studio/): An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
 - [Vitrine](https://connectedmate.com/en/apps/vitrine/): Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
 - [Hex by Alex](https://connectedmate.com/en/apps/hex-by-alex/): My take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.
 - [Vigie](https://connectedmate.com/en/apps/vigie/): Your coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.
@@ -45,6 +46,7 @@ Official site: https://connectedmate.com — in French (https://connectedmate.co
 
 ## Applications — Français
 
+- [GPT Image Studio](https://connectedmate.com/fr/apps/gptimage-studio/): Un studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.
 - [Vitrine](https://connectedmate.com/fr/apps/vitrine/): Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
 - [Hex by Alex](https://connectedmate.com/fr/apps/hex-by-alex/): Ma version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.
 - [Vigie](https://connectedmate.com/fr/apps/vigie/): Votre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.

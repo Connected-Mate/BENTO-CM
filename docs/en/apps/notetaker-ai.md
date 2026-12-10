@@ -26,6 +26,12 @@ Start recording from the iPhone or from the watch, and find the full transcript 
 
 ## Our other apps
 
+macOS · Windows · Linux
+
+### GPT Image Studio
+
+An image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.
+
 Web
 
 ### Vitrine
