@@ -34,7 +34,37 @@ Si vous aimez le podcast, vous aimerez sans doute ses prolongements : la newslet
 
 ## Les derniers épisodes.
 
-31 octobre 2026
+5 décembre 2026 · 22 min
+
+Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
+
+Écouter
+
+28 novembre 2026 · 27 min
+
+World models : l'IA ouvre les yeux
+
+Écouter
+
+21 novembre 2026 · 52 min
+
+Budget IA : où mettre l'argent pour créer vraiment de la valeur ?
+
+Écouter
+
+14 novembre 2026 · 11 min
+
+IA agentique : l’agent exécute, l’humain assume. Et après ?
+
+Écouter
+
+7 novembre 2026 · 40 min
+
+L’IA a déjà tué les médias ?
+
+Écouter
+
+31 octobre 2026 · 1 h 00
 
 Présidentielle et IA : nos candidats sont-ils déjà largués ?
 
@@ -73,36 +103,6 @@ L’Etat a écrit le mode d’emploi de l’IA. Déjà dépassé ?
 19 septembre 2026 · 24 min
 
 L’IA vous oblige à monter d’un cran
-
-Écouter
-
-12 septembre 2026 · 18 min
-
-GPT-6 Astra va remplacer votre job ?
-
-Écouter
-
-5 septembre 2026 · 22 min
-
-Mon IA peut-elle me remplacer ?
-
-Écouter
-
-29 août 2026 · 12 min
-
-Intelligence Marketing Day : de l’usage à la valeur IA avec Mick Levy
-
-Écouter
-
-22 août 2026 · 8 min
-
-Intelligence Marketing Day : le prix fait partie du produit
-
-Écouter
-
-15 août 2026 · 10 min
-
-Quand une IA parle de votre marque, comprend-elle réellement ce que vous faites ?
 
 Écouter
 
