@@ -34,6 +34,12 @@ Si vous aimez le podcast, vous aimerez sans doute ses prolongements : la newslet
 
 ## Les derniers épisodes.
 
+12 décembre 2026 · 35 min
+
+Dot de ChatGPT, jusqu’où déléguer à son agent IA personnel ?
+
+Écouter
+
 5 décembre 2026 · 22 min
 
 Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
@@ -97,12 +103,6 @@ Le procès de l’IA : utile, mais à quel prix ?
 26 septembre 2026 · 14 min
 
 L’Etat a écrit le mode d’emploi de l’IA. Déjà dépassé ?
-
-Écouter
-
-19 septembre 2026 · 24 min
-
-L’IA vous oblige à monter d’un cran
 
 Écouter
 

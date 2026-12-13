@@ -34,6 +34,12 @@ Episodes
 
 ## The latest episodes.
 
+12 December 2026 · 35 min
+
+Dot de ChatGPT, jusqu’où déléguer à son agent IA personnel ?
+
+Listen
+
 5 December 2026 · 22 min
 
 Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
@@ -97,12 +103,6 @@ Listen
 26 September 2026 · 14 min
 
 L’Etat a écrit le mode d’emploi de l’IA. Déjà dépassé ?
-
-Listen
-
-19 September 2026 · 24 min
-
-L’IA vous oblige à monter d’un cran
 
 Listen
 

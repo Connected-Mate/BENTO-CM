@@ -96,6 +96,12 @@ Des conversations avec les esprits les plus brillants de la tech, de l'innovatio
 
 au micro depuis 2018.
 
+12 décembre 2026 · 35 min
+
+Dot de ChatGPT, jusqu’où déléguer à son agent IA personnel ?
+
+Écouter
+
 5 décembre 2026 · 22 min
 
 Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
@@ -105,12 +111,6 @@ Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
 28 novembre 2026 · 27 min
 
 World models : l'IA ouvre les yeux
-
-Écouter
-
-21 novembre 2026 · 52 min
-
-Budget IA : où mettre l'argent pour créer vraiment de la valeur ?
 
 Écouter
 
