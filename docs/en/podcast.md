@@ -34,6 +34,12 @@ Episodes
 
 ## The latest episodes.
 
+19 December 2026 · 1h 28
+
+ChatGPT, 4 ans après. Que voulons-nous encore faire nous-mêmes ?
+
+Listen
+
 12 December 2026 · 35 min
 
 Dot de ChatGPT, jusqu’où déléguer à son agent IA personnel ?
@@ -97,12 +103,6 @@ Listen
 3 October 2026 · 35 min
 
 Le procès de l’IA : utile, mais à quel prix ?
-
-Listen
-
-26 September 2026 · 14 min
-
-L’Etat a écrit le mode d’emploi de l’IA. Déjà dépassé ?
 
 Listen
 

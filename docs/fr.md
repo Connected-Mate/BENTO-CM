@@ -96,6 +96,12 @@ Des conversations avec les esprits les plus brillants de la tech, de l'innovatio
 
 au micro depuis 2018.
 
+19 décembre 2026 · 1 h 28
+
+ChatGPT, 4 ans après. Que voulons-nous encore faire nous-mêmes ?
+
+Écouter
+
 12 décembre 2026 · 35 min
 
 Dot de ChatGPT, jusqu’où déléguer à son agent IA personnel ?
@@ -105,12 +111,6 @@ Dot de ChatGPT, jusqu’où déléguer à son agent IA personnel ?
 5 décembre 2026 · 22 min
 
 Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
-
-Écouter
-
-28 novembre 2026 · 27 min
-
-World models : l'IA ouvre les yeux
 
 Écouter
 

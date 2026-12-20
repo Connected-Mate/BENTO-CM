@@ -34,6 +34,12 @@ Si vous aimez le podcast, vous aimerez sans doute ses prolongements : la newslet
 
 ## Les derniers épisodes.
 
+19 décembre 2026 · 1 h 28
+
+ChatGPT, 4 ans après. Que voulons-nous encore faire nous-mêmes ?
+
+Écouter
+
 12 décembre 2026 · 35 min
 
 Dot de ChatGPT, jusqu’où déléguer à son agent IA personnel ?
@@ -97,12 +103,6 @@ Les géants de l’IA : la chanson parodique de Connected Mate
 3 octobre 2026 · 35 min
 
 Le procès de l’IA : utile, mais à quel prix ?
-
-Écouter
-
-26 septembre 2026 · 14 min
-
-L’Etat a écrit le mode d’emploi de l’IA. Déjà dépassé ?
 
 Écouter
 
