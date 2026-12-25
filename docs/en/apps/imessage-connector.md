@@ -16,17 +16,17 @@ Your coding agent texts you when the job is done, and you answer from your iPhon
 
 ### The steps, in order
 
-- Copy one prompt
+- Download the app
 - You choose who sees what
 - It texts you
 
 iMessage Connector links Claude Code, Codex or any MCP agent to Messages on your Mac. It tells you when a long job is done, takes instructions from your phone, and can sit in a group chat with your team, where a human can answer in the same thread.
 
-Setting it up is one copied prompt: your agent installs the app, opens it and stops there. In the app, you choose who can see each conversation: nobody, the agents you pick, or all of them. The default is nobody.
+The app is ready to use: download it, drag it into Applications, open it, and it guides you. You then choose who can see each conversation: nobody, the agents you pick, or all of them. The default is nobody. Your coding agent can also install it for you; it stops once the app is open.
 
 The rules can only get tighter. Every layer of settings can take rights away, none can give them back, and a sealed policy needs a human at a real terminal to change. Agent messages start with 🤖, the first message to a conversation waits for your OK, and the decision log never stores the text of your messages.
 
-It is honest about its limits: no group management, no pinning, no replies in a thread, and reactions do not work on recent macOS. The app is free and runs on your Mac; the messages an agent reads are sent to the model it uses.
+It is honest about its limits: no group management, no pinning, no replies in a thread, and reactions do not work on recent macOS. The app is free and runs on your Mac (macOS 14 and Node.js 22.13 or later); the messages an agent reads are sent to the model it uses.
 
 ## Our other apps
 

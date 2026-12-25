@@ -16,17 +16,17 @@ Votre agent de code vous écrit quand le travail est fini, et vous lui répondez
 
 ### Les étapes, dans l'ordre
 
-- On copie un prompt
+- On télécharge l'app
 - Vous choisissez qui voit quoi
 - Il vous écrit
 
 iMessage Connector relie Claude Code, Codex ou n'importe quel agent MCP à Messages sur votre Mac. Il vous prévient quand un long travail est terminé, reçoit vos consignes depuis votre téléphone, et peut rejoindre une conversation de groupe avec votre équipe, où un humain répond dans le même fil.
 
-L'installation tient en un prompt copié : votre agent installe l'app, l'ouvre et s'arrête là. Dans l'app, vous choisissez pour chaque conversation qui peut la voir : personne, les agents que vous désignez, ou tous. Par défaut, c'est personne.
+L'app est prête à l'emploi : vous la téléchargez, vous la glissez dans Applications, vous l'ouvrez, et elle vous guide. Vous choisissez ensuite, pour chaque conversation, qui peut la voir : personne, les agents que vous désignez, ou tous. Par défaut, c'est personne. Votre agent de code peut aussi l'installer pour vous; il s'arrête une fois l'app ouverte.
 
 Les règles ne peuvent que se resserrer. Chaque couche de réglages peut retirer des droits, aucune ne peut en rendre, et une politique scellée ne se modifie que par un humain devant un vrai terminal. Les messages de l'agent commencent par 🤖, le premier message vers une conversation attend votre accord, et le journal des décisions n'enregistre jamais le texte de vos messages.
 
-Il dit franchement ce qu'il ne sait pas faire : pas de gestion des groupes, pas d'épinglage, pas de réponse dans un fil, et les réactions ne fonctionnent pas sur les macOS récents. L'app est gratuite et tourne sur votre Mac; les messages qu'un agent lit sont envoyés au modèle qu'il utilise.
+Il dit franchement ce qu'il ne sait pas faire : pas de gestion des groupes, pas d'épinglage, pas de réponse dans un fil, et les réactions ne fonctionnent pas sur les macOS récents. L'app est gratuite et tourne sur votre Mac (macOS 14 et Node.js 22.13 ou plus récents); les messages qu'un agent lit sont envoyés au modèle qu'il utilise.
 
 ## Nos autres apps
 
