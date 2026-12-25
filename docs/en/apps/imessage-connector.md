@@ -4,33 +4,29 @@ url: https://connectedmate.com/en/apps/imessage-connector/
 lang: en
 ---
 
-MCP · macOS · Open source
+MCP · macOS · Free
 
 # iMessage Connector
 
 Your coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.
 
-[Visit the site](https://connected-mate.github.io/imessage-connector/) [View on GitHub](https://github.com/Connected-Mate/imessage-connector)
+[Visit the site](https://connected-mate.github.io/imessage-connector/)
 
 ## How it works
 
 ### The steps, in order
 
 - Copy one prompt
-- Your agent sets it up
+- You choose who sees what
 - It texts you
 
 iMessage Connector links Claude Code, Codex or any MCP agent to Messages on your Mac. It tells you when a long job is done, takes instructions from your phone, and can sit in a group chat with your team, where a human can answer in the same thread.
 
-Setting it up is one copied prompt: your agent installs it, walks you through the macOS permissions, lets you choose, conversation by conversation, what it may do, then proves it works with a test message.
+Setting it up is one copied prompt: your agent installs the app, opens it and stops there. In the app, you choose who can see each conversation: nobody, the agents you pick, or all of them. The default is nobody.
 
 The rules can only get tighter. Every layer of settings can take rights away, none can give them back, and a sealed policy needs a human at a real terminal to change. Agent messages start with 🤖, the first message to a conversation waits for your OK, and the decision log never stores the text of your messages.
 
-It is honest about its limits: no group management, no pinning, no replies in a thread, and reactions do not work on recent macOS. Free, MIT licensed, and it runs entirely on your Mac.
-
-Built by Connected Mate, in Paris. Open source on GitHub.
-
-[View on GitHub](https://github.com/Connected-Mate/imessage-connector)
+It is honest about its limits: no group management, no pinning, no replies in a thread, and reactions do not work on recent macOS. The app is free and runs on your Mac; the messages an agent reads are sent to the model it uses.
 
 ## Our other apps
 

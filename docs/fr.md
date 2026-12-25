@@ -96,21 +96,21 @@ Des conversations avec les esprits les plus brillants de la tech, de l'innovatio
 
 au micro depuis 2018.
 
-19 décembre 2026 · 1 h 28
+31 octobre 2026
 
-ChatGPT, 4 ans après. Que voulons-nous encore faire nous-mêmes ?
-
-Écouter
-
-12 décembre 2026 · 35 min
-
-Dot de ChatGPT, jusqu’où déléguer à son agent IA personnel ?
+Présidentielle et IA : nos candidats sont-ils déjà largués ?
 
 Écouter
 
-5 décembre 2026 · 22 min
+24 octobre 2026 · 49 min
 
-Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
+Agents IA : moins de tâches, plus de management ?
+
+Écouter
+
+17 octobre 2026 · 4 min
+
+Les géants de l’IA : la chanson parodique de Connected Mate
 
 Écouter
 

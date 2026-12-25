@@ -4,33 +4,29 @@ url: https://connectedmate.com/fr/apps/imessage-connector/
 lang: fr
 ---
 
-MCP · macOS · Open source
+MCP · macOS · Gratuit
 
 # iMessage Connector
 
 Votre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.
 
-[Visiter le site](https://connected-mate.github.io/imessage-connector/fr/) [Voir sur GitHub](https://github.com/Connected-Mate/imessage-connector)
+[Visiter le site](https://connected-mate.github.io/imessage-connector/fr/)
 
 ## Comment ça marche
 
 ### Les étapes, dans l'ordre
 
 - On copie un prompt
-- L'agent installe
+- Vous choisissez qui voit quoi
 - Il vous écrit
 
 iMessage Connector relie Claude Code, Codex ou n'importe quel agent MCP à Messages sur votre Mac. Il vous prévient quand un long travail est terminé, reçoit vos consignes depuis votre téléphone, et peut rejoindre une conversation de groupe avec votre équipe, où un humain répond dans le même fil.
 
-L'installation tient en un prompt copié : votre agent installe tout, vous guide pour les autorisations de macOS, vous laisse choisir, conversation par conversation, ce qu'il a le droit de faire, puis prouve que tout marche avec un message de test.
+L'installation tient en un prompt copié : votre agent installe l'app, l'ouvre et s'arrête là. Dans l'app, vous choisissez pour chaque conversation qui peut la voir : personne, les agents que vous désignez, ou tous. Par défaut, c'est personne.
 
 Les règles ne peuvent que se resserrer. Chaque couche de réglages peut retirer des droits, aucune ne peut en rendre, et une politique scellée ne se modifie que par un humain devant un vrai terminal. Les messages de l'agent commencent par 🤖, le premier message vers une conversation attend votre accord, et le journal des décisions n'enregistre jamais le texte de vos messages.
 
-Il dit franchement ce qu'il ne sait pas faire : pas de gestion des groupes, pas d'épinglage, pas de réponse dans un fil, et les réactions ne fonctionnent pas sur les macOS récents. Gratuit, sous licence MIT, et tout tourne sur votre Mac.
-
-Conçu par Connected Mate, à Paris. Open source sur GitHub.
-
-[Voir sur GitHub](https://github.com/Connected-Mate/imessage-connector)
+Il dit franchement ce qu'il ne sait pas faire : pas de gestion des groupes, pas d'épinglage, pas de réponse dans un fil, et les réactions ne fonctionnent pas sur les macOS récents. L'app est gratuite et tourne sur votre Mac; les messages qu'un agent lit sont envoyés au modèle qu'il utilise.
 
 ## Nos autres apps
 
