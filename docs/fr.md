@@ -96,21 +96,21 @@ Des conversations avec les esprits les plus brillants de la tech, de l'innovatio
 
 au micro depuis 2018.
 
-31 octobre 2026
+19 décembre 2026 · 1 h 28
 
-Présidentielle et IA : nos candidats sont-ils déjà largués ?
-
-Écouter
-
-24 octobre 2026 · 49 min
-
-Agents IA : moins de tâches, plus de management ?
+ChatGPT, 4 ans après. Que voulons-nous encore faire nous-mêmes ?
 
 Écouter
 
-17 octobre 2026 · 4 min
+12 décembre 2026 · 35 min
 
-Les géants de l’IA : la chanson parodique de Connected Mate
+Dot de ChatGPT, jusqu’où déléguer à son agent IA personnel ?
+
+Écouter
+
+5 décembre 2026 · 22 min
+
+Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
 
 Écouter
 
