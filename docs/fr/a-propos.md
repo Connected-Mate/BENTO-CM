@@ -12,7 +12,7 @@ Connected Mate est une société indépendante, installée à Paris. Deux person
 
 ## La société
 
-Connected Mate est né en 2018 avec le podcast. La société, Connected Mate SAS, est une SAS indépendante, bootstrappée, installée à Paris. Elle est fondée par Alexandre Cormeraie et PPC (Pierre-Philippe Cormeraie).
+Connected Mate est né en 2018 avec le podcast. La société, Connected Mate SAS, date de 2024. C'est une SAS indépendante, bootstrappée, installée à Paris. Elle est fondée par Alexandre Cormeraie et PPC (Pierre-Philippe Cormeraie).
 
 Quatre activités, qui se nourrissent les unes les autres.
 
@@ -38,7 +38,7 @@ Keynotes et interventions sur l'IA, la transformation digitale, l'innovation, la
 
 ### Le podcast
 
-Plus de 1 000 épisodes de conversations avec les esprits les plus brillants de la tech, de l'innovation et du business.
+Plus de 1 000 épisodes de conversations et de débats sur la tech, l'innovation et le business.
 
 Les fondateurs
 
@@ -48,7 +48,7 @@ Les fondateurs
 
 Responsable IA & Innovation, TGV Europe (SNCF Voyageurs)
 
-Responsable IA & Innovation chez TGV Europe, SNCF Voyageurs. Il y pilote la stratégie IA et innovation : première réservation TGV à la voix avec OpenAI en 2023, première IA speech-to-speech de support agent, première application ferroviaire sur Apple Vision Pro. Lauréat du prix Spark Spin Off aux France Corporate Innovation Awards 2026.
+Responsable IA & Innovation chez TGV Europe, SNCF Voyageurs. Il y construit, avec son équipe, des outils IA pour les métiers : premiers tests d'achat de billets TGV à la voix avec OpenAI en 2023, assistant vocal pour les équipes au téléphone, application TGV INOUI sur Apple Vision Pro. Co-lauréat, avec Damien Wattez, du prix Spark Spin-off aux France Corporate Innovation Awards 2026. Son parcours complet est sur [sa page personnelle](https://cormeraie.fr/fr/alexandre-cormeraie/).
 
 Faculty speaker au CEDEP depuis 2023, intervenant à l'INSEAD auprès de programmes exécutifs. Il forme les designers au Vibe Designing, et développe les applications Connected Mate en vibe création. Sapeur-pompier volontaire à Fontainebleau depuis 2018.
 
@@ -78,7 +78,7 @@ IMD Lyon 2026
 
 ## Privacy first
 
-La privacy n'est pas une option, c'est l'architecture. Nos applications ne collectent aucune donnée et n'envoient rien à un serveur tiers : tout le calcul tourne sur l'appareil de l'utilisateur. Apple Silicon, Apple Intelligence, Whisper en local : la nouvelle génération d'IA tourne sur l'appareil, et nous misons entièrement dessus.
+La privacy n'est pas une option, c'est l'architecture. NoteTaker AI et Better Dictate font tourner leur IA sur votre appareil. Nos outils pour agents de code passent parfois par un service extérieur : chaque page dit ce qui sort. Apple Silicon, Apple Intelligence, Whisper en local : la nouvelle génération d'IA tourne sur l'appareil, et nous misons entièrement dessus.
 
 C'est aussi ce qui nous rend crédibles quand nous en parlons en conférence ou quand nous déployons un service chez vous : nous construisons des outils qui augmentent les humains sans collecter leurs données, et nous le faisons d'abord pour nous-mêmes.
 
@@ -88,11 +88,11 @@ Quatre principes guident chaque décision.
 
 ### Privacy first
 
-Aucune donnée envoyée à un serveur tiers.
+Chaque page d'application dit ce qui reste sur votre machine et ce qui en sort.
 
 ### On-device
 
-Tout le calcul tourne sur l'appareil de l'utilisateur.
+NoteTaker AI et Better Dictate font tourner leur IA sur votre appareil.
 
 ### Bootstrapped
 

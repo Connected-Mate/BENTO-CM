@@ -4,13 +4,13 @@ url: https://connectedmate.com/en/apps/builder-nutch/
 lang: en
 ---
 
-macOS · Open source
+macOS · Available
 
 # Builder Nutch
 
 Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
 
-[Visit the site](https://connected-mate.github.io/builder-nutch/) [View on GitHub](https://github.com/Connected-Mate/builder-nutch) [Download for Mac](https://github.com/Connected-Mate/builder-nutch/releases/latest)
+[Visit the site](https://connected-mate.github.io/builder-nutch/) [Download for Mac](https://connected-mate.github.io/builder-nutch/download/Builder-Nutch-macOS-universal.zip)
 
 ## How it works
 
@@ -26,11 +26,7 @@ You then pick an account in one click, or let the quota still available guide wh
 
 The "AI Podium" turns recorded Claude Code and Codex activity into an image you can share: the token total for today, this week or this month, or for a single project, and the assistants ranked by recorded tokens. Account names and conversations stay private, and the local history counts from the first launch.
 
-Free and open source, on macOS 26 or later. The project is a fork of vinzdg/codenotch.
-
-Built by Connected Mate, in Paris. Open source on GitHub.
-
-[View on GitHub](https://github.com/Connected-Mate/builder-nutch)
+Free, on macOS 26 or later. The project is a fork of vinzdg/codenotch.
 
 ## Our other apps
 

@@ -1,8 +1,8 @@
 # Connected Mate
 
-> Connected Mate: vibe coding training for designers, white-label AI services, AI keynotes, a tech podcast since 2018 and open-source apps.
+> Connected Mate, an AI development agency in Paris: custom apps, white-label AI services, vibe coding training, AI keynotes and a tech podcast.
 >
-> Connected Mate : formation vibe coding pour designers, services IA en marque blanche, keynotes IA, podcast tech depuis 2018 et apps open source.
+> Connected Mate, agence de développement IA à Paris : apps sur mesure, services IA en marque blanche, formation vibe coding, keynotes IA, podcast tech.
 
 
 ---
@@ -15,7 +15,7 @@ Connected Mate
 
 not slides — shipped work.
 
-We train the teams, we build the tools, and we tell what AI really changes — on stage and on the microphone, since 2018.
+We train the teams, we build the tools, and we tell what AI really changes, on stage and in a podcast launched in 2018.
 
 Because a demo changes nothing: what counts is what still runs on Monday morning.
 
@@ -26,6 +26,12 @@ Contents
 ### What we do.
 
 start here
+
+AI agency
+
+#### AI development agency, one day rate
+
+One person for design and development, on the same day rate. We build custom applications with AI agents, and we publish our own.
 
 Training
 
@@ -43,13 +49,13 @@ AI keynotes
 
 #### AI conferences and keynotes
 
-Five interactive keynotes on AI, work, agentic management, knowledge transfer and AI strategy.
+Alexandre Cormeraie and PPC on stage. Five interactive keynotes on AI, work, agentic management, knowledge transfer and AI strategy.
 
 Podcast
 
 #### The Connected Mate podcast
 
-Conversations with the brightest minds in tech, innovation and business. More than 1,000 episodes since 2018, in audio and on YouTube.
+Guests, debates and sometimes an AI at the microphone, on tech, innovation and business. More than 1,000 episodes since 2018, in audio and on YouTube.
 
 [And the applications we publish](https://connectedmate.com/en/apps/)
 
@@ -97,7 +103,7 @@ Podcast
 
 ### The latest episodes.
 
-Conversations with the brightest minds in tech, innovation and business. More than 1,000 episodes since 2018, in audio and on YouTube.
+Guests, debates and sometimes an AI at the microphone, on tech, innovation and business. More than 1,000 episodes since 2018, in audio and on YouTube.
 
 on the microphone since 2018.
 
@@ -146,11 +152,11 @@ not a byte collected.
 
 ### The applications
 
-[iMessage ConnectorFreeYour coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.MCP · macOSDetails](https://connectedmate.com/en/apps/imessage-connector/) [BalayeFreeSweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.macOSDetails](https://connectedmate.com/en/apps/balaye/) [Better DictateAvailableNative voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.macOSDetails](https://connectedmate.com/en/apps/better-dictate/) [Dys KeyboardFreeThe keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.iOSDetails](https://connectedmate.com/en/apps/dys-keyboard/) [NoteTaker AIAvailableRecords, transcribes and analyses your conversations. 100% private.iOS · Apple WatchDetails](https://connectedmate.com/en/apps/notetaker-ai/) [PockTestFlightYour net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.iOS · Apple WatchDetails](https://connectedmate.com/en/apps/pock/)
+[iMessage ConnectorFreeYour coding agent texts you when the job is done, and you answer from your iPhone, under rules it cannot loosen.MCP · macOSDetails](https://connectedmate.com/en/apps/imessage-connector/) [Builder NutchAvailableSeveral Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.macOSDetails](https://connectedmate.com/en/apps/builder-nutch/) [BalayeFreeSweep your Mac one file at a time. One file, one card, its real preview — swipe left for the Trash, right to keep it.macOSDetails](https://connectedmate.com/en/apps/balaye/) [Better DictateAvailableNative voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.macOSDetails](https://connectedmate.com/en/apps/better-dictate/) [Dys KeyboardFreeThe keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.iOSDetails](https://connectedmate.com/en/apps/dys-keyboard/) [NoteTaker AIAvailableRecords, transcribes and analyses your conversations. 100% private.iOS · Apple WatchDetails](https://connectedmate.com/en/apps/notetaker-ai/) [PockTestFlightYour net worth, at a glance. Bank accounts, investments, crypto and property in one elegant, fully private app.iOS · Apple WatchDetails](https://connectedmate.com/en/apps/pock/)
 
 ### Open source
 
-[GPT Image StudioOpen sourceAn image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.macOS · Windows · LinuxDetails](https://connectedmate.com/en/apps/gptimage-studio/) [VitrineOpen sourceDrop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.WebDetails](https://connectedmate.com/en/apps/vitrine/) [Hex by AlexOpen sourceMy take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.macOSDetails](https://connectedmate.com/en/apps/hex-by-alex/) [VigieOpen sourceYour coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.MCP · Node.jsDetails](https://connectedmate.com/en/apps/vigie/) [Builder NutchOpen sourceSeveral Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.macOSDetails](https://connectedmate.com/en/apps/builder-nutch/) [Annotate KitOpen sourcePoint at the pixel, and the agent gets the change. One idea, two products: the web and iOS.Web · iOSDetails](https://connectedmate.com/en/apps/annotate-kit/) [SpecDriveOpen sourceSpec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.MCP · macOSDetails](https://connectedmate.com/en/apps/specdrive/)
+[GPT Image StudioOpen sourceAn image studio that runs on your own computer and draws with GPT Image on your ChatGPT subscription, with no API key.macOS · Windows · LinuxDetails](https://connectedmate.com/en/apps/gptimage-studio/) [VitrineOpen sourceDrop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.WebDetails](https://connectedmate.com/en/apps/vitrine/) [Hex by AlexOpen sourceMy take on Hex, the open-source dictation app by Anomaly: hold ⌥, speak, and the text appears. An unofficial fork, free.macOSDetails](https://connectedmate.com/en/apps/hex-by-alex/) [VigieOpen sourceYour coding agent checks known vulnerabilities before it installs a package, every time, across several public databases.MCP · Node.jsDetails](https://connectedmate.com/en/apps/vigie/) [Annotate KitOpen sourcePoint at the pixel, and the agent gets the change. One idea, two products: the web and iOS.Web · iOSDetails](https://connectedmate.com/en/apps/annotate-kit/) [SpecDriveOpen sourceSpec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.MCP · macOSDetails](https://connectedmate.com/en/apps/specdrive/)
 
 Shall we talk?
 
@@ -754,13 +760,13 @@ answered within 24 h.
 
 Source: https://connectedmate.com/en/apps/builder-nutch/
 
-macOS · Open source
+macOS · Available
 
 ## Builder Nutch
 
 Several Claude Code, Codex and Kimi Code accounts on one Mac, and the right one picked in a click — or by the quota you have left.
 
-[Visit the site](https://connected-mate.github.io/builder-nutch/) [View on GitHub](https://github.com/Connected-Mate/builder-nutch) [Download for Mac](https://github.com/Connected-Mate/builder-nutch/releases/latest)
+[Visit the site](https://connected-mate.github.io/builder-nutch/) [Download for Mac](https://connected-mate.github.io/builder-nutch/download/Builder-Nutch-macOS-universal.zip)
 
 ### How it works
 
@@ -776,11 +782,7 @@ You then pick an account in one click, or let the quota still available guide wh
 
 The "AI Podium" turns recorded Claude Code and Codex activity into an image you can share: the token total for today, this week or this month, or for a single project, and the assistants ranked by recorded tokens. Account names and conversations stay private, and the local history counts from the first launch.
 
-Free and open source, on macOS 26 or later. The project is a fork of vinzdg/codenotch.
-
-Built by Connected Mate, in Paris. Open source on GitHub.
-
-[View on GitHub](https://github.com/Connected-Mate/builder-nutch)
+Free, on macOS 26 or later. The project is a fork of vinzdg/codenotch.
 
 ### Our other apps
 
@@ -2005,7 +2007,7 @@ Services · 02
 
 ## White-label AI services
 
-No development from scratch, no tinkering. Our tools, your branding: four services deployed under your brand, for your teams or your clients, with a one-time integration fee and predictable maintenance.
+Nothing to develop from scratch here: our tools, your branding. Four services deployed under your brand, for your teams or your clients, with a one-time integration fee and predictable maintenance.
 
 [Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20talk%20about%20your%20white-label%20AI%20services.)
 
@@ -2093,6 +2095,8 @@ Release to production, training of internal champions, communication kit. Your t
 
 Flat monthly fee: model updates, monitoring, support, evolutions, delivered to you by our R&D.
 
+Not on the list? [Our AI development agency](https://connectedmate.com/en/ai-development-agency/)
+
 Planning an event? [Our AI keynotes](https://connectedmate.com/en/keynotes/)
 
 Shall we talk?
@@ -2114,41 +2118,21 @@ Keynotes · 03
 
 ## AI conferences and keynotes
 
-We speak at conferences, trade shows and corporate events. Two complementary voices: one builds with AI in production, the other guides organizations through change. Here are five interactive keynotes, adapted to your audience and context.
+You invite a person first. Alexandre Cormeraie builds with AI and puts it into production. PPC writes for executives and hosts full-day events. Here is who they are, where they have spoken, and five interactive keynotes to adapt to your audience.
 
 [Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20am%20looking%20for%20a%20speaker%20for%20a%20conference.)
 
-### AI keynotes, from people who build with it every day.
-
-Nothing more. That is the whole idea.
-
-AI is not a subject like any other: it changes every few months. To talk about it well, you need your hands in it. That is what we offer at Connected Mate, Alexandre Cormeraie and PPC (Pierre-Philippe Cormeraie): two people who build with AI for companies, and who take the time to come and talk to you about it.
-
-01
-
-#### AI changes every few months
-
-Four years ago, ChatGPT could not tell you the weather. Two years ago, it still struggled. Without daily practice, you soon describe an AI that no longer exists.
-
-02
-
-#### Hands in it, every day
-
-We build with AI for companies, day in, day out. On stage, we talk about what we do, not what we have read.
-
-03
-
-#### We break the usual formats
-
-No recited lecture. An AI keynote happens with the room: we show, we try, we talk. That is why we step outside the usual formats.
-
 ### Who speaks
 
-Two speakers, two angles.
+Two speakers, two angles. One builds, the other works with executives. Under each portrait, the stages they have been on, with the date and the source.
 
 #### Alexandre Cormeraie
 
-**Alexandre Cormeraie**, co-founder of Connected Mate, is Head of AI & Innovation at TGV Europe, SNCF Voyageurs. There he led the first voice-based TGV booking with OpenAI, the first speech-to-speech AI for agent support, the first railway app on Apple Vision Pro, and he won the Spark Spin Off prize at the France Corporate Innovation Awards 2026. He has been a faculty speaker at CEDEP since 2023, and speaks at INSEAD in executive programmes, notably for Nexus Automotive International. On stage, he talks about what he does: AI applied to real products, in production, privacy-first apps, entrepreneurship, and what happens to digital jobs when non-technical people start creating software. His conviction fits in one line: technology in the service of people, accessible and respectful of privacy.
+**Alexandre Cormeraie**, co-founder of Connected Mate, is Head of AI & Innovation at TGV Europe, SNCF Voyageurs. On stage, he shows what he does. At TGV, employees who don't code build their own apps with coding agents: 38 to 40 apps in six months, according to [Alliancy](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a) in December 2026. He himself works with [20 to more than 100 AI agents](https://cormeraie.fr/en/posts/how-to-manage-ai-agents/) in a day.
+
+He also led the first tests of buying TGV tickets by voice with OpenAI, from December 2023, and the TGV INOUI app on Apple Vision Pro. He is joint winner, with Damien Wattez, of the Spark Spin-off prize at the [France Corporate Innovation Awards 2026](https://community.ima-dt.org/france-corporate-innovation-awards-202).
+
+He has been a faculty speaker at CEDEP since 2023, and speaks at INSEAD in executive programmes, notably for Nexus Automotive International. He speaks in English and in French, about AI applied to real products, privacy-first apps, entrepreneurship, and what happens to digital jobs when non-technical people create software. His conviction: technology in the service of people, accessible and respectful of privacy.
 
 [LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
 
@@ -2160,13 +2144,123 @@ GO Summit 2026
 
 Shanghai 2026
 
+##### Where he has spoken
+
+1 December 2026
+
+[FOST trade show](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a), Paris
+
+Vibe Creators: employees who don’t code build their own apps
+
+1 December 2026
+
+[GenerationAI](https://paris.generationaiconf.com/program), Paris
+
+“The first real Vibe coding Platform inside a corporate?”, with Damien Wattez
+
+October 2026
+
+[ESSEC Business School](https://www.linkedin.com/posts/alex-cormeraie_de-la-strat%C3%A9gie-%C3%A0-la-factory-comment-nous-activity-7515645366831214592-U5pu)
+
+Building 100% of our software with AI, with Damien Wattez
+
+21 September 2026
+
+[GO Summit](https://cormeraie.fr/en/posts/talks-vibe-coding-enterprise-ai/), Shanghai
+
+AI keynote
+
+25 June 2026
+
+[Cursor Meetup Paris, with Claude](https://luma.com/cursor-rc37), Ground Control, Paris
+
+One of the hosts of the evening, held by SNCF Voyageurs
+
+December 2025
+
+[FOST trade show, IT for Business stage](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+
+How TGV made generative AI an innovation accelerator, with Damien Wattez
+
+Since November 2023
+
+[CEDEP](https://cormeraie.fr/en/posts/talks-vibe-coding-enterprise-ai/), Fontainebleau
+
+AI training and workshops for L’Oréal, Renault, Safran, Nexus and Danske Bank
+
 #### Pierre-Philippe Cormeraie
 
-**PPC**, Pierre-Philippe Cormeraie, co-founder, is editor-in-chief of the newsletter « #UpToDate », followed by more than 5,000 decision-makers. Author of « Réinventez votre entreprise à l'ère de l'IA », published in 2025 with a foreword by Serge Papin, he is also a recognized speaker. He addresses digital leadership, innovation and technological disruption, in France and internationally, for executives and managers. He also hosts events as master of ceremonies.
+**PPC**, Pierre-Philippe Cormeraie, co-founder, is a speaker, an author and a master of ceremonies. In 2026 he held that role at both editions of Intelligence Marketing Day, in Rennes then in Lyon: opening the day, getting the guests to debate, closing with the room. In Lyon, the author April Dunford was on the programme alongside him.
+
+He is editor-in-chief of the weekly newsletter [« #UpToDate »](https://bonjourppc.substack.com), devoted to generative AI and followed by more than 5,000 decision-makers. He wrote « Réinventez votre entreprise à l'ère de l'IA », published in 2025 with a foreword by Serge Papin. It is his [third book](https://www.conseilsmarketing.com/chatbot-et-callbot/reinventez-votre-entreprise-a-lere-de-lia-interview-avec-ppc/), written for decision-makers rather than technicians.
+
+He addresses digital leadership, innovation and technological disruption, in France and internationally, for executives and managers.
 
 [LinkedIn](https://www.linkedin.com/in/bonjourppc/)
 
 IMD Lyon 2026
+
+##### Where he has spoken
+
+24 November 2026
+
+[Intelligence Marketing Day, 11th edition](https://www.intelligencemarketingday.fr/programme-imd-lyon/), Palais de la Bourse, Lyon
+
+Master of ceremonies. He opens and closes the day, and hosts the main debate on marketing jobs and AI, with Axelle Arquié and Laurent Pavillon
+
+17 September 2026
+
+[Le Meilleur du Podcast](https://www.lemeilleurdupodcast.ch/wp-content/uploads/sites/9/2026/09/dossier-le-meilleur-du-podcast-2026-fr.pdf), La Datcha, Lausanne
+
+“Podcast et IA, quel futur pour ce média ?” (podcasts and AI: what future?), by video
+
+16 June 2026
+
+[Intelligence Marketing Day, 10th edition](https://www.intelligencemarketingday.fr/blog/intelligence-marketing-day/vous-connaissez-le-grand-debrief-de-lintelligence-marketing-day-le-condense-a-ne-pas-manquer/), Couvent des Jacobins, Rennes
+
+Master of ceremonies, and host of the closing “Grand Debrief”
+
+February 2026
+
+[Paris Radio Show](https://podcast.ausha.co/connectedmate/paris-radio-show-2026-et-si-l-ia-faisait-taire-la-radio), Paris
+
+Debate on radio in the age of AI, with Radio France and NRJ Global among others, recorded in public
+
+6 November 2025
+
+[IA Générative et agentique, season 5 (IMA)](https://community.ima-dt.org/ia-gen-5eme-edition/sessions)
+
+Building AI agents with the employees of Groupe BPCE, with Jean-Baptiste Gomond
+
+28 January 2020
+
+[Inbound Marketing France, now Intelligence Marketing Day](https://www.intelligencemarketingday.fr/blog/evenement/responsables-marketing-les-3-bonnes-raisons-de-venir-a-imf20/), Rennes
+
+Master of ceremonies
+
+### AI keynotes, from people who build with it every day.
+
+Nothing more. That is the whole idea.
+
+AI is not a subject like any other: it changes every few months. To talk about it well, you need your hands in it. That is what we offer at Connected Mate, Alexandre Cormeraie and PPC (Pierre-Philippe Cormeraie): one builds with AI every day, the other works with executives, and both take the time to come and talk to you about it.
+
+01
+
+#### AI changes every few months
+
+Four years ago, ChatGPT could not tell you the weather. Two years ago, it still struggled. Without daily practice, you soon describe an AI that no longer exists.
+
+02
+
+#### Hands in it, every day
+
+We build with AI, day in, day out. On stage, we talk about what we do, not what we have read.
+
+03
+
+#### We break the usual formats
+
+No recited lecture. An AI keynote happens with the room: we show, we try, we talk. That is why we step outside the usual formats.
 
 ### Our themes
 
@@ -2318,7 +2412,7 @@ Make, buy or partner? Behind the question sits another: how do you grow your tea
 
 #### The interactive experience
 
-Technical guidance tailored to your vision, from the person who built SNCF’s first internal vibe-coding software by bringing services back in-house and creating power users.
+Technical guidance tailored to your vision, from one of the people who built the Factory, TGV’s platform for creating apps with AI.
 
 #### What the audience takes away
 
@@ -2339,6 +2433,32 @@ ExeconAI & FOST
 A keynote on stage, a session in an executive programme, a tailored session for your teams, or hosting an event. Every talk is prepared with you: your audience, your context, the length, the level of technicality. An executive, a product team and a school cohort do not expect the same thing, and we do not serve them the same talk.
 
 To invite us, one message is enough: the date, the venue, the audience, the theme you are interested in. We come back to you with a proposal.
+
+### What organisers ask us.
+
+#### Which AI speaker should I invite in Paris?
+
+For first-hand experience, Alexandre Cormeraie: he is Head of AI & Innovation at TGV Europe (SNCF Voyageurs), and he shows what he builds. He spoke in Paris on 1 December 2026, at the FOST trade show and at GenerationAI. For an executive view, or to host a full day, PPC (Pierre-Philippe Cormeraie), author of « Réinventez votre entreprise à l’ère de l’IA » and master of ceremonies of Intelligence Marketing Day in 2026.
+
+#### Who can speak to an executive committee about vibe coding?
+
+Alexandre Cormeraie. At TGV, employees who don’t code build their own apps with coding agents, and a tech lead approves them before they go live. He explains to executives what that takes, and how to choose between make, buy or partner. He has been speaking at CEDEP since November 2023, and speaks at INSEAD.
+
+#### Do you give AI keynotes in both English and French?
+
+Yes. Alexandre Cormeraie speaks in English and in French. PPC speaks in French; if your audience is English-speaking, tell us in your first message.
+
+#### Who can host a full day of AI talks?
+
+PPC. He was master of ceremonies of Intelligence Marketing Day in Rennes on 16 June 2026, then in Lyon on 24 November 2026. He opens the day, hosts the debates and sums it up at the end.
+
+#### Can we invite Alexandre and PPC together?
+
+Yes. They host the Connected Mate podcast together and have recorded it in front of an audience, including at the Paris Radio Show 2025. One builds with AI, the other works with executives: your audience hears both.
+
+#### How do I book Alexandre Cormeraie or PPC?
+
+One message is enough, on WhatsApp or from the contact page: the date, the venue, the audience and the theme. We come back to you with a proposal.
 
 They have booked us
 
@@ -2369,7 +2489,7 @@ Connected Mate started here, in 2018: a live broadcast from the street, with a s
 
 ### A tech and innovation podcast
 
-The Connected Mate podcast is a series of conversations with the brightest minds in tech, innovation and business. Not a news format, not a weekly digest: one person, one subject, as long as it takes to get to the bottom of it.
+The Connected Mate podcast is a series of conversations and debates on tech, innovation and business. Not a news format, not a weekly digest: one person, one subject, as long as it takes to get to the bottom of it.
 
 The podcast exists in audio, and in video on YouTube. It is where Connected Mate began, before the training, the services and the apps, and it remains the thread that ties everything else together: much of what we say on stage was a conversation at the microphone first.
 
@@ -2496,13 +2616,13 @@ Connected Mate is an independent company based in Paris. Two people carry it: on
 
 ### The company
 
-Connected Mate was born in 2018 with the podcast. The company, Connected Mate SAS, is an independent, bootstrapped SAS based in Paris. It was founded by Alexandre Cormeraie and PPC (Pierre-Philippe Cormeraie).
+Connected Mate was born in 2018 with the podcast. The company, Connected Mate SAS, dates from 2024. It is an independent, bootstrapped SAS based in Paris. It was founded by Alexandre Cormeraie and PPC (Pierre-Philippe Cormeraie).
 
 Four activities, each feeding the others.
 
 And, alongside, apps: NoteTaker AI, Pock, Better Dictate, Dys Keyboard. Native to Apple, built through vibe creation, and all resting on the same principle.
 
-These activities are not four separate trades. The training passes on what Alexandre practices in production. The services deploy at your place the tools we use ourselves. The talks recount what we have seen work, and the podcast goes looking for the people doing it elsewhere.
+These activities are not four separate trades. The training passes on what Alexandre practices in production. The services deploy the tools we use ourselves in your company. The talks recount what we have seen work, and the podcast goes looking for the people doing it elsewhere.
 
 What we do
 
@@ -2522,7 +2642,7 @@ Keynotes and sessions on AI, digital transformation, innovation, privacy and the
 
 #### The podcast
 
-More than 1,000 episodes of conversations with the brightest minds in tech, innovation and business.
+More than 1,000 episodes of conversations and debates on tech, innovation and business.
 
 The founders
 
@@ -2532,7 +2652,7 @@ The founders
 
 Responsable IA & Innovation, TGV Europe (SNCF Voyageurs)
 
-Head of AI & Innovation at TGV Europe, SNCF Voyageurs. He leads the AI and innovation strategy there: the first voice-based TGV booking with OpenAI in 2023, the first speech-to-speech AI for agent support, the first railway app on Apple Vision Pro. Winner of the Spark Spin Off prize at the France Corporate Innovation Awards 2026.
+Head of AI & Innovation at TGV Europe, SNCF Voyageurs. With his team, he builds AI tools for business staff there: first tests of buying TGV tickets by voice with OpenAI in 2023, a voice assistant for the phone support teams, the TGV INOUI app on Apple Vision Pro. Joint winner, with Damien Wattez, of the Spark Spin-off prize at the France Corporate Innovation Awards 2026. His full background is on [his personal page](https://cormeraie.fr/en/alexandre-cormeraie/).
 
 Faculty speaker at CEDEP since 2023, speaker at INSEAD in executive programmes. He trains designers in Vibe Designing, and builds the Connected Mate apps through vibe creation. Volunteer firefighter in Fontainebleau since 2018.
 
@@ -2562,9 +2682,9 @@ IMD Lyon 2026
 
 ### Privacy first
 
-Privacy is not an option, it is the architecture. Our apps collect no data and send nothing to a third-party server: all the computation runs on the user's device. Apple Silicon, Apple Intelligence, Whisper running locally: the new generation of AI runs on the device, and we are betting entirely on it.
+Privacy is not an option, it is the architecture. NoteTaker AI and Better Dictate run their AI on your device. Our coding-agent tools sometimes use an outside service: each page says what leaves your machine. Apple Silicon, Apple Intelligence, Whisper running locally: the new generation of AI runs on the device, and we are betting entirely on it.
 
-It is also what makes us credible when we talk about it on stage or deploy a service at your place: we build tools that augment people without collecting their data, and we build them for ourselves first.
+It is also what makes us credible when we talk about it on stage or deploy a service in your company: we build tools that augment people without collecting their data, and we build them for ourselves first.
 
 Made in France, no fundraising.
 
@@ -2572,11 +2692,11 @@ Four principles guide every decision.
 
 #### Privacy first
 
-No data sent to a third-party server.
+Each app page says what stays on your machine and what leaves it.
 
 #### On-device
 
-All the computation runs on the user's device.
+NoteTaker AI and Better Dictate run their AI on your device.
 
 #### Bootstrapped
 
@@ -2640,6 +2760,243 @@ Link not opening? Search for @alexandre.cormeraie in WhatsApp.
 
 ---
 
+Source: https://connectedmate.com/en/ai-development-agency/
+
+AI agency · 07
+
+## AI development agency, one day rate
+
+Connected Mate designs and develops your application with AI agents. Alexandre Cormeraie handles both the design and the development, for a single day rate. He does the same work every day inside a large company.
+
+[Talk about your project](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20have%20an%20application%20to%20develop%20with%20AI.) See our applications ↓
+
+#### Who
+
+One person: design and development
+
+#### Price
+
+One day rate, on quotation
+
+#### You get
+
+A web, iPhone or Mac app
+
+#### Where
+
+Paris
+
+### What we build
+
+Custom software, designed and coded in one place. Everything below is something we have already built for ourselves or already offer.
+
+#### An MVP or a prototype that works
+
+A first version people can actually use, with real screens and real data, so the next decision rests on something concrete.
+
+#### Web, iPhone and Mac apps
+
+Designed and coded together, down to the empty states, the errors and the small animations.
+
+#### Assistants and connectors
+
+An assistant plugged into your documents, or an MCP connector, the socket that lets an AI use your tools.
+
+#### A design system in code
+
+Your components move from Figma to code, ready for Claude Code, Cursor or Codex. Your teams carry on without us.
+
+### Developer and designer, the same person
+
+Usually a designer draws, a developer rebuilds, and you pay two day rates. In between come the meetings, the back-and-forth, and a result that no longer quite looks like the mockup.
+
+With us, the person who designs the screen is the one who ships it. Alexandre decides, AI agents write the code, and he corrects it directly on the running application. That is where the speed comes from: nobody is waiting for anybody.
+
+### Our applications are public
+
+Judge an agency by what it ships. Here are six products published under our name. You can open them, and read the code of the open-source ones.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Records, transcribes and analyses your conversations. 100% private.
+
+macOS
+
+#### Better Dictate
+
+Native voice dictation for the Mac, powered by Whisper. Private, accurate, very fast transcription — 100% offline.
+
+iOS
+
+#### Dys Keyboard
+
+The keyboard we should all have had. Bigger keys, and a colour code that guides the eye and spares the memory.
+
+MCP · macOS
+
+#### SpecDrive
+
+Spec-driven development, enforced: specs, scenarios, proof-gated tasks and independent review.
+
+Web · iOS
+
+#### Annotate Kit
+
+Point at the pixel, and the agent gets the change. One idea, two products: the web and iOS.
+
+Web
+
+#### Vitrine
+
+Drop a screenshot and get a post-ready visual at the right size for X, LinkedIn, Instagram or Product Hunt, without anything leaving your browser.
+
+[All our apps](https://connectedmate.com/en/apps/)
+
+### Who does the work
+
+Alexandre Cormeraie, co-founder of Connected Mate. He is also Head of AI & Innovation at TGV Europe (SNCF Voyageurs, the French rail operator). There, with his team, he gets employees who do not code to create internal applications: 38 to 40 in six months, according to Alliancy.
+
+In a day he works with 20 to more than 100 AI agents. So he knows what breaks when you go from one demo to dozens of applications: security, sign-off, the token bill.
+
+To be clear: SNCF is his employer, not a Connected Mate client.
+
+[Who we are](https://connectedmate.com/en/about/) [LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
+
+#### What the press says, what he writes
+
+Alliancy · 17 December 2026
+
+#### At SNCF, AI opens software creation to non-developers
+
+The programme run at TGV: who describes, what the agents do, who signs off. In French.
+
+La Revue du Digital · 24 November 2026
+
+#### Will AI upend the way companies get the right software?
+
+The applications built in-house at SNCF, and the tokens spent getting there. In French.
+
+IT for Business · 18 December 2025
+
+#### How TGV made generative AI an innovation accelerator
+
+A need appears, the team codes an MVP and shows it to the business teams. In French.
+
+cormeraie.fr
+
+#### How I manage 100 AI agents
+
+How he organises his days, and what he has not solved yet.
+
+cormeraie.fr
+
+#### At TGV, people who don't code build their own apps
+
+The Citizen Creators programme and its method, told from the inside.
+
+cormeraie.fr
+
+#### Vibe coding was only the beginning
+
+Why vibe coding alone does not hold up in a company, and what it needs around it.
+
+### How a project runs
+
+Four steps. We price after the scoping, once we know what has to be built.
+
+#### Scoping
+
+We start from your need, your brand and your constraints: GDPR, IT, integration. We set the scope, then we price it.
+
+#### Specification
+
+Before any code, we write down what the application must do, edge cases included. That text is what guides the agents, with SpecDrive, our own tool.
+
+#### Build
+
+The agents code, Alexandre directs and corrects. You test in a staging environment and give your feedback on the application itself, not on a mockup.
+
+#### Release
+
+Real data, security, tests, then launch. The code is documented so your developers can take it over. If you would rather we handled maintenance, we discuss it during scoping.
+
+### AI costs money, so let us talk about it
+
+An AI model is paid for by use, in tokens: what it reads and what it writes. So a project has two token bills. The first pays for building the application. The second arrives every month if your application calls a model itself, and it grows with the number of users.
+
+We ask both questions during scoping: which model for which task, and who pays for what. Sometimes the right answer is to pay for no tokens at all: NoteTaker AI and Better Dictate run their AI on the device.
+
+Models also change very fast. The one you pick today may be replaced in a few months, so it pays to plan for switching.
+
+### When you should not choose us
+
+We would rather tell you before the first call.
+
+#### You need a large team
+
+You are looking for ten people full time for a year, or round-the-clock on-call cover. We are a small company: hire a big agency.
+
+#### A ready-made tool is enough
+
+Image generation, a company GPT, coaching: our white-label services start from tools that already run, and cost far less than custom development.
+
+#### You want your teams to be able to do it
+
+Then do not hand us the project, train them. Vibe Designing teaches designers to build with agents, in four days.
+
+#### You need a demo for a meeting
+
+If nobody is going to use it afterwards, you do not need us. A vibe coding tool and an afternoon may be enough.
+
+### Frequently asked questions
+
+#### Is Connected Mate a generative AI agency in Paris?
+
+Yes. Connected Mate SAS is an independent company based in Paris, founded in 2024 by Alexandre Cormeraie and PPC, whose podcast has run since 2018. We develop applications with generative AI, custom-built or white-label, we train designers and we give keynotes.
+
+#### Can I get a developer and a designer for one day rate?
+
+Yes, that is how we work. Alexandre Cormeraie handles both the design and the development: you pay one day rate, not two. The amount is given on quotation, after the scoping.
+
+#### Is Alexandre really a developer?
+
+Not in the classic sense, and he says so himself: he does not write code by hand. He describes what is needed, coding agents write it, and he checks, corrects and goes again. The applications shown on this page were developed that way.
+
+#### Are you a vibe coding agency?
+
+If vibe coding means building with AI agents, yes. But generating code is not enough for a company. We write a specification first, we test, and security is checked before release.
+
+#### Can you build an MVP with AI?
+
+Yes, and it makes a good first project: a short scope, a real application in your users' hands, and a decision to make afterwards. We give a schedule after the scoping, once we know what has to be built.
+
+#### What does a project cost, and who pays for the tokens?
+
+The project is billed by the day, on quotation. Tokens depend on the models chosen and on usage: we raise that cost during scoping, for the build and for the life of the application, and we decide together who covers it.
+
+#### Can our developers take over the code?
+
+Yes, that is planned from the start. The code is organised in components and documented, so your developers connect their data and carry on instead of rebuilding everything.
+
+#### Is SNCF a Connected Mate client?
+
+No. Alexandre Cormeraie is an employee of SNCF Voyageurs, where he is Head of AI & Innovation at TGV Europe. We mention it because that is where he practises AI at scale, not as a client reference.
+
+Shall we talk?
+
+### Tell us what you have in mind.
+
+WhatsApp to move fast, e-mail if you would rather write at length. Either way, you get us, not a form.
+
+[Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20have%20an%20application%20to%20develop%20with%20AI.) [or by e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate%20%E2%80%94%20AI%20development%20project)
+
+answered within 24 h.
+
+
+---
+
 Source: https://connectedmate.com/fr/
 
 Connected Mate
@@ -2648,7 +3005,7 @@ Connected Mate
 
 pas des slides, des livrables.
 
-Nous formons les équipes, nous construisons les outils, et nous racontons ce que l'IA change vraiment — sur scène et au micro, depuis 2018.
+Nous formons les équipes, nous construisons les outils, et nous racontons ce que l'IA change vraiment, sur scène et dans un podcast lancé en 2018.
 
 Parce qu'une démonstration ne change rien : ce qui compte, c'est ce qui tourne le lundi matin.
 
@@ -2659,6 +3016,12 @@ Sommaire
 ### Ce que nous faisons.
 
 commencez par là
+
+Agence IA
+
+#### Agence de développement IA, un seul TJM
+
+Une seule personne pour le design et le développement, au même tarif journalier. Nous construisons des applications sur mesure avec des agents IA, et nous publions les nôtres.
 
 Formation
 
@@ -2676,13 +3039,13 @@ Keynotes IA
 
 #### Conférences et keynotes IA
 
-Cinq conférences interactives sur l’IA, les métiers, le management agentique, la transmission des savoirs et la stratégie IA.
+Alexandre Cormeraie et PPC sur scène. Cinq conférences interactives sur l’IA, les métiers, le management agentique, la transmission des savoirs et la stratégie IA.
 
 Podcast
 
 #### Le podcast Connected Mate
 
-Des conversations avec les esprits les plus brillants de la tech, de l'innovation et du business. Plus de 1 000 épisodes depuis 2018, en audio et en vidéo sur YouTube.
+Des invités, des débats et parfois une IA au micro, sur la tech, l'innovation et le business. Plus de 1 000 épisodes depuis 2018, en audio et en vidéo sur YouTube.
 
 [Et les apps que nous publions](https://connectedmate.com/fr/apps/)
 
@@ -2730,7 +3093,7 @@ Podcast
 
 ### Les derniers épisodes.
 
-Des conversations avec les esprits les plus brillants de la tech, de l'innovation et du business. Plus de 1 000 épisodes depuis 2018, en audio et en vidéo sur YouTube.
+Des invités, des débats et parfois une IA au micro, sur la tech, l'innovation et le business. Plus de 1 000 épisodes depuis 2018, en audio et en vidéo sur YouTube.
 
 au micro depuis 2018.
 
@@ -2779,11 +3142,11 @@ toutes sans un octet collecté.
 
 ### Les applications
 
-[iMessage ConnectorGratuitVotre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.MCP · macOSDétails](https://connectedmate.com/fr/apps/imessage-connector/) [BalayeGratuitOn balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.macOSDétails](https://connectedmate.com/fr/apps/balaye/) [Better DictateDisponibleDictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.macOSDétails](https://connectedmate.com/fr/apps/better-dictate/) [Dys KeyboardGratuitLe clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.iOSDétails](https://connectedmate.com/fr/apps/dys-keyboard/) [NoteTaker AIDisponibleEnregistre, transcrit et analyse vos conversations. 100 % privé.iOS · Apple WatchDétails](https://connectedmate.com/fr/apps/notetaker-ai/) [PockTestFlightVotre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.iOS · Apple WatchDétails](https://connectedmate.com/fr/apps/pock/)
+[iMessage ConnectorGratuitVotre agent de code vous écrit quand le travail est fini, et vous lui répondez depuis votre iPhone, sous des règles qu'il ne peut pas assouplir.MCP · macOSDétails](https://connectedmate.com/fr/apps/imessage-connector/) [Builder NutchDisponiblePlusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.macOSDétails](https://connectedmate.com/fr/apps/builder-nutch/) [BalayeGratuitOn balaye son Mac un fichier à la fois. Un fichier, une carte, son vrai aperçu — à gauche la corbeille, à droite on garde.macOSDétails](https://connectedmate.com/fr/apps/balaye/) [Better DictateDisponibleDictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.macOSDétails](https://connectedmate.com/fr/apps/better-dictate/) [Dys KeyboardGratuitLe clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.iOSDétails](https://connectedmate.com/fr/apps/dys-keyboard/) [NoteTaker AIDisponibleEnregistre, transcrit et analyse vos conversations. 100 % privé.iOS · Apple WatchDétails](https://connectedmate.com/fr/apps/notetaker-ai/) [PockTestFlightVotre patrimoine, en un coup d'œil. Comptes bancaires, investissements, crypto et immobilier dans une app élégante et 100 % privée.iOS · Apple WatchDétails](https://connectedmate.com/fr/apps/pock/)
 
 ### Open source
 
-[GPT Image StudioOpen sourceUn studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.macOS · Windows · LinuxDétails](https://connectedmate.com/fr/apps/gptimage-studio/) [VitrineOpen sourceUne capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.WebDétails](https://connectedmate.com/fr/apps/vitrine/) [Hex by AlexOpen sourceMa version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.macOSDétails](https://connectedmate.com/fr/apps/hex-by-alex/) [VigieOpen sourceVotre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.MCP · Node.jsDétails](https://connectedmate.com/fr/apps/vigie/) [Builder NutchOpen sourcePlusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.macOSDétails](https://connectedmate.com/fr/apps/builder-nutch/) [Annotate KitOpen sourceOn pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.Web · iOSDétails](https://connectedmate.com/fr/apps/annotate-kit/) [SpecDriveOpen sourceLe développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.MCP · macOSDétails](https://connectedmate.com/fr/apps/specdrive/)
+[GPT Image StudioOpen sourceUn studio d'images qui tourne sur ton ordinateur et dessine avec GPT Image, sur ton abonnement ChatGPT, sans clé d'API.macOS · Windows · LinuxDétails](https://connectedmate.com/fr/apps/gptimage-studio/) [VitrineOpen sourceUne capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.WebDétails](https://connectedmate.com/fr/apps/vitrine/) [Hex by AlexOpen sourceMa version de Hex, l'app de dictée open source d'Anomaly : on maintient ⌥, on parle, le texte s'écrit. Un fork non officiel, gratuit.macOSDétails](https://connectedmate.com/fr/apps/hex-by-alex/) [VigieOpen sourceVotre agent de code vérifie les failles connues avant d'installer une brique, à chaque fois, dans plusieurs bases publiques.MCP · Node.jsDétails](https://connectedmate.com/fr/apps/vigie/) [Annotate KitOpen sourceOn pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.Web · iOSDétails](https://connectedmate.com/fr/apps/annotate-kit/) [SpecDriveOpen sourceLe développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.MCP · macOSDétails](https://connectedmate.com/fr/apps/specdrive/)
 
 On en parle ?
 
@@ -3387,13 +3750,13 @@ réponse sous 24 h.
 
 Source: https://connectedmate.com/fr/apps/builder-nutch/
 
-macOS · Open source
+macOS · Disponible
 
 ## Builder Nutch
 
 Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
 
-[Visiter le site](https://connected-mate.github.io/builder-nutch/) [Voir sur GitHub](https://github.com/Connected-Mate/builder-nutch) [Télécharger pour Mac](https://github.com/Connected-Mate/builder-nutch/releases/latest)
+[Visiter le site](https://connected-mate.github.io/builder-nutch/) [Télécharger pour Mac](https://connected-mate.github.io/builder-nutch/download/Builder-Nutch-macOS-universal.zip)
 
 ### Comment ça marche
 
@@ -3407,13 +3770,9 @@ Quand on travaille avec plusieurs abonnements d'assistants de code, la question 
 
 On choisit ensuite un compte en un clic, ou on se laisse guider par le quota encore disponible avant d'ouvrir la prochaine session de code. Les sessions déjà en cours gardent le compte avec lequel elles ont commencé. Quand un compte est déconnecté ou expiré, la rotation continue : un compte déconnecté s'affiche calmement (« Déconnecté depuis… »), avec une seule alerte que l'on peut remettre à plus tard, et un Mac déconnecté est reconnecté automatiquement avec le compte qui a le plus de marge. Un compte bloqué dit quand il revient et pourquoi (« De retour mercredi à 05:00 · Limite hebdomadaire »), et une prévision indique, au rythme actuel, quand un compte sera épuisé ou ce qu'il en restera à la fin. Tout ça vit dans un panneau façon encoche, qui se replie tout seul quand on ne s'en sert pas : un clic droit, « Déplacer la barre… », et on la glisse où l'on veut, même sur un autre écran. Quand Claude termine une tâche ou attend une réponse, l'encoche s'ouvre quelques secondes avec un petit son. L'application est très légère (environ 120 Mo de mémoire, contre 4 Go auparavant), entièrement en français, et ses journaux ne contiennent aucun secret.
 
-L'« AI Podium » transforme l'activité enregistrée de Claude Code et de Codex en une image à partager : le total de jetons du jour, de la semaine ou du mois, ou celui d'un seul projet, et le classement des assistants selon les jetons enregistrés. Les noms de comptes et les conversations restent privés, et l'historique local compte à partir du premier lancement.
+L'« AI Podium » transforme l'activité enregistrée de Claude Code et de Codex en une image à partager : le total de tokens du jour, de la semaine ou du mois, ou celui d'un seul projet, et le classement des assistants selon les tokens enregistrés. Les noms de comptes et les conversations restent privés, et l'historique local compte à partir du premier lancement.
 
-Gratuit et open source, sur macOS 26 ou plus récent. Le projet est un fork de vinzdg/codenotch.
-
-Conçu par Connected Mate, à Paris. Open source sur GitHub.
-
-[Voir sur GitHub](https://github.com/Connected-Mate/builder-nutch)
+Gratuit, sur macOS 26 ou plus récent. Le projet est un fork de vinzdg/codenotch.
 
 ### Nos autres apps
 
@@ -4638,7 +4997,7 @@ Services · 02
 
 ## Des services IA en marque blanche
 
-Pas de développement de zéro, pas de bricolage. Nos outils, votre branding : quatre services déployés sous votre marque, pour vos équipes ou vos clients, avec des frais d'intégration uniques et une maintenance prévisible.
+Ici, rien à développer de zéro : nos outils, votre branding. Quatre services déployés sous votre marque, pour vos équipes ou vos clients, avec des frais d'intégration uniques et une maintenance prévisible.
 
 [Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20voudrais%20parler%20de%20vos%20services%20IA%20en%20marque%20blanche.)
 
@@ -4726,6 +5085,8 @@ Mise en production, formation des champions internes, kit de communication. Vos 
 
 Forfait mensuel : mises à jour des modèles, monitoring, support, évolutions, livrées chez vous par notre R&D.
 
+Votre besoin n'est pas dans la liste ? [Notre agence de développement IA](https://connectedmate.com/fr/agence-developpement-ia/)
+
 Vous préparez un événement ? [Nos keynotes IA](https://connectedmate.com/fr/keynotes/)
 
 On en parle ?
@@ -4747,41 +5108,21 @@ Keynotes · 03
 
 ## Conférences et keynotes IA
 
-Nous intervenons régulièrement lors de conférences, de salons et d'événements d'entreprise. Deux voix complémentaires : celle qui construit avec l'IA en production, et celle qui accompagne les organisations dans leur transformation. Voici cinq exemples de conférences interactives, à adapter à votre public et à votre contexte.
+Vous invitez d'abord quelqu'un. Alexandre Cormeraie construit avec l'IA et la met en production. PPC écrit pour les dirigeants et anime des journées entières. Voici qui ils sont, où ils ont parlé, et cinq exemples de conférences interactives à adapter à votre public.
 
 [Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20cherche%20un%20intervenant%20pour%20une%20conf%C3%A9rence.)
 
-### Une keynote IA, par des gens qui en font tous les jours.
-
-Rien de plus. C’est toute l’idée.
-
-L'IA n'est pas un sujet comme les autres : elle change en quelques mois. Pour en parler juste, il faut avoir les mains dedans. C'est ce que nous proposons chez Connected Mate, Alexandre Cormeraie et PPC (Pierre-Philippe Cormeraie) : deux personnes qui construisent avec l'IA pour des entreprises, et qui prennent le temps de venir vous en parler.
-
-01
-
-#### L’IA change en quelques mois
-
-Il y a quatre ans, ChatGPT ne savait pas vous donner la météo. Il y a deux ans, il peinait encore. Sans pratique quotidienne, on raconte vite une IA qui n’existe plus.
-
-02
-
-#### Les mains dedans, tous les jours
-
-Nous construisons avec l’IA pour des entreprises, au quotidien. Sur scène, nous parlons de ce que nous faisons, pas de ce que nous avons lu.
-
-03
-
-#### On casse les formats
-
-Pas de cours récité. Une conférence IA se vit avec la salle : on montre, on essaie, on échange. C’est pour cela que nous sortons des formats habituels.
-
 ### Qui parle
 
-Deux speakers, deux angles.
+Deux speakers, deux angles. L'un construit, l'autre accompagne les dirigeants. Sous chaque portrait, les scènes où ils sont passés, avec la date et la source.
 
 #### Alexandre Cormeraie
 
-**Alexandre Cormeraie**, co-fondateur de Connected Mate, est Responsable IA & Innovation chez TGV Europe, SNCF Voyageurs. Il y a mené la première réservation TGV à la voix avec OpenAI, la première IA speech-to-speech de support agent, la première application ferroviaire sur Apple Vision Pro, et il est lauréat du prix Spark Spin Off aux France Corporate Innovation Awards 2026. Il intervient depuis 2023 au CEDEP comme faculty speaker, et à l'INSEAD auprès de programmes exécutifs, notamment pour Nexus Automotive International. Sur scène, il parle de ce qu'il fait : l'IA appliquée à des produits réels, en production, les applications privacy-first, l'entrepreneuriat, et ce que deviennent les métiers du numérique quand des profils non techniques se mettent à créer du logiciel. Sa conviction tient en une ligne : une technologie au service de l'humain, accessible et respectueuse de la vie privée.
+**Alexandre Cormeraie**, co-fondateur de Connected Mate, est Responsable IA & Innovation chez TGV Europe, SNCF Voyageurs. Sur scène, il montre ce qu'il fait. Chez TGV, des salariés qui ne codent pas créent leurs applications avec des agents de code : 38 à 40 applications en six mois, selon [Alliancy](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a) en décembre 2026. Lui-même travaille avec [20 à plus de 100 agents IA](https://cormeraie.fr/fr/posts/comment-manager-des-agents-ia/) dans une journée.
+
+Il a aussi mené les premiers tests d'achat de billets TGV à la voix avec OpenAI, dès décembre 2023, et l'application TGV INOUI sur Apple Vision Pro. Il est co-lauréat, avec Damien Wattez, du prix Spark Spin-off aux [France Corporate Innovation Awards 2026](https://community.ima-dt.org/france-corporate-innovation-awards-202).
+
+Il intervient depuis 2023 au CEDEP comme faculty speaker, et à l'INSEAD auprès de programmes exécutifs, notamment pour Nexus Automotive International. Il parle en français et en anglais, d'IA appliquée à des produits réels, d'applications privacy-first, d'entrepreneuriat, et de ce que deviennent les métiers du numérique quand des profils non techniques créent du logiciel. Sa conviction : une technologie au service de l'humain, accessible et respectueuse de la vie privée.
 
 [LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
 
@@ -4793,13 +5134,123 @@ GO Summit 2026
 
 Shanghai 2026
 
+##### Où il a parlé
+
+1er décembre 2026
+
+[Salon FOST](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a), Paris
+
+Vibe Creators : des salariés qui ne codent pas créent leurs applications
+
+1er décembre 2026
+
+[GenerationAI](https://paris.generationaiconf.com/program), Paris
+
+« The first real Vibe coding Platform inside a corporate? », avec Damien Wattez
+
+Octobre 2026
+
+[ESSEC Business School](https://www.linkedin.com/posts/alex-cormeraie_de-la-strat%C3%A9gie-%C3%A0-la-factory-comment-nous-activity-7515645366831214592-U5pu)
+
+Développer 100 % de nos logiciels avec l’IA, avec Damien Wattez
+
+21 septembre 2026
+
+[GO Summit](https://cormeraie.fr/fr/posts/conferences-vibe-coding-ia-entreprise/), Shanghai
+
+Keynote IA
+
+25 juin 2026
+
+[Cursor Meetup Paris, avec Claude](https://luma.com/cursor-rc37), Ground Control, Paris
+
+L’un des hôtes de la soirée, accueillie par SNCF Voyageurs
+
+Décembre 2025
+
+[Salon FOST, plateau IT for Business](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+
+Comment TGV a fait de l’IA générative un accélérateur d’innovation, avec Damien Wattez
+
+Depuis novembre 2023
+
+[CEDEP](https://cormeraie.fr/fr/posts/conferences-vibe-coding-ia-entreprise/), Fontainebleau
+
+Formations et ateliers IA pour L’Oréal, Renault, Safran, Nexus et Danske Bank
+
 #### Pierre-Philippe Cormeraie
 
-**PPC**, Pierre-Philippe Cormeraie, co-fondateur, est le rédacteur en chef de la newsletter « #UpToDate », suivie par plus de 5 000 décideurs. Auteur de « Réinventez votre entreprise à l'ère de l'IA », paru en 2025 avec une préface de Serge Papin, il est aussi conférencier reconnu. Il intervient sur le leadership digital, l'innovation et la disruption technologique, en France et à l'international, pour des dirigeants et des managers. Il anime aussi des événements comme maître de cérémonie.
+**PPC**, Pierre-Philippe Cormeraie, co-fondateur, est conférencier, auteur et maître de cérémonie. En 2026, il a tenu ce rôle aux deux éditions d'Intelligence Marketing Day, à Rennes puis à Lyon : ouvrir la journée, faire débattre les invités, conclure avec la salle. À Lyon, l'autrice April Dunford était au programme à ses côtés.
+
+Il est le rédacteur en chef de la newsletter hebdomadaire [« #UpToDate »](https://bonjourppc.substack.com), consacrée à l'IA générative et suivie par plus de 5 000 décideurs. Il a écrit « Réinventez votre entreprise à l'ère de l'IA », paru en 2025 avec une préface de Serge Papin. C'est son [troisième livre](https://www.conseilsmarketing.com/chatbot-et-callbot/reinventez-votre-entreprise-a-lere-de-lia-interview-avec-ppc/), et il s'adresse aux décideurs plutôt qu'aux techniciens.
+
+Il intervient sur le leadership digital, l'innovation et la disruption technologique, en France et à l'international, pour des dirigeants et des managers.
 
 [LinkedIn](https://www.linkedin.com/in/bonjourppc/)
 
 IMD Lyon 2026
+
+##### Où il a parlé
+
+24 novembre 2026
+
+[Intelligence Marketing Day, 11e édition](https://www.intelligencemarketingday.fr/programme-imd-lyon/), Palais de la Bourse, Lyon
+
+Maître de cérémonie. Il ouvre et clôt la journée, et anime le grand débat sur le métier de marketeur face à l’IA, avec Axelle Arquié et Laurent Pavillon
+
+17 septembre 2026
+
+[Le Meilleur du Podcast](https://www.lemeilleurdupodcast.ch/wp-content/uploads/sites/9/2026/09/dossier-le-meilleur-du-podcast-2026-fr.pdf), La Datcha, Lausanne
+
+« Podcast et IA, quel futur pour ce média ? », en vidéo
+
+16 juin 2026
+
+[Intelligence Marketing Day, 10e édition](https://www.intelligencemarketingday.fr/blog/intelligence-marketing-day/vous-connaissez-le-grand-debrief-de-lintelligence-marketing-day-le-condense-a-ne-pas-manquer/), Couvent des Jacobins, Rennes
+
+Maître de cérémonie, et animateur du « Grand Debrief » de clôture
+
+Février 2026
+
+[Paris Radio Show](https://podcast.ausha.co/connectedmate/paris-radio-show-2026-et-si-l-ia-faisait-taire-la-radio), Paris
+
+Débat sur la radio à l’ère de l’IA, avec notamment Radio France et NRJ Global, enregistré en public
+
+6 novembre 2025
+
+[IA Générative et agentique, saison 5 (IMA)](https://community.ima-dt.org/ia-gen-5eme-edition/sessions)
+
+Construire des agents IA avec les collaborateurs du Groupe BPCE, avec Jean-Baptiste Gomond
+
+28 janvier 2020
+
+[Inbound Marketing France, devenu Intelligence Marketing Day](https://www.intelligencemarketingday.fr/blog/evenement/responsables-marketing-les-3-bonnes-raisons-de-venir-a-imf20/), Rennes
+
+Maître de cérémonie
+
+### Une keynote IA, par des gens qui en font tous les jours.
+
+Rien de plus. C’est toute l’idée.
+
+L'IA n'est pas un sujet comme les autres : elle change en quelques mois. Pour en parler juste, il faut avoir les mains dedans. C'est ce que nous proposons chez Connected Mate, Alexandre Cormeraie et PPC (Pierre-Philippe Cormeraie) : l'un construit avec l'IA tous les jours, l'autre accompagne les dirigeants, et tous deux prennent le temps de venir vous en parler.
+
+01
+
+#### L’IA change en quelques mois
+
+Il y a quatre ans, ChatGPT ne savait pas vous donner la météo. Il y a deux ans, il peinait encore. Sans pratique quotidienne, on raconte vite une IA qui n’existe plus.
+
+02
+
+#### Les mains dedans, tous les jours
+
+Nous construisons avec l’IA au quotidien. Sur scène, nous parlons de ce que nous faisons, pas de ce que nous avons lu.
+
+03
+
+#### On casse les formats
+
+Pas de cours récité. Une conférence IA se vit avec la salle : on montre, on essaie, on échange. C’est pour cela que nous sortons des formats habituels.
 
 ### Nos thèmes
 
@@ -4951,7 +5402,7 @@ Faire, acheter ou s’associer ? Derrière la question, une autre : comment fair
 
 #### L’expérience interactive
 
-Un guidage technique adapté à votre vision, par celui qui a construit le premier logiciel de vibe coding interne de la SNCF, en réinternalisant et en créant des power users.
+Un guidage technique adapté à votre vision, par l’un de ceux qui ont construit la Factory, la plateforme de TGV pour créer des applications avec l’IA.
 
 #### Ce que le public emporte
 
@@ -4972,6 +5423,32 @@ ExeconAI & FOST
 Une keynote sur scène, une intervention dans un programme exécutif, une session sur mesure pour vos équipes, ou l'animation d'un événement. Chaque intervention est préparée avec vous : votre public, votre contexte, la durée, le niveau de technicité. Un dirigeant, une équipe produit et une promotion d'école n'attendent pas la même chose, et nous ne leur servons pas la même conférence.
 
 Pour nous inviter, un message suffit : la date, le lieu, le public, le thème qui vous intéresse. Nous revenons vers vous avec une proposition.
+
+### Ce qu’un organisateur nous demande.
+
+#### Quel conférencier IA inviter à Paris ?
+
+Pour un retour de terrain, Alexandre Cormeraie : il est Responsable IA & Innovation chez TGV Europe (SNCF Voyageurs), et il montre ce qu’il construit. Il a parlé à Paris le 1er décembre 2026, au salon FOST et à GenerationAI. Pour un regard de dirigeant ou l’animation d’une journée, PPC (Pierre-Philippe Cormeraie), auteur de « Réinventez votre entreprise à l’ère de l’IA » et maître de cérémonie d’Intelligence Marketing Day en 2026.
+
+#### Qui peut parler de vibe coding à un comité de direction ?
+
+Alexandre Cormeraie. Chez TGV, des salariés qui ne codent pas créent leurs applications avec des agents de code, et un tech lead valide avant la mise en production. Il explique aux dirigeants ce que cela demande, et comment choisir entre faire, acheter ou s’associer. Il intervient au CEDEP depuis novembre 2023, et à l’INSEAD.
+
+#### Vos conférences IA existent-elles en français et en anglais ?
+
+Oui. Alexandre Cormeraie intervient en français et en anglais. PPC intervient en français; si votre public est anglophone, dites-le-nous dès le premier message.
+
+#### Qui peut animer une journée de conférences sur l’IA ?
+
+PPC. Il était maître de cérémonie d’Intelligence Marketing Day à Rennes le 16 juin 2026, puis à Lyon le 24 novembre 2026. Il ouvre la journée, anime les débats et fait la synthèse à la fin.
+
+#### Peut-on inviter Alexandre et PPC ensemble ?
+
+Oui. Ils animent ensemble le podcast Connected Mate et l’ont enregistré en public, notamment au Paris Radio Show 2025. L’un construit avec l’IA, l’autre accompagne les dirigeants : le public entend les deux.
+
+#### Comment inviter Alexandre Cormeraie ou PPC ?
+
+Un message suffit, sur WhatsApp ou depuis la page contact : la date, le lieu, le public et le thème. Nous revenons vers vous avec une proposition.
 
 Ils nous ont fait confiance
 
@@ -5002,7 +5479,7 @@ Connected Mate a commencé par là, en 2018 : une diffusion en direct dans la ru
 
 ### Un podcast tech et innovation
 
-Le podcast Connected Mate, ce sont des conversations avec les esprits les plus brillants de la tech, de l'innovation et du business. Pas un format d'actualité, pas un résumé de la semaine : une personne, un sujet, le temps qu'il faut pour aller au fond.
+Le podcast Connected Mate, ce sont des conversations et des débats sur la tech, l'innovation et le business. Pas un format d'actualité, pas un résumé de la semaine : une personne, un sujet, le temps qu'il faut pour aller au fond.
 
 Le podcast existe en audio, et en vidéo sur YouTube. C'est par lui que Connected Mate a commencé, avant la formation, les services et les applications, et il reste le fil qui relie tout le reste : beaucoup de ce que nous racontons en conférence a d'abord été une conversation au micro.
 
@@ -5129,7 +5606,7 @@ Connected Mate est une société indépendante, installée à Paris. Deux person
 
 ### La société
 
-Connected Mate est né en 2018 avec le podcast. La société, Connected Mate SAS, est une SAS indépendante, bootstrappée, installée à Paris. Elle est fondée par Alexandre Cormeraie et PPC (Pierre-Philippe Cormeraie).
+Connected Mate est né en 2018 avec le podcast. La société, Connected Mate SAS, date de 2024. C'est une SAS indépendante, bootstrappée, installée à Paris. Elle est fondée par Alexandre Cormeraie et PPC (Pierre-Philippe Cormeraie).
 
 Quatre activités, qui se nourrissent les unes les autres.
 
@@ -5155,7 +5632,7 @@ Keynotes et interventions sur l'IA, la transformation digitale, l'innovation, la
 
 #### Le podcast
 
-Plus de 1 000 épisodes de conversations avec les esprits les plus brillants de la tech, de l'innovation et du business.
+Plus de 1 000 épisodes de conversations et de débats sur la tech, l'innovation et le business.
 
 Les fondateurs
 
@@ -5165,7 +5642,7 @@ Les fondateurs
 
 Responsable IA & Innovation, TGV Europe (SNCF Voyageurs)
 
-Responsable IA & Innovation chez TGV Europe, SNCF Voyageurs. Il y pilote la stratégie IA et innovation : première réservation TGV à la voix avec OpenAI en 2023, première IA speech-to-speech de support agent, première application ferroviaire sur Apple Vision Pro. Lauréat du prix Spark Spin Off aux France Corporate Innovation Awards 2026.
+Responsable IA & Innovation chez TGV Europe, SNCF Voyageurs. Il y construit, avec son équipe, des outils IA pour les métiers : premiers tests d'achat de billets TGV à la voix avec OpenAI en 2023, assistant vocal pour les équipes au téléphone, application TGV INOUI sur Apple Vision Pro. Co-lauréat, avec Damien Wattez, du prix Spark Spin-off aux France Corporate Innovation Awards 2026. Son parcours complet est sur [sa page personnelle](https://cormeraie.fr/fr/alexandre-cormeraie/).
 
 Faculty speaker au CEDEP depuis 2023, intervenant à l'INSEAD auprès de programmes exécutifs. Il forme les designers au Vibe Designing, et développe les applications Connected Mate en vibe création. Sapeur-pompier volontaire à Fontainebleau depuis 2018.
 
@@ -5195,7 +5672,7 @@ IMD Lyon 2026
 
 ### Privacy first
 
-La privacy n'est pas une option, c'est l'architecture. Nos applications ne collectent aucune donnée et n'envoient rien à un serveur tiers : tout le calcul tourne sur l'appareil de l'utilisateur. Apple Silicon, Apple Intelligence, Whisper en local : la nouvelle génération d'IA tourne sur l'appareil, et nous misons entièrement dessus.
+La privacy n'est pas une option, c'est l'architecture. NoteTaker AI et Better Dictate font tourner leur IA sur votre appareil. Nos outils pour agents de code passent parfois par un service extérieur : chaque page dit ce qui sort. Apple Silicon, Apple Intelligence, Whisper en local : la nouvelle génération d'IA tourne sur l'appareil, et nous misons entièrement dessus.
 
 C'est aussi ce qui nous rend crédibles quand nous en parlons en conférence ou quand nous déployons un service chez vous : nous construisons des outils qui augmentent les humains sans collecter leurs données, et nous le faisons d'abord pour nous-mêmes.
 
@@ -5205,11 +5682,11 @@ Quatre principes guident chaque décision.
 
 #### Privacy first
 
-Aucune donnée envoyée à un serveur tiers.
+Chaque page d'application dit ce qui reste sur votre machine et ce qui en sort.
 
 #### On-device
 
-Tout le calcul tourne sur l'appareil de l'utilisateur.
+NoteTaker AI et Better Dictate font tourner leur IA sur votre appareil.
 
 #### Bootstrapped
 
@@ -5269,3 +5746,240 @@ Dites-nous en deux lignes qui vous êtes, ce que vous voulez faire et dans quel 
 On nous écrit surtout pour trois raisons : suivre la formation Vibe Designing, la proposer à ses clients en partenariat, ou nous inviter pour une conférence ou un projet. Si votre demande ne rentre dans aucune de ces cases, écrivez quand même.
 
 Le lien ne s'ouvre pas ? Cherchez @alexandre.cormeraie dans WhatsApp.
+
+
+---
+
+Source: https://connectedmate.com/fr/agence-developpement-ia/
+
+Agence IA · 07
+
+## Agence de développement IA, un seul TJM
+
+Connected Mate conçoit et développe votre application avec des agents IA. Alexandre Cormeraie tient le design et le développement, pour un seul tarif journalier. Il fait le même travail tous les jours dans un grand groupe.
+
+[Parler de votre projet](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20J'ai%20un%20projet%20d'application%20%C3%A0%20d%C3%A9velopper%20avec%20l'IA.) Voir nos applications ↓
+
+#### Qui
+
+Une personne : design et développement
+
+#### Tarif
+
+Un seul TJM, sur devis
+
+#### Vous obtenez
+
+Une app web, iPhone ou Mac
+
+#### Où
+
+Paris
+
+### Ce que nous construisons
+
+Des logiciels sur mesure, dessinés et codés au même endroit. Tout ce qui suit, nous l'avons déjà fait pour nous ou nous le proposons déjà.
+
+#### Un MVP ou un prototype qui marche
+
+Une première version que l'on peut vraiment utiliser, avec de vrais écrans et de vraies données, pour décider de la suite sur du concret.
+
+#### Des apps web, iPhone et Mac
+
+Dessinées et codées ensemble, jusqu'aux états vides, aux erreurs et aux petites animations.
+
+#### Des assistants et des connecteurs
+
+Un assistant branché sur vos documents, ou un connecteur MCP, la prise qui permet à une IA d'utiliser vos outils.
+
+#### Un design system en code
+
+Vos composants passent de Figma au code, prêts pour Claude Code, Cursor ou Codex. Vos équipes continuent sans nous.
+
+### Développeur et designer, la même personne
+
+D'habitude, un designer dessine, un développeur refait, et vous payez deux tarifs journaliers. Entre les deux, il y a les réunions, les allers-retours, et un résultat qui ne ressemble plus tout à fait à la maquette.
+
+Chez nous, la personne qui dessine l'écran est celle qui le livre. Alexandre décide, des agents IA écrivent le code, il corrige directement sur l'application qui tourne. C'est de là que vient la vitesse : personne n'attend personne.
+
+### Nos applications sont publiques
+
+Une agence se juge sur ce qu'elle livre. Voici six produits publiés sous notre nom. Vous pouvez les ouvrir, et lire le code de ceux qui sont open source.
+
+iOS · Apple Watch
+
+#### NoteTaker AI
+
+Enregistre, transcrit et analyse vos conversations. 100 % privé.
+
+macOS
+
+#### Better Dictate
+
+Dictée vocale native pour Mac, propulsée par Whisper. Transcription privée, précise et ultra-rapide — 100 % hors ligne.
+
+iOS
+
+#### Dys Keyboard
+
+Le clavier qu'on aurait tous dû avoir. Touches plus grandes, code couleur qui guide l'œil et soulage la mémoire.
+
+MCP · macOS
+
+#### SpecDrive
+
+Le développement piloté par la spec, mais imposé : specs, scénarios, tâches à preuve et revue indépendante.
+
+Web · iOS
+
+#### Annotate Kit
+
+On pointe le pixel, l'agent reçoit le changement. Une idée, deux produits : le web et iOS.
+
+Web
+
+#### Vitrine
+
+Une capture d'écran déposée devient un visuel prêt à publier, au bon format pour X, LinkedIn, Instagram ou Product Hunt, sans rien quitter du navigateur.
+
+[Toutes nos apps](https://connectedmate.com/fr/apps/)
+
+### Qui fait le travail
+
+Alexandre Cormeraie, co-fondateur de Connected Mate. Il est aussi Responsable IA & Innovation chez TGV Europe (SNCF Voyageurs). Là-bas, avec son équipe, il fait créer des applications internes par des salariés qui ne codent pas : 38 à 40 en six mois, selon Alliancy.
+
+Dans une journée, il travaille avec 20 à plus de 100 agents IA. Il sait donc ce qui casse quand on passe d'une démo à des dizaines d'applications : la sécurité, la validation, la facture de tokens.
+
+Une précision : la SNCF est son employeur, pas un client de Connected Mate.
+
+[Qui nous sommes](https://connectedmate.com/fr/a-propos/) [LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
+
+#### Ce qu'on en dit, ce qu'il en écrit
+
+Alliancy · 17 décembre 2026
+
+#### Chez SNCF, l'IA ouvre la création logicielle aux non-développeurs
+
+Le programme mené chez TGV : qui décrit, ce que font les agents, qui valide.
+
+La Revue du Digital · 24 novembre 2026
+
+#### SNCF : l'IA va-t-elle bouleverser la manière de disposer des bons logiciels ?
+
+Les applications créées en interne à la SNCF, et les tokens dépensés pour y arriver.
+
+IT for Business · 18 décembre 2025
+
+#### SNCF Voyageurs : comment TGV a fait de l'IA générative un accélérateur d'innovation
+
+Un besoin apparaît, l'équipe code un MVP et le montre aux métiers.
+
+cormeraie.fr
+
+#### Comment je manage 100 agents IA
+
+Son organisation au quotidien, et ce qu'il n'a pas encore réglé.
+
+cormeraie.fr
+
+#### Chez TGV, ceux qui ne codent pas créent leurs applications
+
+La méthode du programme Citizen Creators, racontée de l'intérieur.
+
+cormeraie.fr
+
+#### Le vibe coding n'était qu'un début
+
+Pourquoi le vibe coding seul ne tient pas en entreprise, et ce qu'il faut autour.
+
+### Comment se passe un projet
+
+Quatre étapes. Nous chiffrons après le cadrage, une fois que nous savons ce qu'il faut construire.
+
+#### Cadrage
+
+Nous partons de votre besoin, de votre marque et de vos contraintes : RGPD, système d'information, intégration. Nous fixons le périmètre, puis nous chiffrons.
+
+#### Spécification
+
+Avant de coder, nous écrivons ce que l'application doit faire, cas limites compris. C'est ce texte qui guide les agents, avec SpecDrive, notre propre outil.
+
+#### Construction
+
+Les agents codent, Alexandre dirige et corrige. Vous testez dans un environnement de recette et vous faites vos retours sur l'application elle-même, pas sur une maquette.
+
+#### Mise en production
+
+Vraies données, sécurité, tests, puis lancement. Le code est documenté pour que vos développeurs puissent le reprendre. Si vous préférez que nous assurions la maintenance, nous en parlons au cadrage.
+
+### L'IA coûte de l'argent, autant en parler
+
+Un modèle d'IA se paie à l'usage, en tokens : ce qu'il lit et ce qu'il écrit. Un projet a donc deux factures de tokens. La première sert à construire l'application. La seconde arrive chaque mois si votre application appelle elle-même un modèle, et elle monte avec le nombre d'utilisateurs.
+
+Nous posons les deux questions au cadrage : quel modèle pour quelle tâche, et qui paie quoi. Parfois, la bonne réponse est de ne pas payer de tokens du tout : NoteTaker AI et Better Dictate font tourner leur IA sur l'appareil.
+
+Les modèles changent aussi très vite. Celui qu'on choisit aujourd'hui sera peut-être remplacé dans quelques mois, et mieux vaut prévoir de pouvoir en changer.
+
+### Quand il ne faut pas nous choisir
+
+Nous préférons vous le dire avant le premier appel.
+
+#### Il vous faut une équipe nombreuse
+
+Vous cherchez dix personnes à plein temps pendant un an, ou une astreinte jour et nuit. Nous sommes une petite structure : prenez une grande agence.
+
+#### Un outil déjà prêt suffit
+
+Génération d'images, GPT d'entreprise, coaching : nos services en marque blanche partent d'outils qui tournent, et coûtent bien moins qu'un développement sur mesure.
+
+#### Vous voulez que vos équipes sachent le faire
+
+Alors ne nous confiez pas le projet, formez-les. Vibe Designing apprend aux designers à construire avec des agents, en quatre jours.
+
+#### Il vous faut une démo pour une réunion
+
+Si personne ne doit s'en servir ensuite, vous n'avez pas besoin de nous. Un outil de vibe coding et un après-midi peuvent suffire.
+
+### Questions fréquentes
+
+#### Connected Mate est-elle une agence d'IA générative à Paris ?
+
+Oui. Connected Mate SAS est une société indépendante installée à Paris, fondée en 2024 par Alexandre Cormeraie et PPC, dont le podcast existe depuis 2018. Nous développons des applications avec l'IA générative, sur mesure ou en marque blanche, nous formons des designers et nous donnons des keynotes.
+
+#### Peut-on avoir un développeur et un designer pour le même TJM ?
+
+Oui, c'est notre façon de travailler. Alexandre Cormeraie prend en charge le design et le développement : vous payez un seul tarif journalier, pas deux. Le montant est donné sur devis, après le cadrage.
+
+#### Alexandre est-il vraiment développeur ?
+
+Pas au sens classique, et il le dit lui-même : il n'écrit pas le code à la main. Il décrit ce qu'il faut, des agents de code l'écrivent, il vérifie, corrige et recommence. Les applications présentées sur cette page ont été développées ainsi.
+
+#### Êtes-vous une agence de vibe coding ?
+
+Si vibe coding veut dire construire avec des agents IA, oui. Mais générer du code ne suffit pas pour une entreprise. Nous écrivons d'abord une spécification, nous testons, et la sécurité est vérifiée avant la mise en production.
+
+#### Pouvez-vous créer un MVP avec l'IA ?
+
+Oui, c'est un bon premier projet : un périmètre court, une vraie application entre les mains de vos utilisateurs, et une décision à prendre ensuite. Nous donnons un calendrier après le cadrage, quand nous connaissons le périmètre.
+
+#### Combien coûte un projet, et qui paie les tokens ?
+
+Le projet est facturé au tarif journalier, sur devis. Les tokens, eux, dépendent des modèles choisis et de l'usage : nous abordons ce coût au cadrage, pour la construction comme pour la vie de l'application, et nous décidons ensemble qui le prend en charge.
+
+#### Nos développeurs pourront-ils reprendre le code ?
+
+Oui, c'est prévu dès le départ. Le code est organisé en composants et documenté, pour que vos développeurs branchent leurs données et continuent au lieu de tout refaire.
+
+#### La SNCF est-elle un client de Connected Mate ?
+
+Non. Alexandre Cormeraie est salarié de SNCF Voyageurs, où il est Responsable IA & Innovation de TGV Europe. Nous en parlons parce que c'est là qu'il pratique l'IA à grande échelle, pas comme d'une référence client.
+
+On en parle ?
+
+### Dites-nous ce que vous avez en tête.
+
+WhatsApp pour aller vite, e-mail si vous préférez écrire long. Dans les deux cas, c'est nous qui répondons.
+
+[Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20J'ai%20un%20projet%20d'application%20%C3%A0%20d%C3%A9velopper%20avec%20l'IA.) [ou par e-mail](mailto:alex.connectedmate@gmail.com?subject=Connected%20Mate%20%E2%80%94%20Projet%20de%20d%C3%A9veloppement%20IA)
+
+réponse sous 24 h.

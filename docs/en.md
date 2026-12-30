@@ -10,7 +10,7 @@ Connected Mate
 
 not slides — shipped work.
 
-We train the teams, we build the tools, and we tell what AI really changes — on stage and on the microphone, since 2018.
+We train the teams, we build the tools, and we tell what AI really changes, on stage and in a podcast launched in 2018.
 
 Because a demo changes nothing: what counts is what still runs on Monday morning.
 
@@ -21,6 +21,12 @@ Contents
 ## What we do.
 
 start here
+
+AI agency
+
+### AI development agency, one day rate
+
+One person for design and development, on the same day rate. We build custom applications with AI agents, and we publish our own.
 
 Training
 
@@ -38,13 +44,13 @@ AI keynotes
 
 ### AI conferences and keynotes
 
-Five interactive keynotes on AI, work, agentic management, knowledge transfer and AI strategy.
+Alexandre Cormeraie and PPC on stage. Five interactive keynotes on AI, work, agentic management, knowledge transfer and AI strategy.
 
 Podcast
 
 ### The Connected Mate podcast
 
-Conversations with the brightest minds in tech, innovation and business. More than 1,000 episodes since 2018, in audio and on YouTube.
+Guests, debates and sometimes an AI at the microphone, on tech, innovation and business. More than 1,000 episodes since 2018, in audio and on YouTube.
 
 [And the applications we publish](https://connectedmate.com/en/apps/)
 
@@ -92,7 +98,7 @@ Podcast
 
 ## The latest episodes.
 
-Conversations with the brightest minds in tech, innovation and business. More than 1,000 episodes since 2018, in audio and on YouTube.
+Guests, debates and sometimes an AI at the microphone, on tech, innovation and business. More than 1,000 episodes since 2018, in audio and on YouTube.
 
 on the microphone since 2018.
 

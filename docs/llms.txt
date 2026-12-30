@@ -1,14 +1,14 @@
 # Connected Mate
 
-> Connected Mate: vibe coding training for designers, white-label AI services, AI keynotes, a tech podcast since 2018 and open-source apps.
+> Connected Mate, an AI development agency in Paris: custom apps, white-label AI services, vibe coding training, AI keynotes and a tech podcast.
 >
-> Connected Mate : formation vibe coding pour designers, services IA en marque blanche, keynotes IA, podcast tech depuis 2018 et apps open source.
+> Connected Mate, agence de développement IA à Paris : apps sur mesure, services IA en marque blanche, formation vibe coding, keynotes IA, podcast tech.
 
 Official site: https://connectedmate.com — in French (https://connectedmate.com/fr) and in English (https://connectedmate.com/en). Every page below also exists as Markdown: its address without the final slash, followed by `.md` (https://connectedmate.com/en/keynotes.md); the full text of the site is at https://connectedmate.com/llms-full.txt.
 
 ## Pages — English
 
-- [Connected Mate — Applied AI, in production.](https://connectedmate.com/en/): Connected Mate: vibe coding training for designers, white-label AI services, AI keynotes, a tech podcast since 2018 and open-source apps.
+- [Connected Mate — Applied AI, in production.](https://connectedmate.com/en/): Connected Mate, an AI development agency in Paris: custom apps, white-label AI services, vibe coding training, AI keynotes and a tech podcast.
 - [Our apps.](https://connectedmate.com/en/apps/): Our Mac and iOS apps (voice dictation, dyslexia keyboard, note-taking) and our open-source tools for coding agents: MCP servers, Annotate Kit, SpecDrive.
 - [Vibe Designing: become a Vibe Designer](https://connectedmate.com/en/training/): A 4-day vibe coding course for designers: from spec to coded interface with AI agents. You ship a web SaaS and a mobile app, solo or as a team.
 - [White-label AI services](https://connectedmate.com/en/services/): Four turnkey white-label AI services under your brand: visual generation, a company GPT, conversational coaching, a design system as coded components.
@@ -16,6 +16,7 @@ Official site: https://connectedmate.com — in French (https://connectedmate.co
 - [The Connected Mate podcast](https://connectedmate.com/en/podcast/): The Connected Mate tech and innovation podcast: 1,000+ episodes since 2018 on generative and agentic AI, entrepreneurship and the future of work.
 - [Who is behind Connected Mate](https://connectedmate.com/en/about/): Connected Mate SAS, in Paris: two co-founders, Alexandre Cormeraie and PPC, a training, services, talks, a podcast and apps that collect nothing.
 - [Let's talk](https://connectedmate.com/en/contact/): Contact Connected Mate about a training, a partnership, a talk or an AI project: WhatsApp first, e-mail second. Alexandre is the one who answers.
+- [AI development agency, one day rate](https://connectedmate.com/en/ai-development-agency/): Generative AI agency in Paris: one person designs and develops, on a single day rate. Custom web, iPhone and Mac apps, built with AI agents.
 
 ## Apps — English
 
@@ -35,14 +36,15 @@ Official site: https://connectedmate.com — in French (https://connectedmate.co
 
 ## Pages — Français
 
-- [Connected Mate — L'IA appliquée, en production.](https://connectedmate.com/fr/): Connected Mate : formation vibe coding pour designers, services IA en marque blanche, keynotes IA, podcast tech depuis 2018 et apps open source.
+- [Connected Mate — L'IA appliquée, en production.](https://connectedmate.com/fr/): Connected Mate, agence de développement IA à Paris : apps sur mesure, services IA en marque blanche, formation vibe coding, keynotes IA, podcast tech.
 - [Nos apps.](https://connectedmate.com/fr/apps/): Nos apps Mac et iOS (dictée vocale, clavier dys, prise de notes) et nos outils open source pour agents de code : serveurs MCP, Annotate Kit, SpecDrive.
 - [Vibe Designing : devenez Vibe Designer](https://connectedmate.com/fr/formations/): Formation vibe coding pour designers, en 4 jours : de la spec à l'interface codée avec des agents IA. Un SaaS web et une app mobile livrés, seul ou en groupe.
 - [Des services IA en marque blanche](https://connectedmate.com/fr/services/): Services IA en marque blanche, clés en main : génération visuelle, GPT d'entreprise, coaching conversationnel et design system en composants codés.
 - [Conférences et keynotes IA](https://connectedmate.com/fr/keynotes/): Keynote IA et conférence IA pour vos événements : cinq conférences interactives par deux conférenciers et speakers IA, Alexandre Cormeraie et PPC.
 - [Le podcast Connected Mate](https://connectedmate.com/fr/podcast/): Le podcast tech et innovation Connected Mate : plus de 1 000 épisodes depuis 2018 sur l'IA générative et agentique, l'entrepreneuriat et le futur du travail.
-- [Qui est derrière Connected Mate](https://connectedmate.com/fr/a-propos/): Connected Mate SAS, à Paris : deux co-fondateurs, Alexandre Cormeraie et PPC. Formation, services, conférences, podcast et applications qui ne collectent rien.
+- [Qui est derrière Connected Mate](https://connectedmate.com/fr/a-propos/): Connected Mate SAS, à Paris : deux co-fondateurs, Alexandre Cormeraie et PPC. Agence de développement IA, formation, services, conférences, podcast et apps.
 - [Parlons-en](https://connectedmate.com/fr/contact/): Contacter Connected Mate pour une formation, un partenariat, une conférence ou un projet IA : WhatsApp d'abord, e-mail ensuite. C'est Alexandre qui répond.
+- [Agence de développement IA, un seul TJM](https://connectedmate.com/fr/agence-developpement-ia/): Agence IA générative à Paris : design et développement par une seule personne, au même TJM. Apps web, iPhone et Mac sur mesure, construites avec des agents IA.
 
 ## Applications — Français
 

@@ -12,13 +12,13 @@ Connected Mate is an independent company based in Paris. Two people carry it: on
 
 ## The company
 
-Connected Mate was born in 2018 with the podcast. The company, Connected Mate SAS, is an independent, bootstrapped SAS based in Paris. It was founded by Alexandre Cormeraie and PPC (Pierre-Philippe Cormeraie).
+Connected Mate was born in 2018 with the podcast. The company, Connected Mate SAS, dates from 2024. It is an independent, bootstrapped SAS based in Paris. It was founded by Alexandre Cormeraie and PPC (Pierre-Philippe Cormeraie).
 
 Four activities, each feeding the others.
 
 And, alongside, apps: NoteTaker AI, Pock, Better Dictate, Dys Keyboard. Native to Apple, built through vibe creation, and all resting on the same principle.
 
-These activities are not four separate trades. The training passes on what Alexandre practices in production. The services deploy at your place the tools we use ourselves. The talks recount what we have seen work, and the podcast goes looking for the people doing it elsewhere.
+These activities are not four separate trades. The training passes on what Alexandre practices in production. The services deploy the tools we use ourselves in your company. The talks recount what we have seen work, and the podcast goes looking for the people doing it elsewhere.
 
 What we do
 
@@ -38,7 +38,7 @@ Keynotes and sessions on AI, digital transformation, innovation, privacy and the
 
 ### The podcast
 
-More than 1,000 episodes of conversations with the brightest minds in tech, innovation and business.
+More than 1,000 episodes of conversations and debates on tech, innovation and business.
 
 The founders
 
@@ -48,7 +48,7 @@ The founders
 
 Responsable IA & Innovation, TGV Europe (SNCF Voyageurs)
 
-Head of AI & Innovation at TGV Europe, SNCF Voyageurs. He leads the AI and innovation strategy there: the first voice-based TGV booking with OpenAI in 2023, the first speech-to-speech AI for agent support, the first railway app on Apple Vision Pro. Winner of the Spark Spin Off prize at the France Corporate Innovation Awards 2026.
+Head of AI & Innovation at TGV Europe, SNCF Voyageurs. With his team, he builds AI tools for business staff there: first tests of buying TGV tickets by voice with OpenAI in 2023, a voice assistant for the phone support teams, the TGV INOUI app on Apple Vision Pro. Joint winner, with Damien Wattez, of the Spark Spin-off prize at the France Corporate Innovation Awards 2026. His full background is on [his personal page](https://cormeraie.fr/en/alexandre-cormeraie/).
 
 Faculty speaker at CEDEP since 2023, speaker at INSEAD in executive programmes. He trains designers in Vibe Designing, and builds the Connected Mate apps through vibe creation. Volunteer firefighter in Fontainebleau since 2018.
 
@@ -78,9 +78,9 @@ IMD Lyon 2026
 
 ## Privacy first
 
-Privacy is not an option, it is the architecture. Our apps collect no data and send nothing to a third-party server: all the computation runs on the user's device. Apple Silicon, Apple Intelligence, Whisper running locally: the new generation of AI runs on the device, and we are betting entirely on it.
+Privacy is not an option, it is the architecture. NoteTaker AI and Better Dictate run their AI on your device. Our coding-agent tools sometimes use an outside service: each page says what leaves your machine. Apple Silicon, Apple Intelligence, Whisper running locally: the new generation of AI runs on the device, and we are betting entirely on it.
 
-It is also what makes us credible when we talk about it on stage or deploy a service at your place: we build tools that augment people without collecting their data, and we build them for ourselves first.
+It is also what makes us credible when we talk about it on stage or deploy a service in your company: we build tools that augment people without collecting their data, and we build them for ourselves first.
 
 Made in France, no fundraising.
 
@@ -88,11 +88,11 @@ Four principles guide every decision.
 
 ### Privacy first
 
-No data sent to a third-party server.
+Each app page says what stays on your machine and what leaves it.
 
 ### On-device
 
-All the computation runs on the user's device.
+NoteTaker AI and Better Dictate run their AI on your device.
 
 ### Bootstrapped
 

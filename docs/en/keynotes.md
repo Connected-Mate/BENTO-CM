@@ -8,41 +8,21 @@ Keynotes · 03
 
 # AI conferences and keynotes
 
-We speak at conferences, trade shows and corporate events. Two complementary voices: one builds with AI in production, the other guides organizations through change. Here are five interactive keynotes, adapted to your audience and context.
+You invite a person first. Alexandre Cormeraie builds with AI and puts it into production. PPC writes for executives and hosts full-day events. Here is who they are, where they have spoken, and five interactive keynotes to adapt to your audience.
 
 [Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20am%20looking%20for%20a%20speaker%20for%20a%20conference.)
 
-## AI keynotes, from people who build with it every day.
-
-Nothing more. That is the whole idea.
-
-AI is not a subject like any other: it changes every few months. To talk about it well, you need your hands in it. That is what we offer at Connected Mate, Alexandre Cormeraie and PPC (Pierre-Philippe Cormeraie): two people who build with AI for companies, and who take the time to come and talk to you about it.
-
-01
-
-### AI changes every few months
-
-Four years ago, ChatGPT could not tell you the weather. Two years ago, it still struggled. Without daily practice, you soon describe an AI that no longer exists.
-
-02
-
-### Hands in it, every day
-
-We build with AI for companies, day in, day out. On stage, we talk about what we do, not what we have read.
-
-03
-
-### We break the usual formats
-
-No recited lecture. An AI keynote happens with the room: we show, we try, we talk. That is why we step outside the usual formats.
-
 ## Who speaks
 
-Two speakers, two angles.
+Two speakers, two angles. One builds, the other works with executives. Under each portrait, the stages they have been on, with the date and the source.
 
 ### Alexandre Cormeraie
 
-**Alexandre Cormeraie**, co-founder of Connected Mate, is Head of AI & Innovation at TGV Europe, SNCF Voyageurs. There he led the first voice-based TGV booking with OpenAI, the first speech-to-speech AI for agent support, the first railway app on Apple Vision Pro, and he won the Spark Spin Off prize at the France Corporate Innovation Awards 2026. He has been a faculty speaker at CEDEP since 2023, and speaks at INSEAD in executive programmes, notably for Nexus Automotive International. On stage, he talks about what he does: AI applied to real products, in production, privacy-first apps, entrepreneurship, and what happens to digital jobs when non-technical people start creating software. His conviction fits in one line: technology in the service of people, accessible and respectful of privacy.
+**Alexandre Cormeraie**, co-founder of Connected Mate, is Head of AI & Innovation at TGV Europe, SNCF Voyageurs. On stage, he shows what he does. At TGV, employees who don't code build their own apps with coding agents: 38 to 40 apps in six months, according to [Alliancy](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a) in December 2026. He himself works with [20 to more than 100 AI agents](https://cormeraie.fr/en/posts/how-to-manage-ai-agents/) in a day.
+
+He also led the first tests of buying TGV tickets by voice with OpenAI, from December 2023, and the TGV INOUI app on Apple Vision Pro. He is joint winner, with Damien Wattez, of the Spark Spin-off prize at the [France Corporate Innovation Awards 2026](https://community.ima-dt.org/france-corporate-innovation-awards-202).
+
+He has been a faculty speaker at CEDEP since 2023, and speaks at INSEAD in executive programmes, notably for Nexus Automotive International. He speaks in English and in French, about AI applied to real products, privacy-first apps, entrepreneurship, and what happens to digital jobs when non-technical people create software. His conviction: technology in the service of people, accessible and respectful of privacy.
 
 [LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
 
@@ -54,13 +34,123 @@ GO Summit 2026
 
 Shanghai 2026
 
+#### Where he has spoken
+
+1 December 2026
+
+[FOST trade show](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a), Paris
+
+Vibe Creators: employees who don’t code build their own apps
+
+1 December 2026
+
+[GenerationAI](https://paris.generationaiconf.com/program), Paris
+
+“The first real Vibe coding Platform inside a corporate?”, with Damien Wattez
+
+October 2026
+
+[ESSEC Business School](https://www.linkedin.com/posts/alex-cormeraie_de-la-strat%C3%A9gie-%C3%A0-la-factory-comment-nous-activity-7515645366831214592-U5pu)
+
+Building 100% of our software with AI, with Damien Wattez
+
+21 September 2026
+
+[GO Summit](https://cormeraie.fr/en/posts/talks-vibe-coding-enterprise-ai/), Shanghai
+
+AI keynote
+
+25 June 2026
+
+[Cursor Meetup Paris, with Claude](https://luma.com/cursor-rc37), Ground Control, Paris
+
+One of the hosts of the evening, held by SNCF Voyageurs
+
+December 2025
+
+[FOST trade show, IT for Business stage](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+
+How TGV made generative AI an innovation accelerator, with Damien Wattez
+
+Since November 2023
+
+[CEDEP](https://cormeraie.fr/en/posts/talks-vibe-coding-enterprise-ai/), Fontainebleau
+
+AI training and workshops for L’Oréal, Renault, Safran, Nexus and Danske Bank
+
 ### Pierre-Philippe Cormeraie
 
-**PPC**, Pierre-Philippe Cormeraie, co-founder, is editor-in-chief of the newsletter « #UpToDate », followed by more than 5,000 decision-makers. Author of « Réinventez votre entreprise à l'ère de l'IA », published in 2025 with a foreword by Serge Papin, he is also a recognized speaker. He addresses digital leadership, innovation and technological disruption, in France and internationally, for executives and managers. He also hosts events as master of ceremonies.
+**PPC**, Pierre-Philippe Cormeraie, co-founder, is a speaker, an author and a master of ceremonies. In 2026 he held that role at both editions of Intelligence Marketing Day, in Rennes then in Lyon: opening the day, getting the guests to debate, closing with the room. In Lyon, the author April Dunford was on the programme alongside him.
+
+He is editor-in-chief of the weekly newsletter [« #UpToDate »](https://bonjourppc.substack.com), devoted to generative AI and followed by more than 5,000 decision-makers. He wrote « Réinventez votre entreprise à l'ère de l'IA », published in 2025 with a foreword by Serge Papin. It is his [third book](https://www.conseilsmarketing.com/chatbot-et-callbot/reinventez-votre-entreprise-a-lere-de-lia-interview-avec-ppc/), written for decision-makers rather than technicians.
+
+He addresses digital leadership, innovation and technological disruption, in France and internationally, for executives and managers.
 
 [LinkedIn](https://www.linkedin.com/in/bonjourppc/)
 
 IMD Lyon 2026
+
+#### Where he has spoken
+
+24 November 2026
+
+[Intelligence Marketing Day, 11th edition](https://www.intelligencemarketingday.fr/programme-imd-lyon/), Palais de la Bourse, Lyon
+
+Master of ceremonies. He opens and closes the day, and hosts the main debate on marketing jobs and AI, with Axelle Arquié and Laurent Pavillon
+
+17 September 2026
+
+[Le Meilleur du Podcast](https://www.lemeilleurdupodcast.ch/wp-content/uploads/sites/9/2026/09/dossier-le-meilleur-du-podcast-2026-fr.pdf), La Datcha, Lausanne
+
+“Podcast et IA, quel futur pour ce média ?” (podcasts and AI: what future?), by video
+
+16 June 2026
+
+[Intelligence Marketing Day, 10th edition](https://www.intelligencemarketingday.fr/blog/intelligence-marketing-day/vous-connaissez-le-grand-debrief-de-lintelligence-marketing-day-le-condense-a-ne-pas-manquer/), Couvent des Jacobins, Rennes
+
+Master of ceremonies, and host of the closing “Grand Debrief”
+
+February 2026
+
+[Paris Radio Show](https://podcast.ausha.co/connectedmate/paris-radio-show-2026-et-si-l-ia-faisait-taire-la-radio), Paris
+
+Debate on radio in the age of AI, with Radio France and NRJ Global among others, recorded in public
+
+6 November 2025
+
+[IA Générative et agentique, season 5 (IMA)](https://community.ima-dt.org/ia-gen-5eme-edition/sessions)
+
+Building AI agents with the employees of Groupe BPCE, with Jean-Baptiste Gomond
+
+28 January 2020
+
+[Inbound Marketing France, now Intelligence Marketing Day](https://www.intelligencemarketingday.fr/blog/evenement/responsables-marketing-les-3-bonnes-raisons-de-venir-a-imf20/), Rennes
+
+Master of ceremonies
+
+## AI keynotes, from people who build with it every day.
+
+Nothing more. That is the whole idea.
+
+AI is not a subject like any other: it changes every few months. To talk about it well, you need your hands in it. That is what we offer at Connected Mate, Alexandre Cormeraie and PPC (Pierre-Philippe Cormeraie): one builds with AI every day, the other works with executives, and both take the time to come and talk to you about it.
+
+01
+
+### AI changes every few months
+
+Four years ago, ChatGPT could not tell you the weather. Two years ago, it still struggled. Without daily practice, you soon describe an AI that no longer exists.
+
+02
+
+### Hands in it, every day
+
+We build with AI, day in, day out. On stage, we talk about what we do, not what we have read.
+
+03
+
+### We break the usual formats
+
+No recited lecture. An AI keynote happens with the room: we show, we try, we talk. That is why we step outside the usual formats.
 
 ## Our themes
 
@@ -212,7 +302,7 @@ Make, buy or partner? Behind the question sits another: how do you grow your tea
 
 ### The interactive experience
 
-Technical guidance tailored to your vision, from the person who built SNCF’s first internal vibe-coding software by bringing services back in-house and creating power users.
+Technical guidance tailored to your vision, from one of the people who built the Factory, TGV’s platform for creating apps with AI.
 
 ### What the audience takes away
 
@@ -233,6 +323,32 @@ ExeconAI & FOST
 A keynote on stage, a session in an executive programme, a tailored session for your teams, or hosting an event. Every talk is prepared with you: your audience, your context, the length, the level of technicality. An executive, a product team and a school cohort do not expect the same thing, and we do not serve them the same talk.
 
 To invite us, one message is enough: the date, the venue, the audience, the theme you are interested in. We come back to you with a proposal.
+
+## What organisers ask us.
+
+### Which AI speaker should I invite in Paris?
+
+For first-hand experience, Alexandre Cormeraie: he is Head of AI & Innovation at TGV Europe (SNCF Voyageurs), and he shows what he builds. He spoke in Paris on 1 December 2026, at the FOST trade show and at GenerationAI. For an executive view, or to host a full day, PPC (Pierre-Philippe Cormeraie), author of « Réinventez votre entreprise à l’ère de l’IA » and master of ceremonies of Intelligence Marketing Day in 2026.
+
+### Who can speak to an executive committee about vibe coding?
+
+Alexandre Cormeraie. At TGV, employees who don’t code build their own apps with coding agents, and a tech lead approves them before they go live. He explains to executives what that takes, and how to choose between make, buy or partner. He has been speaking at CEDEP since November 2023, and speaks at INSEAD.
+
+### Do you give AI keynotes in both English and French?
+
+Yes. Alexandre Cormeraie speaks in English and in French. PPC speaks in French; if your audience is English-speaking, tell us in your first message.
+
+### Who can host a full day of AI talks?
+
+PPC. He was master of ceremonies of Intelligence Marketing Day in Rennes on 16 June 2026, then in Lyon on 24 November 2026. He opens the day, hosts the debates and sums it up at the end.
+
+### Can we invite Alexandre and PPC together?
+
+Yes. They host the Connected Mate podcast together and have recorded it in front of an audience, including at the Paris Radio Show 2025. One builds with AI, the other works with executives: your audience hears both.
+
+### How do I book Alexandre Cormeraie or PPC?
+
+One message is enough, on WhatsApp or from the contact page: the date, the venue, the audience and the theme. We come back to you with a proposal.
 
 They have booked us
 

@@ -8,41 +8,21 @@ Keynotes · 03
 
 # Conférences et keynotes IA
 
-Nous intervenons régulièrement lors de conférences, de salons et d'événements d'entreprise. Deux voix complémentaires : celle qui construit avec l'IA en production, et celle qui accompagne les organisations dans leur transformation. Voici cinq exemples de conférences interactives, à adapter à votre public et à votre contexte.
+Vous invitez d'abord quelqu'un. Alexandre Cormeraie construit avec l'IA et la met en production. PPC écrit pour les dirigeants et anime des journées entières. Voici qui ils sont, où ils ont parlé, et cinq exemples de conférences interactives à adapter à votre public.
 
 [Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20cherche%20un%20intervenant%20pour%20une%20conf%C3%A9rence.)
 
-## Une keynote IA, par des gens qui en font tous les jours.
-
-Rien de plus. C’est toute l’idée.
-
-L'IA n'est pas un sujet comme les autres : elle change en quelques mois. Pour en parler juste, il faut avoir les mains dedans. C'est ce que nous proposons chez Connected Mate, Alexandre Cormeraie et PPC (Pierre-Philippe Cormeraie) : deux personnes qui construisent avec l'IA pour des entreprises, et qui prennent le temps de venir vous en parler.
-
-01
-
-### L’IA change en quelques mois
-
-Il y a quatre ans, ChatGPT ne savait pas vous donner la météo. Il y a deux ans, il peinait encore. Sans pratique quotidienne, on raconte vite une IA qui n’existe plus.
-
-02
-
-### Les mains dedans, tous les jours
-
-Nous construisons avec l’IA pour des entreprises, au quotidien. Sur scène, nous parlons de ce que nous faisons, pas de ce que nous avons lu.
-
-03
-
-### On casse les formats
-
-Pas de cours récité. Une conférence IA se vit avec la salle : on montre, on essaie, on échange. C’est pour cela que nous sortons des formats habituels.
-
 ## Qui parle
 
-Deux speakers, deux angles.
+Deux speakers, deux angles. L'un construit, l'autre accompagne les dirigeants. Sous chaque portrait, les scènes où ils sont passés, avec la date et la source.
 
 ### Alexandre Cormeraie
 
-**Alexandre Cormeraie**, co-fondateur de Connected Mate, est Responsable IA & Innovation chez TGV Europe, SNCF Voyageurs. Il y a mené la première réservation TGV à la voix avec OpenAI, la première IA speech-to-speech de support agent, la première application ferroviaire sur Apple Vision Pro, et il est lauréat du prix Spark Spin Off aux France Corporate Innovation Awards 2026. Il intervient depuis 2023 au CEDEP comme faculty speaker, et à l'INSEAD auprès de programmes exécutifs, notamment pour Nexus Automotive International. Sur scène, il parle de ce qu'il fait : l'IA appliquée à des produits réels, en production, les applications privacy-first, l'entrepreneuriat, et ce que deviennent les métiers du numérique quand des profils non techniques se mettent à créer du logiciel. Sa conviction tient en une ligne : une technologie au service de l'humain, accessible et respectueuse de la vie privée.
+**Alexandre Cormeraie**, co-fondateur de Connected Mate, est Responsable IA & Innovation chez TGV Europe, SNCF Voyageurs. Sur scène, il montre ce qu'il fait. Chez TGV, des salariés qui ne codent pas créent leurs applications avec des agents de code : 38 à 40 applications en six mois, selon [Alliancy](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a) en décembre 2026. Lui-même travaille avec [20 à plus de 100 agents IA](https://cormeraie.fr/fr/posts/comment-manager-des-agents-ia/) dans une journée.
+
+Il a aussi mené les premiers tests d'achat de billets TGV à la voix avec OpenAI, dès décembre 2023, et l'application TGV INOUI sur Apple Vision Pro. Il est co-lauréat, avec Damien Wattez, du prix Spark Spin-off aux [France Corporate Innovation Awards 2026](https://community.ima-dt.org/france-corporate-innovation-awards-202).
+
+Il intervient depuis 2023 au CEDEP comme faculty speaker, et à l'INSEAD auprès de programmes exécutifs, notamment pour Nexus Automotive International. Il parle en français et en anglais, d'IA appliquée à des produits réels, d'applications privacy-first, d'entrepreneuriat, et de ce que deviennent les métiers du numérique quand des profils non techniques créent du logiciel. Sa conviction : une technologie au service de l'humain, accessible et respectueuse de la vie privée.
 
 [LinkedIn](https://www.linkedin.com/in/alex-cormeraie/)
 
@@ -54,13 +34,123 @@ GO Summit 2026
 
 Shanghai 2026
 
+#### Où il a parlé
+
+1er décembre 2026
+
+[Salon FOST](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a), Paris
+
+Vibe Creators : des salariés qui ne codent pas créent leurs applications
+
+1er décembre 2026
+
+[GenerationAI](https://paris.generationaiconf.com/program), Paris
+
+« The first real Vibe coding Platform inside a corporate? », avec Damien Wattez
+
+Octobre 2026
+
+[ESSEC Business School](https://www.linkedin.com/posts/alex-cormeraie_de-la-strat%C3%A9gie-%C3%A0-la-factory-comment-nous-activity-7515645366831214592-U5pu)
+
+Développer 100 % de nos logiciels avec l’IA, avec Damien Wattez
+
+21 septembre 2026
+
+[GO Summit](https://cormeraie.fr/fr/posts/conferences-vibe-coding-ia-entreprise/), Shanghai
+
+Keynote IA
+
+25 juin 2026
+
+[Cursor Meetup Paris, avec Claude](https://luma.com/cursor-rc37), Ground Control, Paris
+
+L’un des hôtes de la soirée, accueillie par SNCF Voyageurs
+
+Décembre 2025
+
+[Salon FOST, plateau IT for Business](https://www.itforbusiness.fr/tgv-mvp-ia-mcp-assistant-vocal-9-milliards-tokens-98355)
+
+Comment TGV a fait de l’IA générative un accélérateur d’innovation, avec Damien Wattez
+
+Depuis novembre 2023
+
+[CEDEP](https://cormeraie.fr/fr/posts/conferences-vibe-coding-ia-entreprise/), Fontainebleau
+
+Formations et ateliers IA pour L’Oréal, Renault, Safran, Nexus et Danske Bank
+
 ### Pierre-Philippe Cormeraie
 
-**PPC**, Pierre-Philippe Cormeraie, co-fondateur, est le rédacteur en chef de la newsletter « #UpToDate », suivie par plus de 5 000 décideurs. Auteur de « Réinventez votre entreprise à l'ère de l'IA », paru en 2025 avec une préface de Serge Papin, il est aussi conférencier reconnu. Il intervient sur le leadership digital, l'innovation et la disruption technologique, en France et à l'international, pour des dirigeants et des managers. Il anime aussi des événements comme maître de cérémonie.
+**PPC**, Pierre-Philippe Cormeraie, co-fondateur, est conférencier, auteur et maître de cérémonie. En 2026, il a tenu ce rôle aux deux éditions d'Intelligence Marketing Day, à Rennes puis à Lyon : ouvrir la journée, faire débattre les invités, conclure avec la salle. À Lyon, l'autrice April Dunford était au programme à ses côtés.
+
+Il est le rédacteur en chef de la newsletter hebdomadaire [« #UpToDate »](https://bonjourppc.substack.com), consacrée à l'IA générative et suivie par plus de 5 000 décideurs. Il a écrit « Réinventez votre entreprise à l'ère de l'IA », paru en 2025 avec une préface de Serge Papin. C'est son [troisième livre](https://www.conseilsmarketing.com/chatbot-et-callbot/reinventez-votre-entreprise-a-lere-de-lia-interview-avec-ppc/), et il s'adresse aux décideurs plutôt qu'aux techniciens.
+
+Il intervient sur le leadership digital, l'innovation et la disruption technologique, en France et à l'international, pour des dirigeants et des managers.
 
 [LinkedIn](https://www.linkedin.com/in/bonjourppc/)
 
 IMD Lyon 2026
+
+#### Où il a parlé
+
+24 novembre 2026
+
+[Intelligence Marketing Day, 11e édition](https://www.intelligencemarketingday.fr/programme-imd-lyon/), Palais de la Bourse, Lyon
+
+Maître de cérémonie. Il ouvre et clôt la journée, et anime le grand débat sur le métier de marketeur face à l’IA, avec Axelle Arquié et Laurent Pavillon
+
+17 septembre 2026
+
+[Le Meilleur du Podcast](https://www.lemeilleurdupodcast.ch/wp-content/uploads/sites/9/2026/09/dossier-le-meilleur-du-podcast-2026-fr.pdf), La Datcha, Lausanne
+
+« Podcast et IA, quel futur pour ce média ? », en vidéo
+
+16 juin 2026
+
+[Intelligence Marketing Day, 10e édition](https://www.intelligencemarketingday.fr/blog/intelligence-marketing-day/vous-connaissez-le-grand-debrief-de-lintelligence-marketing-day-le-condense-a-ne-pas-manquer/), Couvent des Jacobins, Rennes
+
+Maître de cérémonie, et animateur du « Grand Debrief » de clôture
+
+Février 2026
+
+[Paris Radio Show](https://podcast.ausha.co/connectedmate/paris-radio-show-2026-et-si-l-ia-faisait-taire-la-radio), Paris
+
+Débat sur la radio à l’ère de l’IA, avec notamment Radio France et NRJ Global, enregistré en public
+
+6 novembre 2025
+
+[IA Générative et agentique, saison 5 (IMA)](https://community.ima-dt.org/ia-gen-5eme-edition/sessions)
+
+Construire des agents IA avec les collaborateurs du Groupe BPCE, avec Jean-Baptiste Gomond
+
+28 janvier 2020
+
+[Inbound Marketing France, devenu Intelligence Marketing Day](https://www.intelligencemarketingday.fr/blog/evenement/responsables-marketing-les-3-bonnes-raisons-de-venir-a-imf20/), Rennes
+
+Maître de cérémonie
+
+## Une keynote IA, par des gens qui en font tous les jours.
+
+Rien de plus. C’est toute l’idée.
+
+L'IA n'est pas un sujet comme les autres : elle change en quelques mois. Pour en parler juste, il faut avoir les mains dedans. C'est ce que nous proposons chez Connected Mate, Alexandre Cormeraie et PPC (Pierre-Philippe Cormeraie) : l'un construit avec l'IA tous les jours, l'autre accompagne les dirigeants, et tous deux prennent le temps de venir vous en parler.
+
+01
+
+### L’IA change en quelques mois
+
+Il y a quatre ans, ChatGPT ne savait pas vous donner la météo. Il y a deux ans, il peinait encore. Sans pratique quotidienne, on raconte vite une IA qui n’existe plus.
+
+02
+
+### Les mains dedans, tous les jours
+
+Nous construisons avec l’IA au quotidien. Sur scène, nous parlons de ce que nous faisons, pas de ce que nous avons lu.
+
+03
+
+### On casse les formats
+
+Pas de cours récité. Une conférence IA se vit avec la salle : on montre, on essaie, on échange. C’est pour cela que nous sortons des formats habituels.
 
 ## Nos thèmes
 
@@ -212,7 +302,7 @@ Faire, acheter ou s’associer ? Derrière la question, une autre : comment fair
 
 ### L’expérience interactive
 
-Un guidage technique adapté à votre vision, par celui qui a construit le premier logiciel de vibe coding interne de la SNCF, en réinternalisant et en créant des power users.
+Un guidage technique adapté à votre vision, par l’un de ceux qui ont construit la Factory, la plateforme de TGV pour créer des applications avec l’IA.
 
 ### Ce que le public emporte
 
@@ -233,6 +323,32 @@ ExeconAI & FOST
 Une keynote sur scène, une intervention dans un programme exécutif, une session sur mesure pour vos équipes, ou l'animation d'un événement. Chaque intervention est préparée avec vous : votre public, votre contexte, la durée, le niveau de technicité. Un dirigeant, une équipe produit et une promotion d'école n'attendent pas la même chose, et nous ne leur servons pas la même conférence.
 
 Pour nous inviter, un message suffit : la date, le lieu, le public, le thème qui vous intéresse. Nous revenons vers vous avec une proposition.
+
+## Ce qu’un organisateur nous demande.
+
+### Quel conférencier IA inviter à Paris ?
+
+Pour un retour de terrain, Alexandre Cormeraie : il est Responsable IA & Innovation chez TGV Europe (SNCF Voyageurs), et il montre ce qu’il construit. Il a parlé à Paris le 1er décembre 2026, au salon FOST et à GenerationAI. Pour un regard de dirigeant ou l’animation d’une journée, PPC (Pierre-Philippe Cormeraie), auteur de « Réinventez votre entreprise à l’ère de l’IA » et maître de cérémonie d’Intelligence Marketing Day en 2026.
+
+### Qui peut parler de vibe coding à un comité de direction ?
+
+Alexandre Cormeraie. Chez TGV, des salariés qui ne codent pas créent leurs applications avec des agents de code, et un tech lead valide avant la mise en production. Il explique aux dirigeants ce que cela demande, et comment choisir entre faire, acheter ou s’associer. Il intervient au CEDEP depuis novembre 2023, et à l’INSEAD.
+
+### Vos conférences IA existent-elles en français et en anglais ?
+
+Oui. Alexandre Cormeraie intervient en français et en anglais. PPC intervient en français; si votre public est anglophone, dites-le-nous dès le premier message.
+
+### Qui peut animer une journée de conférences sur l’IA ?
+
+PPC. Il était maître de cérémonie d’Intelligence Marketing Day à Rennes le 16 juin 2026, puis à Lyon le 24 novembre 2026. Il ouvre la journée, anime les débats et fait la synthèse à la fin.
+
+### Peut-on inviter Alexandre et PPC ensemble ?
+
+Oui. Ils animent ensemble le podcast Connected Mate et l’ont enregistré en public, notamment au Paris Radio Show 2025. L’un construit avec l’IA, l’autre accompagne les dirigeants : le public entend les deux.
+
+### Comment inviter Alexandre Cormeraie ou PPC ?
+
+Un message suffit, sur WhatsApp ou depuis la page contact : la date, le lieu, le public et le thème. Nous revenons vers vous avec une proposition.
 
 Ils nous ont fait confiance
 

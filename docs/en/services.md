@@ -8,7 +8,7 @@ Services · 02
 
 # White-label AI services
 
-No development from scratch, no tinkering. Our tools, your branding: four services deployed under your brand, for your teams or your clients, with a one-time integration fee and predictable maintenance.
+Nothing to develop from scratch here: our tools, your branding. Four services deployed under your brand, for your teams or your clients, with a one-time integration fee and predictable maintenance.
 
 [Message us on WhatsApp](https://wa.me/alexandre.cormeraie?text=Hello%20Alexandre%2C%20I%20am%20coming%20from%20connectedmate.com.%20I%20would%20like%20to%20talk%20about%20your%20white-label%20AI%20services.)
 
@@ -95,6 +95,8 @@ Release to production, training of internal champions, communication kit. Your t
 ### Maintenance
 
 Flat monthly fee: model updates, monitoring, support, evolutions, delivered to you by our R&D.
+
+Not on the list? [Our AI development agency](https://connectedmate.com/en/ai-development-agency/)
 
 Planning an event? [Our AI keynotes](https://connectedmate.com/en/keynotes/)
 

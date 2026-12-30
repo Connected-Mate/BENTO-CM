@@ -14,7 +14,7 @@ Connected Mate started here, in 2018: a live broadcast from the street, with a s
 
 ## A tech and innovation podcast
 
-The Connected Mate podcast is a series of conversations with the brightest minds in tech, innovation and business. Not a news format, not a weekly digest: one person, one subject, as long as it takes to get to the bottom of it.
+The Connected Mate podcast is a series of conversations and debates on tech, innovation and business. Not a news format, not a weekly digest: one person, one subject, as long as it takes to get to the bottom of it.
 
 The podcast exists in audio, and in video on YouTube. It is where Connected Mate began, before the training, the services and the apps, and it remains the thread that ties everything else together: much of what we say on stage was a conversation at the microphone first.
 

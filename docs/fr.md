@@ -10,7 +10,7 @@ Connected Mate
 
 pas des slides, des livrables.
 
-Nous formons les équipes, nous construisons les outils, et nous racontons ce que l'IA change vraiment — sur scène et au micro, depuis 2018.
+Nous formons les équipes, nous construisons les outils, et nous racontons ce que l'IA change vraiment, sur scène et dans un podcast lancé en 2018.
 
 Parce qu'une démonstration ne change rien : ce qui compte, c'est ce qui tourne le lundi matin.
 
@@ -21,6 +21,12 @@ Sommaire
 ## Ce que nous faisons.
 
 commencez par là
+
+Agence IA
+
+### Agence de développement IA, un seul TJM
+
+Une seule personne pour le design et le développement, au même tarif journalier. Nous construisons des applications sur mesure avec des agents IA, et nous publions les nôtres.
 
 Formation
 
@@ -38,13 +44,13 @@ Keynotes IA
 
 ### Conférences et keynotes IA
 
-Cinq conférences interactives sur l’IA, les métiers, le management agentique, la transmission des savoirs et la stratégie IA.
+Alexandre Cormeraie et PPC sur scène. Cinq conférences interactives sur l’IA, les métiers, le management agentique, la transmission des savoirs et la stratégie IA.
 
 Podcast
 
 ### Le podcast Connected Mate
 
-Des conversations avec les esprits les plus brillants de la tech, de l'innovation et du business. Plus de 1 000 épisodes depuis 2018, en audio et en vidéo sur YouTube.
+Des invités, des débats et parfois une IA au micro, sur la tech, l'innovation et le business. Plus de 1 000 épisodes depuis 2018, en audio et en vidéo sur YouTube.
 
 [Et les apps que nous publions](https://connectedmate.com/fr/apps/)
 
@@ -92,7 +98,7 @@ Podcast
 
 ## Les derniers épisodes.
 
-Des conversations avec les esprits les plus brillants de la tech, de l'innovation et du business. Plus de 1 000 épisodes depuis 2018, en audio et en vidéo sur YouTube.
+Des invités, des débats et parfois une IA au micro, sur la tech, l'innovation et le business. Plus de 1 000 épisodes depuis 2018, en audio et en vidéo sur YouTube.
 
 au micro depuis 2018.
 

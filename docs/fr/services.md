@@ -8,7 +8,7 @@ Services · 02
 
 # Des services IA en marque blanche
 
-Pas de développement de zéro, pas de bricolage. Nos outils, votre branding : quatre services déployés sous votre marque, pour vos équipes ou vos clients, avec des frais d'intégration uniques et une maintenance prévisible.
+Ici, rien à développer de zéro : nos outils, votre branding. Quatre services déployés sous votre marque, pour vos équipes ou vos clients, avec des frais d'intégration uniques et une maintenance prévisible.
 
 [Écrire sur WhatsApp](https://wa.me/alexandre.cormeraie?text=Bonjour%20Alexandre%2C%20je%20viens%20de%20connectedmate.com.%20Je%20voudrais%20parler%20de%20vos%20services%20IA%20en%20marque%20blanche.)
 
@@ -95,6 +95,8 @@ Mise en production, formation des champions internes, kit de communication. Vos 
 ### Maintenance
 
 Forfait mensuel : mises à jour des modèles, monitoring, support, évolutions, livrées chez vous par notre R&D.
+
+Votre besoin n'est pas dans la liste ? [Notre agence de développement IA](https://connectedmate.com/fr/agence-developpement-ia/)
 
 Vous préparez un événement ? [Nos keynotes IA](https://connectedmate.com/fr/keynotes/)
 

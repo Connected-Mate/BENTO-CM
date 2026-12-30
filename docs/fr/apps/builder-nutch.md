@@ -4,13 +4,13 @@ url: https://connectedmate.com/fr/apps/builder-nutch/
 lang: fr
 ---
 
-macOS · Open source
+macOS · Disponible
 
 # Builder Nutch
 
 Plusieurs comptes Claude Code, Codex et Kimi Code sur un seul Mac, et le bon choisi en un clic — ou selon le quota qu'il vous reste.
 
-[Visiter le site](https://connected-mate.github.io/builder-nutch/) [Voir sur GitHub](https://github.com/Connected-Mate/builder-nutch) [Télécharger pour Mac](https://github.com/Connected-Mate/builder-nutch/releases/latest)
+[Visiter le site](https://connected-mate.github.io/builder-nutch/) [Télécharger pour Mac](https://connected-mate.github.io/builder-nutch/download/Builder-Nutch-macOS-universal.zip)
 
 ## Comment ça marche
 
@@ -24,13 +24,9 @@ Quand on travaille avec plusieurs abonnements d'assistants de code, la question 
 
 On choisit ensuite un compte en un clic, ou on se laisse guider par le quota encore disponible avant d'ouvrir la prochaine session de code. Les sessions déjà en cours gardent le compte avec lequel elles ont commencé. Quand un compte est déconnecté ou expiré, la rotation continue : un compte déconnecté s'affiche calmement (« Déconnecté depuis… »), avec une seule alerte que l'on peut remettre à plus tard, et un Mac déconnecté est reconnecté automatiquement avec le compte qui a le plus de marge. Un compte bloqué dit quand il revient et pourquoi (« De retour mercredi à 05:00 · Limite hebdomadaire »), et une prévision indique, au rythme actuel, quand un compte sera épuisé ou ce qu'il en restera à la fin. Tout ça vit dans un panneau façon encoche, qui se replie tout seul quand on ne s'en sert pas : un clic droit, « Déplacer la barre… », et on la glisse où l'on veut, même sur un autre écran. Quand Claude termine une tâche ou attend une réponse, l'encoche s'ouvre quelques secondes avec un petit son. L'application est très légère (environ 120 Mo de mémoire, contre 4 Go auparavant), entièrement en français, et ses journaux ne contiennent aucun secret.
 
-L'« AI Podium » transforme l'activité enregistrée de Claude Code et de Codex en une image à partager : le total de jetons du jour, de la semaine ou du mois, ou celui d'un seul projet, et le classement des assistants selon les jetons enregistrés. Les noms de comptes et les conversations restent privés, et l'historique local compte à partir du premier lancement.
+L'« AI Podium » transforme l'activité enregistrée de Claude Code et de Codex en une image à partager : le total de tokens du jour, de la semaine ou du mois, ou celui d'un seul projet, et le classement des assistants selon les tokens enregistrés. Les noms de comptes et les conversations restent privés, et l'historique local compte à partir du premier lancement.
 
-Gratuit et open source, sur macOS 26 ou plus récent. Le projet est un fork de vinzdg/codenotch.
-
-Conçu par Connected Mate, à Paris. Open source sur GitHub.
-
-[Voir sur GitHub](https://github.com/Connected-Mate/builder-nutch)
+Gratuit, sur macOS 26 ou plus récent. Le projet est un fork de vinzdg/codenotch.
 
 ## Nos autres apps
 
