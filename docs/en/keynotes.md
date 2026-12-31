@@ -18,7 +18,7 @@ Two speakers, two angles. One builds, the other works with executives. Under eac
 
 ### Alexandre Cormeraie
 
-**Alexandre Cormeraie**, co-founder of Connected Mate, is Head of AI & Innovation at TGV Europe, SNCF Voyageurs. On stage, he shows what he does. At TGV, employees who don't code build their own apps with coding agents: 38 to 40 apps in six months, according to [Alliancy](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a) in December 2026. He himself works with [20 to more than 100 AI agents](https://cormeraie.fr/en/posts/how-to-manage-ai-agents/) in a day.
+**Alexandre Cormeraie**, co-founder of Connected Mate, is Head of AI & Innovation at TGV Europe, SNCF Voyageurs. On stage, he shows what he does. At TGV, employees who don't code build their own apps with coding agents: 38 to 40 apps in six months, according to [Alliancy](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a) in December 2026. He himself works with [20 to more than 100 AI agents](https://cormeraie.fr/en/posts/how-to-manage-ai-agents/) in a day, and writes about [AI adoption in a large company](https://cormeraie.fr/en/posts/ai-adoption-in-a-large-company/).
 
 He also led the first tests of buying TGV tickets by voice with OpenAI, from December 2023, and the TGV INOUI app on Apple Vision Pro. He is joint winner, with Damien Wattez, of the Spark Spin-off prize at the [France Corporate Innovation Awards 2026](https://community.ima-dt.org/france-corporate-innovation-awards-202).
 
@@ -53,6 +53,12 @@ October 2026
 [ESSEC Business School](https://www.linkedin.com/posts/alex-cormeraie_de-la-strat%C3%A9gie-%C3%A0-la-factory-comment-nous-activity-7515645366831214592-U5pu)
 
 Building 100% of our software with AI, with Damien Wattez
+
+30 September 2026
+
+[Comet Explore](https://cormeraie.fr/en/posts/talks-vibe-coding-enterprise-ai/)
+
+Panel on scaling up: the real challenge of vibe coding in companies
 
 21 September 2026
 

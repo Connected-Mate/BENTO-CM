@@ -18,7 +18,7 @@ Deux speakers, deux angles. L'un construit, l'autre accompagne les dirigeants. S
 
 ### Alexandre Cormeraie
 
-**Alexandre Cormeraie**, co-fondateur de Connected Mate, est Responsable IA & Innovation chez TGV Europe, SNCF Voyageurs. Sur scène, il montre ce qu'il fait. Chez TGV, des salariés qui ne codent pas créent leurs applications avec des agents de code : 38 à 40 applications en six mois, selon [Alliancy](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a) en décembre 2026. Lui-même travaille avec [20 à plus de 100 agents IA](https://cormeraie.fr/fr/posts/comment-manager-des-agents-ia/) dans une journée.
+**Alexandre Cormeraie**, co-fondateur de Connected Mate, est Responsable IA & Innovation chez TGV Europe, SNCF Voyageurs. Sur scène, il montre ce qu'il fait. Chez TGV, des salariés qui ne codent pas créent leurs applications avec des agents de code : 38 à 40 applications en six mois, selon [Alliancy](https://alliancy.fr/chez-sncf-lia-ouvre-la-creation-logicielle-aux-non-developpeurs-4d382b5c-fb15-4516-a4ff-78c2916cb71a) en décembre 2026. Lui-même travaille avec [20 à plus de 100 agents IA](https://cormeraie.fr/fr/posts/comment-manager-des-agents-ia/) dans une journée, et raconte [comment faire adopter l'IA dans une grande entreprise](https://cormeraie.fr/fr/posts/faire-adopter-ia-grande-entreprise/).
 
 Il a aussi mené les premiers tests d'achat de billets TGV à la voix avec OpenAI, dès décembre 2023, et l'application TGV INOUI sur Apple Vision Pro. Il est co-lauréat, avec Damien Wattez, du prix Spark Spin-off aux [France Corporate Innovation Awards 2026](https://community.ima-dt.org/france-corporate-innovation-awards-202).
 
@@ -53,6 +53,12 @@ Octobre 2026
 [ESSEC Business School](https://www.linkedin.com/posts/alex-cormeraie_de-la-strat%C3%A9gie-%C3%A0-la-factory-comment-nous-activity-7515645366831214592-U5pu)
 
 Développer 100 % de nos logiciels avec l’IA, avec Damien Wattez
+
+30 septembre 2026
+
+[Comet Explore](https://cormeraie.fr/fr/posts/conferences-vibe-coding-ia-entreprise/)
+
+Table ronde « Passage à l’échelle : le vrai défi du Vibe Coding en entreprise »
 
 21 septembre 2026
 

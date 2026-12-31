@@ -140,9 +140,9 @@ The Citizen Creators programme and its method, told from the inside.
 
 cormeraie.fr
 
-### Vibe coding was only the beginning
+### Getting AI adopted in a large company
 
-Why vibe coding alone does not hold up in a company, and what it needs around it.
+What to rent, what to share, what to keep, and why you show before you explain.
 
 ## How a project runs
 

@@ -140,9 +140,9 @@ La méthode du programme Citizen Creators, racontée de l'intérieur.
 
 cormeraie.fr
 
-### Le vibe coding n'était qu'un début
+### Faire adopter l'IA dans une grande entreprise
 
-Pourquoi le vibe coding seul ne tient pas en entreprise, et ce qu'il faut autour.
+Ce qu'on loue, ce qu'on partage, ce qu'on garde, et pourquoi il faut montrer avant d'expliquer.
 
 ## Comment se passe un projet
 
