@@ -34,6 +34,12 @@ Si vous aimez le podcast, vous aimerez sans doute ses prolongements : la newslet
 
 ## Les derniers épisodes.
 
+2 janvier 2027 · 19 min
+
+Skydive d’OpenAI : comment cette IA va changer notre façon d’utiliser les ordinateurs
+
+Écouter
+
 19 décembre 2026 · 1 h 28
 
 ChatGPT, 4 ans après. Que voulons-nous encore faire nous-mêmes ?
@@ -97,12 +103,6 @@ Les géants de l’IA : la chanson parodique de Connected Mate
 10 octobre 2026 · 48 min
 
 240 milliards de tokens pour construire une vraie usine IA
-
-Écouter
-
-3 octobre 2026 · 35 min
-
-Le procès de l’IA : utile, mais à quel prix ?
 
 Écouter
 

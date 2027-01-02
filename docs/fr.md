@@ -102,6 +102,12 @@ Des invités, des débats et parfois une IA au micro, sur la tech, l'innovation 
 
 au micro depuis 2018.
 
+2 janvier 2027 · 19 min
+
+Skydive d’OpenAI : comment cette IA va changer notre façon d’utiliser les ordinateurs
+
+Écouter
+
 19 décembre 2026 · 1 h 28
 
 ChatGPT, 4 ans après. Que voulons-nous encore faire nous-mêmes ?
@@ -111,12 +117,6 @@ ChatGPT, 4 ans après. Que voulons-nous encore faire nous-mêmes ?
 12 décembre 2026 · 35 min
 
 Dot de ChatGPT, jusqu’où déléguer à son agent IA personnel ?
-
-Écouter
-
-5 décembre 2026 · 22 min
-
-Agents IA & cowork : Claudia interviewe PPC sur ce qui change au travail
 
 Écouter
 

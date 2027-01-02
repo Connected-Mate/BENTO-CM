@@ -34,6 +34,12 @@ Episodes
 
 ## The latest episodes.
 
+2 January 2027 · 19 min
+
+Skydive d’OpenAI : comment cette IA va changer notre façon d’utiliser les ordinateurs
+
+Listen
+
 19 December 2026 · 1h 28
 
 ChatGPT, 4 ans après. Que voulons-nous encore faire nous-mêmes ?
@@ -97,12 +103,6 @@ Listen
 10 October 2026 · 48 min
 
 240 milliards de tokens pour construire une vraie usine IA
-
-Listen
-
-3 October 2026 · 35 min
-
-Le procès de l’IA : utile, mais à quel prix ?
 
 Listen
 
